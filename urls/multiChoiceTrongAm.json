@@ -1,0 +1,2812 @@
+{
+  "theory": "Quy tắc 1 – Danh từ, tính từ 2 âm tiết, từ ghép, ngày lễ và trạng từ tần suất thường nhấn âm 1. – VD: TEA-cher, HAP-py, SPEED-boat, CHRIST-mas, AL-ways\nQuy tắc 2 – Động từ 2 âm tiết, từ có âm đầu nhẹ, số -teen và upstairs, downstairs thường nhấn âm 2. – VD: be-GIN, a-BOVE, fif-TEEN, up-STAIRS\nQuy tắc 3 – Từ thêm đuôi -ing, -er, -ly vẫn nhấn giống như từ gốc. – VD: LEARN-ing, SING-er, SLOW-ly\nQuy tắc 4 – Từ có đuôi -tion, -ian, -ic thường nhấn vào âm ngay trước đuôi. – VD: ed-u-CA-tion, mu-SI-cian, fan-TAS-tic\nQuy tắc 5 – Từ có đuôi -ee, -eer, -ese thường nhấn vào chính đuôi đó. – VD: a-GREE, vol-un-TEER, Jap-a-NESE\nQuy tắc 6 – Từ 3 âm tiết: động từ có under- nhấn âm 3, âm đầu nhẹ nhấn âm 2, âm giữa nhẹ nhấn âm 1. – VD: un-der-STAND, ba-NA-na, CIN-e-ma",
+  "topics": [
+    {
+      "id": 1,
+      "text": "",
+      "imageUrl": "",
+      "scenes": [
+        {
+          "id": 1,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. computer",
+            "B. activity",
+            "C. review",
+            "D. story"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. story\n👉 story nhấn trọng âm ở âm tiết thứ 1; computer, activity, review nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 2,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. answer",
+            "B. delicious",
+            "C. away",
+            "D. banana"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. answer\n👉 answer nhấn trọng âm ở âm tiết thứ 1; delicious, away, banana nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 3,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. correct",
+            "B. between",
+            "C. tower",
+            "D. guitar"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. tower\n👉 tower nhấn trọng âm ở âm tiết thứ 1; correct, between, guitar nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 4,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Japanese",
+            "B. hospital",
+            "C. information",
+            "D. publication"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. hospital\n👉 hospital nhấn trọng âm ở âm tiết thứ 1; Japanese, information, publication nhấn ở âm tiết thứ 3."
+        },
+        {
+          "id": 5,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. badminton",
+            "B. apple",
+            "C. understand",
+            "D. classroom"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. understand\n👉 understand nhấn trọng âm ở âm tiết thứ 3; badminton, apple, classroom nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 6,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. yellow",
+            "B. excited",
+            "C. above",
+            "D. exciting"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. yellow\n👉 yellow nhấn trọng âm ở âm tiết thứ 1; excited, above, exciting nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 7,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. boring",
+            "B. Japan",
+            "C. animal",
+            "D. poster"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. Japan\n👉 Japan nhấn trọng âm ở âm tiết thứ 2; boring, animal, poster nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 8,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. sugar",
+            "B. chicken",
+            "C. listen",
+            "D. explore"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. explore\n👉 explore nhấn trọng âm ở âm tiết thứ 2; sugar, chicken, listen nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 9,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. water",
+            "B. candy",
+            "C. snowy",
+            "D. umbrella"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. umbrella\n👉 umbrella nhấn trọng âm ở âm tiết thứ 2; water, candy, snowy nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 10,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. singer",
+            "B. talking",
+            "C. education",
+            "D. pencil"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. education\n👉 education nhấn trọng âm ở âm tiết thứ 3; singer, talking, pencil nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 11,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. basketball",
+            "B. slowly",
+            "C. picture",
+            "D. advice"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. advice\n👉 advice nhấn trọng âm ở âm tiết thứ 2; basketball, slowly, picture nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 12,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. picnic",
+            "B. partner",
+            "C. ago",
+            "D. market"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. ago\n👉 ago nhấn trọng âm ở âm tiết thứ 2; picnic, partner, market nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 13,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. writer",
+            "B. Saturday",
+            "C. idea",
+            "D. easy"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. idea\n👉 idea nhấn trọng âm ở âm tiết thứ 2; writer, Saturday, easy nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 14,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. describe",
+            "B. cartoon",
+            "C. fantastic",
+            "D. watching"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. watching\n👉 watching nhấn trọng âm ở âm tiết thứ 1; describe, cartoon, fantastic nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 15,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. December",
+            "B. around",
+            "C. river",
+            "D. September"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. river\n👉 river nhấn trọng âm ở âm tiết thứ 1; December, around, September nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 16,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. never",
+            "B. hotel",
+            "C. robot",
+            "D. summer"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. hotel\n👉 hotel nhấn trọng âm ở âm tiết thứ 2; never, robot, summer nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 17,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. transportation",
+            "B. permission",
+            "C. November",
+            "D. before"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. transportation\n👉 transportation nhấn trọng âm ở âm tiết thứ 3; permission, November, before nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 18,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. again",
+            "B. afternoon",
+            "C. police",
+            "D. enough"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. afternoon\n👉 afternoon nhấn trọng âm ở âm tiết thứ 3; again, police, enough nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 19,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. today",
+            "B. balloon",
+            "C. museum",
+            "D. uncle"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. uncle\n👉 uncle nhấn trọng âm ở âm tiết thứ 1; today, balloon, museum nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 20,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. conversation",
+            "B. celebration",
+            "C. violin",
+            "D. autumn"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. autumn\n👉 autumn nhấn trọng âm ở âm tiết thứ 1; conversation, celebration, violin nhấn ở âm tiết thứ 3."
+        },
+        {
+          "id": 21,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. because",
+            "B. January",
+            "C. enjoy",
+            "D. piano"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. January\n👉 January nhấn trọng âm ở âm tiết thứ 1; because, enjoy, piano nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 22,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. amazing",
+            "B. other",
+            "C. brother",
+            "D. station"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. amazing\n👉 amazing nhấn trọng âm ở âm tiết thứ 2; other, brother, station nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 23,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. character",
+            "B. become",
+            "C. about",
+            "D. another"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. character\n👉 character nhấn trọng âm ở âm tiết thứ 1; become, about, another nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 24,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. kangaroo",
+            "B. busy",
+            "C. engineer",
+            "D. volunteer"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. busy\n👉 busy nhấn trọng âm ở âm tiết thứ 1; kangaroo, engineer, volunteer nhấn ở âm tiết thứ 3."
+        },
+        {
+          "id": 25,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. vacation",
+            "B. receive",
+            "C. introduce",
+            "D. complete"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. introduce\n👉 introduce nhấn trọng âm ở âm tiết thứ 3; vacation, receive, complete nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 26,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. waterfall",
+            "B. Monday",
+            "C. repeat",
+            "D. lesson"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. repeat\n👉 repeat nhấn trọng âm ở âm tiết thứ 2; waterfall, Monday, lesson nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 27,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. hello",
+            "B. until",
+            "C. remember",
+            "D. popular"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. popular\n👉 popular nhấn trọng âm ở âm tiết thứ 1; hello, until, remember nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 28,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. along",
+            "B. together",
+            "C. dragon",
+            "D. tomorrow"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. dragon\n👉 dragon nhấn trọng âm ở âm tiết thứ 1; along, together, tomorrow nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 29,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. study",
+            "B. collect",
+            "C. example",
+            "D. forget"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. study\n👉 study nhấn trọng âm ở âm tiết thứ 1; collect, example, forget nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 30,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. without",
+            "B. excuse",
+            "C. homework",
+            "D. afraid"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. homework\n👉 homework nhấn trọng âm ở âm tiết thứ 1; without, excuse, afraid nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 31,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Sunday",
+            "B. October",
+            "C. scary",
+            "D. coffee"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. October\n👉 October nhấn trọng âm ở âm tiết thứ 2; Sunday, scary, coffee nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 32,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. protect",
+            "B. yummy",
+            "C. doctor",
+            "D. riding"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. protect\n👉 protect nhấn trọng âm ở âm tiết thứ 2; yummy, doctor, riding nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 33,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. design",
+            "B. medicine",
+            "C. playground",
+            "D. flower"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. design\n👉 design nhấn trọng âm ở âm tiết thứ 2; medicine, playground, flower nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 34,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. giraffe",
+            "B. ocean",
+            "C. invite",
+            "D. decide"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. ocean\n👉 ocean nhấn trọng âm ở âm tiết thứ 1; giraffe, invite, decide nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 35,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. dancing",
+            "B. money",
+            "C. director",
+            "D. finish"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. director\n👉 director nhấn trọng âm ở âm tiết thứ 2; dancing, money, finish nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 36,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. matter",
+            "B. soccer",
+            "C. often",
+            "D. tomato"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. tomato\n👉 tomato nhấn trọng âm ở âm tiết thứ 2; matter, soccer, often nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 37,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. mechanic",
+            "B. movie",
+            "C. postcard",
+            "D. people"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. mechanic\n👉 mechanic nhấn trọng âm ở âm tiết thứ 2; movie, postcard, people nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 38,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. important",
+            "B. adventure",
+            "C. volleyball",
+            "D. behind"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. volleyball\n👉 volleyball nhấn trọng âm ở âm tiết thứ 1; important, adventure, behind nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 39,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. perform",
+            "B. relax",
+            "C. Italian",
+            "D. wonderful"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. wonderful\n👉 wonderful nhấn trọng âm ở âm tiết thứ 1; perform, relax, Italian nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 40,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. begin",
+            "B. goodbye",
+            "C. American",
+            "D. early"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. early\n👉 early nhấn trọng âm ở âm tiết thứ 1; begin, goodbye, American nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 41,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. timetable",
+            "B. prepare",
+            "C. solution",
+            "D. polite"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. timetable\n👉 timetable nhấn trọng âm ở âm tiết thứ 1; prepare, solution, polite nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 42,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. mountain",
+            "B. asleep",
+            "C. expensive",
+            "D. develop"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. mountain\n👉 mountain nhấn trọng âm ở âm tiết thứ 1; asleep, expensive, develop nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 43,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. attention",
+            "B. alone",
+            "C. pagoda",
+            "D. visit"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. visit\n👉 visit nhấn trọng âm ở âm tiết thứ 1; attention, alone, pagoda nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 44,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. alive",
+            "B. library",
+            "C. loudly",
+            "D. lemon"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. alive\n👉 alive nhấn trọng âm ở âm tiết thứ 2; library, loudly, lemon nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 45,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. bicycle",
+            "B. under",
+            "C. competition",
+            "D. lucky"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. competition\n👉 competition nhấn trọng âm ở âm tiết thứ 3; bicycle, under, lucky nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 46,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. beside",
+            "B. Japanese",
+            "C. conversation",
+            "D. publication"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. beside\n👉 beside nhấn trọng âm ở âm tiết thứ 2; Japanese, conversation, publication nhấn ở âm tiết thứ 3."
+        },
+        {
+          "id": 47,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. second",
+            "B. tornado",
+            "C. noodles",
+            "D. cooking"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. tornado\n👉 tornado nhấn trọng âm ở âm tiết thứ 2; second, noodles, cooking nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 48,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. number",
+            "B. designer",
+            "C. arrive",
+            "D. apartment"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. number\n👉 number nhấn trọng âm ở âm tiết thứ 1; designer, arrive, apartment nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 49,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. student",
+            "B. dessert",
+            "C. quickly",
+            "D. actor"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. dessert\n👉 dessert nhấn trọng âm ở âm tiết thứ 2; student, quickly, actor nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 50,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. musician",
+            "B. destroy",
+            "C. country",
+            "D. environment"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. country\n👉 country nhấn trọng âm ở âm tiết thứ 1; musician, destroy, environment nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 51,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. making",
+            "B. many",
+            "C. festival",
+            "D. below"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. below\n👉 below nhấn trọng âm ở âm tiết thứ 2; making, many, festival nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 52,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Malaysian",
+            "B. understand",
+            "C. potato",
+            "D. unusual"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. understand\n👉 understand nhấn trọng âm ở âm tiết thứ 3; Malaysian, potato, unusual nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 53,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Australian",
+            "B. prefer",
+            "C. magician",
+            "D. lion"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. lion\n👉 lion nhấn trọng âm ở âm tiết thứ 1; Australian, prefer, magician nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 54,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. party",
+            "B. electric",
+            "C. letter",
+            "D. video"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. electric\n👉 electric nhấn trọng âm ở âm tiết thứ 2; party, letter, video nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 55,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. forest",
+            "B. information",
+            "C. quiet",
+            "D. teacher"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. information\n👉 information nhấn trọng âm ở âm tiết thứ 3; forest, quiet, teacher nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 56,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. aloud",
+            "B. yesterday",
+            "C. success",
+            "D. Brazil"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. yesterday\n👉 yesterday nhấn trọng âm ở âm tiết thứ 1; aloud, success, Brazil nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 57,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. active",
+            "B. rainy",
+            "C. afternoon",
+            "D. table"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. afternoon\n👉 afternoon nhấn trọng âm ở âm tiết thứ 3; active, rainy, table nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 58,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. November",
+            "B. over",
+            "C. about",
+            "D. between"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. over\n👉 over nhấn trọng âm ở âm tiết thứ 1; November, about, between nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 59,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. today",
+            "B. banana",
+            "C. idea",
+            "D. person"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. person\n👉 person nhấn trọng âm ở âm tiết thứ 1; today, banana, idea nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 60,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. English",
+            "B. funny",
+            "C. correct",
+            "D. travel"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. correct\n👉 correct nhấn trọng âm ở âm tiết thứ 2; English, funny, travel nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 61,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. flying",
+            "B. receive",
+            "C. cloudy",
+            "D. headache"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. receive\n👉 receive nhấn trọng âm ở âm tiết thứ 2; flying, cloudy, headache nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 62,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. police",
+            "B. excited",
+            "C. learning",
+            "D. away"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. learning\n👉 learning nhấn trọng âm ở âm tiết thứ 1; police, excited, away nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 63,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. exercise",
+            "B. pizza",
+            "C. education",
+            "D. morning"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. education\n👉 education nhấn trọng âm ở âm tiết thứ 3; exercise, pizza, morning nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 64,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. beautiful",
+            "B. around",
+            "C. piano",
+            "D. Japan"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. beautiful\n👉 beautiful nhấn trọng âm ở âm tiết thứ 1; around, piano, Japan nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 65,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. vacation",
+            "B. ago",
+            "C. astronaut",
+            "D. hello"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. astronaut\n👉 astronaut nhấn trọng âm ở âm tiết thứ 1; vacation, ago, hello nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 66,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. paper",
+            "B. example",
+            "C. reading",
+            "D. football"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. example\n👉 example nhấn trọng âm ở âm tiết thứ 2; paper, reading, football nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 67,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. because",
+            "B. repeat",
+            "C. guitar",
+            "D. dinner"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. dinner\n👉 dinner nhấn trọng âm ở âm tiết thứ 1; because, repeat, guitar nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 68,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. October",
+            "B. advice",
+            "C. weather",
+            "D. together"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. weather\n👉 weather nhấn trọng âm ở âm tiết thứ 1; October, advice, together nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 69,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. December",
+            "B. body",
+            "C. September",
+            "D. permission"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. body\n👉 body nhấn trọng âm ở âm tiết thứ 1; December, September, permission nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 70,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. follow",
+            "B. amazing",
+            "C. before",
+            "D. tomorrow"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. follow\n👉 follow nhấn trọng âm ở âm tiết thứ 1; amazing, before, tomorrow nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 71,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. review",
+            "B. explore",
+            "C. delicious",
+            "D. transportation"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. transportation\n👉 transportation nhấn trọng âm ở âm tiết thứ 3; review, explore, delicious nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 72,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. season",
+            "B. hotel",
+            "C. describe",
+            "D. become"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. season\n👉 season nhấn trọng âm ở âm tiết thứ 1; hotel, describe, become nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 73,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. exciting",
+            "B. building",
+            "C. complete",
+            "D. balloon"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. building\n👉 building nhấn trọng âm ở âm tiết thứ 1; exciting, complete, balloon nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 74,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. sister",
+            "B. violin",
+            "C. engineer",
+            "D. celebration"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. sister\n👉 sister nhấn trọng âm ở âm tiết thứ 1; violin, engineer, celebration nhấn ở âm tiết thứ 3."
+        },
+        {
+          "id": 75,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. another",
+            "B. museum",
+            "C. remember",
+            "D. holiday"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. holiday\n👉 holiday nhấn trọng âm ở âm tiết thứ 1; another, museum, remember nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 76,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. problem",
+            "B. Friday",
+            "C. enjoy",
+            "D. future"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. enjoy\n👉 enjoy nhấn trọng âm ở âm tiết thứ 2; problem, Friday, future nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 77,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. cartoon",
+            "B. city",
+            "C. activity",
+            "D. computer"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. city\n👉 city nhấn trọng âm ở âm tiết thứ 1; cartoon, activity, computer nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 78,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. after",
+            "B. breakfast",
+            "C. drawing",
+            "D. above"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. above\n👉 above nhấn trọng âm ở âm tiết thứ 2; after, breakfast, drawing nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 79,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. kangaroo",
+            "B. ready",
+            "C. player",
+            "D. happy"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. kangaroo\n👉 kangaroo nhấn trọng âm ở âm tiết thứ 3; ready, player, happy nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 80,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. umbrella",
+            "B. tennis",
+            "C. design",
+            "D. fantastic"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. tennis\n👉 tennis nhấn trọng âm ở âm tiết thứ 1; umbrella, design, fantastic nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 81,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. winter",
+            "B. again",
+            "C. enough",
+            "D. Italian"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. winter\n👉 winter nhấn trọng âm ở âm tiết thứ 1; again, enough, Italian nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 82,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. sandwich",
+            "B. skating",
+            "C. along",
+            "D. shower"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. along\n👉 along nhấn trọng âm ở âm tiết thứ 2; sandwich, skating, shower nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 83,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. attention",
+            "B. practise",
+            "C. bowling",
+            "D. salad"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. attention\n👉 attention nhấn trọng âm ở âm tiết thứ 2; practise, bowling, salad nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 84,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. camping",
+            "B. writing",
+            "C. comic",
+            "D. relax"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. relax\n👉 relax nhấn trọng âm ở âm tiết thứ 2; camping, writing, comic nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 85,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. village",
+            "B. until",
+            "C. bottle",
+            "D. careful"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. until\n👉 until nhấn trọng âm ở âm tiết thứ 2; village, bottle, careful nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 86,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. tomato",
+            "B. website",
+            "C. monkey",
+            "D. grasshopper"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. tomato\n👉 tomato nhấn trọng âm ở âm tiết thứ 2; website, monkey, grasshopper nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 87,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. forget",
+            "B. spicy",
+            "C. cupcake",
+            "D. quarter"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. forget\n👉 forget nhấn trọng âm ở âm tiết thứ 2; spicy, cupcake, quarter nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 88,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. perform",
+            "B. famous",
+            "C. asleep",
+            "D. protect"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. famous\n👉 famous nhấn trọng âm ở âm tiết thứ 1; perform, asleep, protect nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 89,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. elephant",
+            "B. mechanic",
+            "C. director",
+            "D. behind"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. elephant\n👉 elephant nhấn trọng âm ở âm tiết thứ 1; mechanic, director, behind nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 90,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. American",
+            "B. competition",
+            "C. introduce",
+            "D. volunteer"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. American\n👉 American nhấn trọng âm ở âm tiết thứ 2; competition, introduce, volunteer nhấn ở âm tiết thứ 3."
+        },
+        {
+          "id": 91,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. goodbye",
+            "B. cinema",
+            "C. afraid",
+            "D. collect"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. cinema\n👉 cinema nhấn trọng âm ở âm tiết thứ 1; goodbye, afraid, collect nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 92,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. alive",
+            "B. question",
+            "C. excuse",
+            "D. decide"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. question\n👉 question nhấn trọng âm ở âm tiết thứ 1; alive, excuse, decide nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 93,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. fever",
+            "B. without",
+            "C. invite",
+            "D. develop"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. fever\n👉 fever nhấn trọng âm ở âm tiết thứ 1; without, invite, develop nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 94,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. important",
+            "B. Malaysian",
+            "C. lantern",
+            "D. prepare"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. lantern\n👉 lantern nhấn trọng âm ở âm tiết thứ 1; important, Malaysian, prepare nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 95,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. begin",
+            "B. adventure",
+            "C. rainforest",
+            "D. pagoda"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. rainforest\n👉 rainforest nhấn trọng âm ở âm tiết thứ 1; begin, adventure, pagoda nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 96,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. environment",
+            "B. daughter",
+            "C. designer",
+            "D. aloud"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. daughter\n👉 daughter nhấn trọng âm ở âm tiết thứ 1; environment, designer, aloud nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 97,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Japanese",
+            "B. badly",
+            "C. noisy",
+            "D. carry"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. Japanese\n👉 Japanese nhấn trọng âm ở âm tiết thứ 3; badly, noisy, carry nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 98,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. menu",
+            "B. hamburger",
+            "C. destroy",
+            "D. cycling"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. destroy\n👉 destroy nhấn trọng âm ở âm tiết thứ 2; menu, hamburger, cycling nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 99,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. baby",
+            "B. musician",
+            "C. giraffe",
+            "D. arrive"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. baby\n👉 baby nhấn trọng âm ở âm tiết thứ 1; musician, giraffe, arrive nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 100,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. magician",
+            "B. unusual",
+            "C. solution",
+            "D. scooter"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. scooter\n👉 scooter nhấn trọng âm ở âm tiết thứ 1; magician, unusual, solution nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 101,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. spider",
+            "B. helmet",
+            "C. onion",
+            "D. expensive"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. expensive\n👉 expensive nhấn trọng âm ở âm tiết thứ 2; spider, helmet, onion nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 102,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. success",
+            "B. pyramid",
+            "C. electric",
+            "D. potato"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. pyramid\n👉 pyramid nhấn trọng âm ở âm tiết thứ 1; success, electric, potato nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 103,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. cucumber",
+            "B. helping",
+            "C. Brazil",
+            "D. barbecue"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Brazil\n👉 Brazil nhấn trọng âm ở âm tiết thứ 2; cucumber, helping, barbecue nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 104,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. bakery",
+            "B. apartment",
+            "C. beside",
+            "D. Australian"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. bakery\n👉 bakery nhấn trọng âm ở âm tiết thứ 1; apartment, beside, Australian nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 105,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. alone",
+            "B. tornado",
+            "C. polite",
+            "D. treasure"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. treasure\n👉 treasure nhấn trọng âm ở âm tiết thứ 1; alone, tornado, polite nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 106,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. dinosaur",
+            "B. prefer",
+            "C. crazy",
+            "D. singing"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. prefer\n👉 prefer nhấn trọng âm ở âm tiết thứ 2; dinosaur, crazy, singing nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 107,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. below",
+            "B. sleepy",
+            "C. subway",
+            "D. butterfly"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. below\n👉 below nhấn trọng âm ở âm tiết thứ 2; sleepy, subway, butterfly nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 108,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. dessert",
+            "B. peaceful",
+            "C. hobby",
+            "D. tortoise"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. dessert\n👉 dessert nhấn trọng âm ở âm tiết thứ 2; peaceful, hobby, tortoise nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 109,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. minibus",
+            "B. hello",
+            "C. police",
+            "D. receive"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. minibus\n👉 minibus nhấn trọng âm ở âm tiết thứ 1; hello, police, receive nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 110,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. puzzle",
+            "B. design",
+            "C. helpful",
+            "D. thunderstorm"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. design\n👉 design nhấn trọng âm ở âm tiết thứ 2; puzzle, helpful, thunderstorm nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 111,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. September",
+            "B. athlete",
+            "C. cartoon",
+            "D. activity"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. athlete\n👉 athlete nhấn trọng âm ở âm tiết thứ 1; September, cartoon, activity nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 112,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. bookshop",
+            "B. describe",
+            "C. dolphin",
+            "D. powder"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. describe\n👉 describe nhấn trọng âm ở âm tiết thứ 2; bookshop, dolphin, powder nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 113,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. banana",
+            "B. model",
+            "C. again",
+            "D. example"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. model\n👉 model nhấn trọng âm ở âm tiết thứ 1; banana, again, example nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 114,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. basketball",
+            "B. wonderful",
+            "C. enjoy",
+            "D. player"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. enjoy\n👉 enjoy nhấn trọng âm ở âm tiết thứ 2; basketball, wonderful, player nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 115,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. ago",
+            "B. computer",
+            "C. before",
+            "D. yummy"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. yummy\n👉 yummy nhấn trọng âm ở âm tiết thứ 1; ago, computer, before nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 116,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. another",
+            "B. December",
+            "C. become",
+            "D. second"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. second\n👉 second nhấn trọng âm ở âm tiết thứ 1; another, December, become nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 117,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. early",
+            "B. doctor",
+            "C. vacation",
+            "D. English"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. vacation\n👉 vacation nhấn trọng âm ở âm tiết thứ 2; early, doctor, English nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 118,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. yesterday",
+            "B. idea",
+            "C. between",
+            "D. review"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. yesterday\n👉 yesterday nhấn trọng âm ở âm tiết thứ 1; idea, between, review nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 119,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. slowly",
+            "B. animal",
+            "C. until",
+            "D. badminton"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. until\n👉 until nhấn trọng âm ở âm tiết thứ 2; slowly, animal, badminton nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 120,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. drawing",
+            "B. advice",
+            "C. coffee",
+            "D. popular"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. advice\n👉 advice nhấn trọng âm ở âm tiết thứ 2; drawing, coffee, popular nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 121,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. January",
+            "B. complete",
+            "C. Sunday",
+            "D. finish"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. complete\n👉 complete nhấn trọng âm ở âm tiết thứ 2; January, Sunday, finish nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 122,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. library",
+            "B. happy",
+            "C. ocean",
+            "D. around"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. around\n👉 around nhấn trọng âm ở âm tiết thứ 2; library, happy, ocean nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 123,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Japan",
+            "B. water",
+            "C. balloon",
+            "D. enough"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. water\n👉 water nhấn trọng âm ở âm tiết thứ 1; Japan, balloon, enough nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 124,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. often",
+            "B. information",
+            "C. publication",
+            "D. understand"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. often\n👉 often nhấn trọng âm ở âm tiết thứ 1; information, publication, understand nhấn ở âm tiết thứ 3."
+        },
+        {
+          "id": 125,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Saturday",
+            "B. because",
+            "C. playground",
+            "D. riding"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. because\n👉 because nhấn trọng âm ở âm tiết thứ 2; Saturday, playground, riding nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 126,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. hotel",
+            "B. correct",
+            "C. about",
+            "D. quiet"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. quiet\n👉 quiet nhấn trọng âm ở âm tiết thứ 1; hotel, correct, about nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 127,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. November",
+            "B. today",
+            "C. delicious",
+            "D. student"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. student\n👉 student nhấn trọng âm ở âm tiết thứ 1; November, today, delicious nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 128,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. lucky",
+            "B. camping",
+            "C. travel",
+            "D. along"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. along\n👉 along nhấn trọng âm ở âm tiết thứ 2; lucky, camping, travel nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 129,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. afternoon",
+            "B. conversation",
+            "C. education",
+            "D. tomorrow"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. tomorrow\n👉 tomorrow nhấn trọng âm ở âm tiết thứ 2; afternoon, conversation, education nhấn ở âm tiết thứ 3."
+        },
+        {
+          "id": 130,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. party",
+            "B. classroom",
+            "C. ready",
+            "D. violin"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. violin\n👉 violin nhấn trọng âm ở âm tiết thứ 3; party, classroom, ready nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 131,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. dragon",
+            "B. away",
+            "C. study",
+            "D. forest"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. away\n👉 away nhấn trọng âm ở âm tiết thứ 2; dragon, study, forest nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 132,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. explore",
+            "B. money",
+            "C. museum",
+            "D. repeat"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. money\n👉 money nhấn trọng âm ở âm tiết thứ 1; explore, museum, repeat nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 133,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. together",
+            "B. above",
+            "C. timetable",
+            "D. fantastic"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. timetable\n👉 timetable nhấn trọng âm ở âm tiết thứ 1; together, above, fantastic nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 134,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. hospital",
+            "B. people",
+            "C. making",
+            "D. umbrella"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. umbrella\n👉 umbrella nhấn trọng âm ở âm tiết thứ 2; hospital, people, making nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 135,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. holiday",
+            "B. partner",
+            "C. active",
+            "D. excited"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. excited\n👉 excited nhấn trọng âm ở âm tiết thứ 2; holiday, partner, active nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 136,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. amazing",
+            "B. permission",
+            "C. remember",
+            "D. beautiful"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. beautiful\n👉 beautiful nhấn trọng âm ở âm tiết thứ 1; amazing, permission, remember nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 137,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. piano",
+            "B. paper",
+            "C. cloudy",
+            "D. answer"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. piano\n👉 piano nhấn trọng âm ở âm tiết thứ 2; paper, cloudy, answer nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 138,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. yellow",
+            "B. actor",
+            "C. writer",
+            "D. exciting"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. exciting\n👉 exciting nhấn trọng âm ở âm tiết thứ 2; yellow, actor, writer nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 139,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. pizza",
+            "B. morning",
+            "C. reading",
+            "D. protect"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. protect\n👉 protect nhấn trọng âm ở âm tiết thứ 2; pizza, morning, reading nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 140,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. movie",
+            "B. guitar",
+            "C. picnic",
+            "D. festival"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. guitar\n👉 guitar nhấn trọng âm ở âm tiết thứ 2; movie, picnic, festival nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 141,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. loudly",
+            "B. market",
+            "C. decide",
+            "D. body"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. decide\n👉 decide nhấn trọng âm ở âm tiết thứ 2; loudly, market, body nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 142,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. medicine",
+            "B. funny",
+            "C. robot",
+            "D. giraffe"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. giraffe\n👉 giraffe nhấn trọng âm ở âm tiết thứ 2; medicine, funny, robot nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 143,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. October",
+            "B. other",
+            "C. winter",
+            "D. over"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. October\n👉 October nhấn trọng âm ở âm tiết thứ 2; other, winter, over nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 144,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. begin",
+            "B. relax",
+            "C. watching",
+            "D. important"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. watching\n👉 watching nhấn trọng âm ở âm tiết thứ 1; begin, relax, important nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 145,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. director",
+            "B. attention",
+            "C. American",
+            "D. flower"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. flower\n👉 flower nhấn trọng âm ở âm tiết thứ 1; director, attention, American nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 146,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. noodles",
+            "B. visit",
+            "C. adventure",
+            "D. city"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. adventure\n👉 adventure nhấn trọng âm ở âm tiết thứ 2; noodles, visit, city nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 147,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. asleep",
+            "B. tomato",
+            "C. goodbye",
+            "D. building"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. building\n👉 building nhấn trọng âm ở âm tiết thứ 1; asleep, tomato, goodbye nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 148,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. forget",
+            "B. transportation",
+            "C. competition",
+            "D. introduce"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. forget\n👉 forget nhấn trọng âm ở âm tiết thứ 2; transportation, competition, introduce nhấn ở âm tiết thứ 3."
+        },
+        {
+          "id": 149,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Monday",
+            "B. volleyball",
+            "C. Italian",
+            "D. breakfast"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Italian\n👉 Italian nhấn trọng âm ở âm tiết thứ 2; Monday, volleyball, breakfast nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 150,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. future",
+            "B. perform",
+            "C. afraid",
+            "D. behind"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. future\n👉 future nhấn trọng âm ở âm tiết thứ 1; perform, afraid, behind nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 151,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. headache",
+            "B. river",
+            "C. prepare",
+            "D. lemon"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. prepare\n👉 prepare nhấn trọng âm ở âm tiết thứ 2; headache, river, lemon nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 152,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. engineer",
+            "B. talking",
+            "C. sandwich",
+            "D. uncle"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. engineer\n👉 engineer nhấn trọng âm ở âm tiết thứ 3; talking, sandwich, uncle nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 153,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. chicken",
+            "B. never",
+            "C. mechanic",
+            "D. easy"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. mechanic\n👉 mechanic nhấn trọng âm ở âm tiết thứ 2; chicken, never, easy nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 154,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. invite",
+            "B. collect",
+            "C. alive",
+            "D. postcard"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. postcard\n👉 postcard nhấn trọng âm ở âm tiết thứ 1; invite, collect, alive nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 155,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. matter",
+            "B. sister",
+            "C. excuse",
+            "D. cooking"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. excuse\n👉 excuse nhấn trọng âm ở âm tiết thứ 2; matter, sister, cooking nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 156,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. teacher",
+            "B. without",
+            "C. potato",
+            "D. beside"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. teacher\n👉 teacher nhấn trọng âm ở âm tiết thứ 1; without, potato, beside nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 157,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. country",
+            "B. bicycle",
+            "C. arrive",
+            "D. learning"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. arrive\n👉 arrive nhấn trọng âm ở âm tiết thứ 2; country, bicycle, learning nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 158,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. celebration",
+            "B. station",
+            "C. mountain",
+            "D. quickly"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. celebration\n👉 celebration nhấn trọng âm ở âm tiết thứ 3; station, mountain, quickly nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 159,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. aloud",
+            "B. below",
+            "C. lion",
+            "D. polite"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. lion\n👉 lion nhấn trọng âm ở âm tiết thứ 1; aloud, below, polite nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 160,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. tennis",
+            "B. destroy",
+            "C. apple",
+            "D. number"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. destroy\n👉 destroy nhấn trọng âm ở âm tiết thứ 2; tennis, apple, number nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 161,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. exercise",
+            "B. writing",
+            "C. Brazil",
+            "D. rainy"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. Brazil\n👉 Brazil nhấn trọng âm ở âm tiết thứ 2; exercise, writing, rainy nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 162,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. musician",
+            "B. success",
+            "C. tornado",
+            "D. brother"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. brother\n👉 brother nhấn trọng âm ở âm tiết thứ 1; musician, success, tornado nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 163,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. magician",
+            "B. boring",
+            "C. electric",
+            "D. environment"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. boring\n👉 boring nhấn trọng âm ở âm tiết thứ 1; magician, electric, environment nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 164,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. candy",
+            "B. alone",
+            "C. picture",
+            "D. season"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. alone\n👉 alone nhấn trọng âm ở âm tiết thứ 2; candy, picture, season nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 165,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. weather",
+            "B. summer",
+            "C. dinner",
+            "D. designer"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. designer\n👉 designer nhấn trọng âm ở âm tiết thứ 2; weather, summer, dinner nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 166,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. football",
+            "B. flying",
+            "C. unusual",
+            "D. follow"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. unusual\n👉 unusual nhấn trọng âm ở âm tiết thứ 2; football, flying, follow nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 167,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. solution",
+            "B. apartment",
+            "C. Malaysian",
+            "D. sugar"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. sugar\n👉 sugar nhấn trọng âm ở âm tiết thứ 1; solution, apartment, Malaysian nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 168,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. listen",
+            "B. under",
+            "C. homework",
+            "D. Australian"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. Australian\n👉 Australian nhấn trọng âm ở âm tiết thứ 2; listen, under, homework nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 169,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. dancing",
+            "B. dessert",
+            "C. prefer",
+            "D. develop"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. dancing\n👉 dancing nhấn trọng âm ở âm tiết thứ 1; dessert, prefer, develop nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 170,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. pagoda",
+            "B. problem",
+            "C. story",
+            "D. soccer"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. pagoda\n👉 pagoda nhấn trọng âm ở âm tiết thứ 2; problem, story, soccer nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 171,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. after",
+            "B. expensive",
+            "C. enjoy",
+            "D. repeat"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. after\n👉 after nhấn trọng âm ở âm tiết thứ 1; expensive, enjoy, repeat nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 172,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. design",
+            "B. enough",
+            "C. waterfall",
+            "D. example"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. waterfall\n👉 waterfall nhấn trọng âm ở âm tiết thứ 1; design, enough, example nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 173,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. table",
+            "B. November",
+            "C. poster",
+            "D. snowy"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. November\n👉 November nhấn trọng âm ở âm tiết thứ 2; table, poster, snowy nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 174,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. activity",
+            "B. above",
+            "C. around",
+            "D. person"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. person\n👉 person nhấn trọng âm ở âm tiết thứ 1; activity, above, around nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 175,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. along",
+            "B. describe",
+            "C. today",
+            "D. lesson"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. lesson\n👉 lesson nhấn trọng âm ở âm tiết thứ 1; along, describe, today nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 176,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. piano",
+            "B. singer",
+            "C. museum",
+            "D. remember"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. singer\n👉 singer nhấn trọng âm ở âm tiết thứ 1; piano, museum, remember nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 177,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. astronaut",
+            "B. Friday",
+            "C. December",
+            "D. busy"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. December\n👉 December nhấn trọng âm ở âm tiết thứ 2; astronaut, Friday, busy nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 178,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. pencil",
+            "B. video",
+            "C. police",
+            "D. shower"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. police\n👉 police nhấn trọng âm ở âm tiết thứ 2; pencil, video, shower nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 179,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. Japan",
+            "B. character",
+            "C. cartoon",
+            "D. between"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. character\n👉 character nhấn trọng âm ở âm tiết thứ 1; Japan, cartoon, between nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 180,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. tower",
+            "B. scary",
+            "C. autumn",
+            "D. amazing"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. amazing\n👉 amazing nhấn trọng âm ở âm tiết thứ 2; tower, scary, autumn nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 181,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. many",
+            "B. comic",
+            "C. until",
+            "D. hamburger"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. until\n👉 until nhấn trọng âm ở âm tiết thứ 2; many, comic, hamburger nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 182,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. excited",
+            "B. cupcake",
+            "C. fantastic",
+            "D. hotel"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. cupcake\n👉 cupcake nhấn trọng âm ở âm tiết thứ 1; excited, fantastic, hotel nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 183,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. volunteer",
+            "B. September",
+            "C. together",
+            "D. explore"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. volunteer\n👉 volunteer nhấn trọng âm ở âm tiết thứ 3; September, together, explore nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 184,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. letter",
+            "B. question",
+            "C. because",
+            "D. village"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. because\n👉 because nhấn trọng âm ở âm tiết thứ 2; letter, question, village nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 185,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. away",
+            "B. correct",
+            "C. kangaroo",
+            "D. receive"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. kangaroo\n👉 kangaroo nhấn trọng âm ở âm tiết thứ 3; away, correct, receive nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 186,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. computer",
+            "B. skating",
+            "C. famous",
+            "D. badly"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. computer\n👉 computer nhấn trọng âm ở âm tiết thứ 2; skating, famous, badly nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 187,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. again",
+            "B. publication",
+            "C. ago",
+            "D. banana"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. publication\n👉 publication nhấn trọng âm ở âm tiết thứ 3; again, ago, banana nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 188,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. cucumber",
+            "B. noisy",
+            "C. careful",
+            "D. umbrella"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. umbrella\n👉 umbrella nhấn trọng âm ở âm tiết thứ 2; cucumber, noisy, careful nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 189,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. delicious",
+            "B. Japanese",
+            "C. afternoon",
+            "D. understand"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. delicious\n👉 delicious nhấn trọng âm ở âm tiết thứ 2; Japanese, afternoon, understand nhấn ở âm tiết thứ 3."
+        },
+        {
+          "id": 190,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. helping",
+            "B. hello",
+            "C. vacation",
+            "D. October"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. helping\n👉 helping nhấn trọng âm ở âm tiết thứ 1; hello, vacation, October nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 191,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. fever",
+            "B. information",
+            "C. cycling",
+            "D. grasshopper"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. information\n👉 information nhấn trọng âm ở âm tiết thứ 3; fever, cycling, grasshopper nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 192,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. practise",
+            "B. tomorrow",
+            "C. quarter",
+            "D. elephant"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. tomorrow\n👉 tomorrow nhấn trọng âm ở âm tiết thứ 2; practise, quarter, elephant nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 193,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. bottle",
+            "B. singing",
+            "C. review",
+            "D. website"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. review\n👉 review nhấn trọng âm ở âm tiết thứ 2; bottle, singing, website nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 194,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. permission",
+            "B. exciting",
+            "C. complete",
+            "D. spicy"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. spicy\n👉 spicy nhấn trọng âm ở âm tiết thứ 1; permission, exciting, complete nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 195,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. baby",
+            "B. daughter",
+            "C. another",
+            "D. carry"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. another\n👉 another nhấn trọng âm ở âm tiết thứ 2; baby, daughter, carry nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 196,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. about",
+            "B. cinema",
+            "C. rainforest",
+            "D. monkey"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. about\n👉 about nhấn trọng âm ở âm tiết thứ 2; cinema, rainforest, monkey nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 197,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. guitar",
+            "B. become",
+            "C. before",
+            "D. conversation"
+          ],
+          "correctAnswerIndex": 3,
+          "hint": "✅ D. conversation\n👉 conversation nhấn trọng âm ở âm tiết thứ 3; guitar, become, before nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 198,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. advice",
+            "B. balloon",
+            "C. violin",
+            "D. mechanic"
+          ],
+          "correctAnswerIndex": 2,
+          "hint": "✅ C. violin\n👉 violin nhấn trọng âm ở âm tiết thứ 3; advice, balloon, mechanic nhấn ở âm tiết thứ 2."
+        },
+        {
+          "id": 199,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. idea",
+            "B. salad",
+            "C. pyramid",
+            "D. menu"
+          ],
+          "correctAnswerIndex": 0,
+          "hint": "✅ A. idea\n👉 idea nhấn trọng âm ở âm tiết thứ 2; salad, pyramid, menu nhấn ở âm tiết thứ 1."
+        },
+        {
+          "id": 200,
+          "question": "Choose the word with a different stress pattern.",
+          "questionImageUrl": "",
+          "questionAudioUrl": "",
+          "choices": [
+            "A. lantern",
+            "B. excuse",
+            "C. spider",
+            "D. onion"
+          ],
+          "correctAnswerIndex": 1,
+          "hint": "✅ B. excuse\n👉 excuse nhấn trọng âm ở âm tiết thứ 2; lantern, spider, onion nhấn ở âm tiết thứ 1."
+        }
+      ]
+    }
+  ]
+}
