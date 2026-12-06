@@ -9,9 +9,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyarereadingtogether.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/holdhands.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/readtogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/playtogether.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareholdinghands.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarereadingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareplayingtogether.png"
         ],
         "imageNames": [
           "They are holding hands.",
@@ -43,9 +43,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imhelpingafriend.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/sayhello.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/clap.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/helpafriend.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresayinghello.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imclapping.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhelpingafriend.png"
         ],
         "imageNames": [
           "They are saying hello.",
@@ -60,9 +60,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imbowing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/eattogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/bow.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/saygoodbye.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareeatingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbowing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresayinggoodbye.png"
         ],
         "imageNames": [
           "They are eating together.",
@@ -94,9 +94,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imlaughing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/laugh.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/saygoodbye.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/highfive.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imlaughing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresayinggoodbye.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarehigh-fiving.png"
         ],
         "imageNames": [
           "I'm laughing.",
@@ -179,9 +179,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsmiling.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/smile.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/hug.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/bow.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsmiling.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhugging.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbowing.png"
         ],
         "imageNames": [
           "I'm smiling.",
@@ -196,9 +196,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsendingacard.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/sharetoys.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sendacard.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/callafriend.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresharingtoys.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsendingacard.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcallingafriend.png"
         ],
         "imageNames": [
           "They are sharing toys.",
@@ -264,9 +264,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imbowing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/laugh.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/bow.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/talk.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imlaughing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbowing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtalking.png"
         ],
         "imageNames": [
           "I'm laughing.",
@@ -332,9 +332,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyarehigh-fiving.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/whisper.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/highfive.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/laugh.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwhispering.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarehigh-fiving.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imlaughing.png"
         ],
         "imageNames": [
           "I'm whispering.",
@@ -349,9 +349,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsmiling.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/bow.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/whisper.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/smile.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbowing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwhispering.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsmiling.png"
         ],
         "imageNames": [
           "I'm bowing.",
@@ -519,9 +519,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyaresayinggoodbye.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/saygoodbye.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sendacard.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/hug.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresayinggoodbye.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsendingacard.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhugging.png"
         ],
         "imageNames": [
           "They are saying goodbye.",
@@ -536,9 +536,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imclapping.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/shakehands.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/clap.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sayhello.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareshakinghands.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imclapping.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresayinghello.png"
         ],
         "imageNames": [
           "They are shaking hands.",
@@ -553,9 +553,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwhispering.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/sendacard.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/whisper.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/shakehands.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsendingacard.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwhispering.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareshakinghands.png"
         ],
         "imageNames": [
           "I'm sending a card.",
@@ -570,9 +570,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imhugging.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/hug.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/walktogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/callafriend.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhugging.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarewalkingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcallingafriend.png"
         ],
         "imageNames": [
           "I'm hugging.",
@@ -621,9 +621,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyareeatingtogether.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/eattogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/highfive.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/laugh.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareeatingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarehigh-fiving.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imlaughing.png"
         ],
         "imageNames": [
           "They are eating together.",
@@ -638,9 +638,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imtalking.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/talk.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/readtogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sharetoys.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtalking.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarereadingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresharingtoys.png"
         ],
         "imageNames": [
           "I'm talking.",
@@ -655,9 +655,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyarewalkingtogether.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/playtogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sayhello.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/walktogether.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareplayingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresayinghello.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarewalkingtogether.png"
         ],
         "imageNames": [
           "They are playing together.",
@@ -672,9 +672,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imcallingafriend.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/callafriend.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/hug.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/clap.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcallingafriend.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhugging.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imclapping.png"
         ],
         "imageNames": [
           "I'm calling a friend.",
@@ -689,9 +689,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyarewalkingtogether.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/walktogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/highfive.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sendacard.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarewalkingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarehigh-fiving.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsendingacard.png"
         ],
         "imageNames": [
           "They are walking together.",
@@ -774,9 +774,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyaresayinghello.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/eattogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/holdhands.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sayhello.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareeatingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareholdinghands.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresayinghello.png"
         ],
         "imageNames": [
           "They are eating together.",
@@ -808,9 +808,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyaresayinggoodbye.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/holdhands.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/smile.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/saygoodbye.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareholdinghands.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsmiling.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresayinggoodbye.png"
         ],
         "imageNames": [
           "They are holding hands.",
@@ -876,9 +876,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyareshakinghands.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/saygoodbye.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/shakehands.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/helpafriend.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresayinggoodbye.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareshakinghands.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhelpingafriend.png"
         ],
         "imageNames": [
           "They are saying goodbye.",
@@ -893,9 +893,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyareplayingtogether.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/smile.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/playtogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/whisper.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsmiling.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareplayingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwhispering.png"
         ],
         "imageNames": [
           "I'm smiling.",
@@ -927,9 +927,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyaresayinghello.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/playtogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/bow.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sayhello.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareplayingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbowing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresayinghello.png"
         ],
         "imageNames": [
           "They are playing together.",
@@ -944,9 +944,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwhispering.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/sharetoys.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/whisper.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/helpafriend.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresharingtoys.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwhispering.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhelpingafriend.png"
         ],
         "imageNames": [
           "They are sharing toys.",
@@ -961,9 +961,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imtalking.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/talk.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/callafriend.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/walktogether.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtalking.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcallingafriend.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarewalkingtogether.png"
         ],
         "imageNames": [
           "I'm talking.",
@@ -978,9 +978,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imlaughing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/readtogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/eattogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/laugh.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarereadingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareeatingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imlaughing.png"
         ],
         "imageNames": [
           "They are reading together.",
@@ -995,9 +995,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyaresharingtoys.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/clap.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/smile.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sharetoys.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imclapping.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsmiling.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresharingtoys.png"
         ],
         "imageNames": [
           "I'm clapping.",
@@ -1029,9 +1029,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyareholdinghands.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/walktogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/talk.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/holdhands.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarewalkingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtalking.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareholdinghands.png"
         ],
         "imageNames": [
           "They are walking together.",
@@ -1046,9 +1046,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imhugging.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/hug.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/shakehands.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/readtogether.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhugging.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareshakinghands.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarereadingtogether.png"
         ],
         "imageNames": [
           "I'm hugging.",
@@ -1080,9 +1080,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyaresharingtoys.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/talk.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sharetoys.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/helpafriend.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtalking.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyaresharingtoys.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhelpingafriend.png"
         ],
         "imageNames": [
           "I'm talking.",
@@ -2328,9 +2328,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgoingshoppingwithmum.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/washthecar.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/goshoppingwithmum.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/waterthegarden.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingthecar.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingshoppingwithmum.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwateringthegarden.png"
         ],
         "imageNames": [
           "I'm washing the car.",
@@ -2379,9 +2379,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imdoingthelaundry.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/makebreakfast.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/readbedtimestories.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/dothelaundry.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/immakingbreakfast.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imreadingbedtimestories.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingthelaundry.png"
         ],
         "imageNames": [
           "I'm making breakfast.",
@@ -2430,9 +2430,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwashingthecar.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/washthecar.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cooktogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/tellastory.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingthecar.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarecookingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtellingastory.png"
         ],
         "imageNames": [
           "I'm washing the car.",
@@ -2481,9 +2481,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imfoldingclothes.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/havedinnertogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/setthetable.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/foldclothes.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarehavingdinnertogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsettingthetable.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imfoldingclothes.png"
         ],
         "imageNames": [
           "They are having dinner together.",
@@ -2583,9 +2583,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imreadingbedtimestories.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/kiss.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/readbedtimestories.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/setthetable.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imkissing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imreadingbedtimestories.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsettingthetable.png"
         ],
         "imageNames": [
           "I'm kissing.",
@@ -2668,9 +2668,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/immakingbreakfast.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/makebreakfast.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/washthecar.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watchtvtogether.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/immakingbreakfast.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingthecar.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarewatchingtvtogether.png"
         ],
         "imageNames": [
           "I'm making breakfast.",
@@ -2702,9 +2702,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyarewatchingtvtogether.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/setthetable.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/makebreakfast.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watchtvtogether.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsettingthetable.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/immakingbreakfast.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarewatchingtvtogether.png"
         ],
         "imageNames": [
           "I'm setting the table.",
@@ -2770,9 +2770,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imkissing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/washthecar.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/kiss.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/waterthegarden.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingthecar.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imkissing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwateringthegarden.png"
         ],
         "imageNames": [
           "I'm washing the car.",
@@ -2787,9 +2787,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyarehavingdinnertogether.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/havedinnertogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/visitgrandparents.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/dothelaundry.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarehavingdinnertogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imvisitinggrandparents.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingthelaundry.png"
         ],
         "imageNames": [
           "They are having dinner together.",
@@ -2804,9 +2804,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imtellingastory.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/tellastory.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/visitgrandparents.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/goshoppingwithmum.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtellingastory.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imvisitinggrandparents.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingshoppingwithmum.png"
         ],
         "imageNames": [
           "I'm telling a story.",
@@ -2855,9 +2855,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyarecookingtogether.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/dothelaundry.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/goshoppingwithmum.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cooktogether.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingthelaundry.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingshoppingwithmum.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarecookingtogether.png"
         ],
         "imageNames": [
           "I'm doing the laundry.",
@@ -2991,9 +2991,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imvisitinggrandparents.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/goshoppingwithmum.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/waterthegarden.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/visitgrandparents.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingshoppingwithmum.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwateringthegarden.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imvisitinggrandparents.png"
         ],
         "imageNames": [
           "I'm going shopping with Mum.",
@@ -3042,9 +3042,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwateringthegarden.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/waterthegarden.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/foldclothes.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cooktogether.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwateringthegarden.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imfoldingclothes.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarecookingtogether.png"
         ],
         "imageNames": [
           "I'm watering the garden.",
@@ -3076,9 +3076,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsettingthetable.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/foldclothes.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/setthetable.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/tellastory.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imfoldingclothes.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsettingthetable.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtellingastory.png"
         ],
         "imageNames": [
           "I'm folding clothes.",
@@ -3110,9 +3110,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyarecookingtogether.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/cooktogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/havedinnertogether.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watchtvtogether.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarecookingtogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarehavingdinnertogether.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarewatchingtvtogether.png"
         ],
         "imageNames": [
           "They are cooking together.",
@@ -3212,9 +3212,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/immakingbreakfast.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/tellastory.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/makebreakfast.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/readbedtimestories.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtellingastory.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/immakingbreakfast.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imreadingbedtimestories.png"
         ],
         "imageNames": [
           "I'm telling a story.",
@@ -3246,9 +3246,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwashingthecar.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/waterthegarden.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/kiss.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/washthecar.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwateringthegarden.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imkissing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingthecar.png"
         ],
         "imageNames": [
           "I'm watering the garden.",
@@ -3314,9 +3314,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgoingshoppingwithmum.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/setthetable.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/dothelaundry.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/goshoppingwithmum.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsettingthetable.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingthelaundry.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingshoppingwithmum.png"
         ],
         "imageNames": [
           "I'm setting the table.",
@@ -6813,9 +6813,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imjumpingforjoy.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/jumpforjoy.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/playchess.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/saysorry.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imjumpingforjoy.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/implayingchess.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsayingsorry.png"
         ],
         "imageNames": [
           "I'm jumping for joy.",
@@ -6864,9 +6864,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsayingsorry.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/saythankyou.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/jumpforjoy.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/saysorry.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsayingthankyou.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imjumpingforjoy.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsayingsorry.png"
         ],
         "imageNames": [
           "I'm saying thank you.",
@@ -7221,9 +7221,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsayingsorry.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/jumpforjoy.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/saysorry.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/saythankyou.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imjumpingforjoy.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsayingsorry.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsayingthankyou.png"
         ],
         "imageNames": [
           "I'm jumping for joy.",
@@ -7544,9 +7544,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsayingthankyou.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/jumpforjoy.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/wakeup.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/saythankyou.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imjumpingforjoy.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwakingup.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsayingthankyou.png"
         ],
         "imageNames": [
           "I'm jumping for joy.",
@@ -7595,9 +7595,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imjumpingforjoy.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/jumpforjoy.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/saysorry.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/flyakite.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imjumpingforjoy.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsayingsorry.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imflyingakite.png"
         ],
         "imageNames": [
           "I'm jumping for joy.",
@@ -9098,9 +9098,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imdrawing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/sing.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/draw.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/read.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsinging.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdrawing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imreading.png"
         ],
         "imageNames": [
           "I'm singing.",
@@ -9421,9 +9421,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwriting.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/draw.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/write.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/read.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdrawing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwriting.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imreading.png"
         ],
         "imageNames": [
           "I'm drawing.",
@@ -9778,9 +9778,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imreading.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/draw.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sing.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/read.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdrawing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsinging.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imreading.png"
         ],
         "imageNames": [
           "I'm drawing.",
@@ -9880,9 +9880,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsinging.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/draw.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/read.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sing.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdrawing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imreading.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsinging.png"
         ],
         "imageNames": [
           "I'm drawing.",
@@ -11213,9 +11213,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imcookingmeals.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/dothedishes.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/putaway.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cookmeals.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingthedishes.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/putitaway.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcookingmeals.png"
         ],
         "imageNames": [
           "I'm doing the dishes.",
@@ -11383,9 +11383,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imironing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/cookmeals.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/feedthepet.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/iron.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcookingmeals.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imfeedingthepet.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imironing.png"
         ],
         "imageNames": [
           "I'm cooking meals.",
@@ -11417,9 +11417,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imfeedingthepet.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/feedthepet.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sweepthefloor.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/makethebed.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imfeedingthepet.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsweepingthefloor.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/immakingthebed.png"
         ],
         "imageNames": [
           "I'm feeding the pet.",
@@ -11451,9 +11451,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imdoingthedishes.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/dothedishes.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/putaway.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takeouttherubbish.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingthedishes.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/putitaway.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingouttherubbish.png"
         ],
         "imageNames": [
           "I'm doing the dishes.",
@@ -11553,9 +11553,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imdoingthewashing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/feedthepet.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/dothewashing.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/makethebed.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imfeedingthepet.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingthewashing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/immakingthebed.png"
         ],
         "imageNames": [
           "I'm feeding the pet.",
@@ -11961,9 +11961,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/putitaway.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/putaway.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/dothewashing.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/dothedishes.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/putitaway.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingthewashing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingthedishes.png"
         ],
         "imageNames": [
           "Put it away.",
@@ -11995,9 +11995,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsweepingthefloor.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/makethebed.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sweepthefloor.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/iron.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/immakingthebed.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsweepingthefloor.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imironing.png"
         ],
         "imageNames": [
           "I'm making the bed.",
@@ -12063,9 +12063,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imtakingouttherubbish.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/takeouttherubbish.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/feedthepet.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/dothewashing.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingouttherubbish.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imfeedingthepet.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingthewashing.png"
         ],
         "imageNames": [
           "I'm taking out the rubbish.",
@@ -15800,9 +15800,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imbuildingmodels.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/readbooks.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/buildmodels.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/drawpictures.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imreadingbooks.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbuildingmodels.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdrawingpictures.png"
         ],
         "imageNames": [
           "I'm reading books.",
@@ -15817,9 +15817,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imhavingabarbecue.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/watchtv.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/collectstamps.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/haveabarbecue.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwatchingtv.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcollectingstamps.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavingabarbecue.png"
         ],
         "imageNames": [
           "I'm watching TV.",
@@ -16072,9 +16072,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwatchingtv.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/bakecupcakes.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/flyakite.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watchtv.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbakingcupcakes.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imflyingakite.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwatchingtv.png"
         ],
         "imageNames": [
           "I'm baking cupcakes.",
@@ -16089,9 +16089,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imdoingorigami.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/gocamping.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/doorigami.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/playchess.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingcamping.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingorigami.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/implayingchess.png"
         ],
         "imageNames": [
           "I'm going camping.",
@@ -16157,9 +16157,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsurfingtheinternet.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/playboardgames.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/surftheinternet.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/paint.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareplayingboardgames.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsurfingtheinternet.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/impainting.png"
         ],
         "imageNames": [
           "They are playing board games.",
@@ -16242,9 +16242,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theyarehavingasleepover.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/gofishing.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/haveasleepover.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watchtv.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingfishing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarehavingasleepover.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwatchingtv.png"
         ],
         "imageNames": [
           "I'm going fishing.",
@@ -16259,9 +16259,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imdrawingpictures.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/gocamping.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/listentomusic.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/drawpictures.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingcamping.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imlisteningtomusic.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdrawingpictures.png"
         ],
         "imageNames": [
           "I'm going camping.",
@@ -16276,9 +16276,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/impainting.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/paint.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/gobowling.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/goswimming.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/impainting.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingbowling.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingswimming.png"
         ],
         "imageNames": [
           "I'm painting.",
@@ -16293,9 +16293,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imdancing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/haveabarbecue.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/dance.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/rideabike.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavingabarbecue.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdancing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imridingabike.png"
         ],
         "imageNames": [
           "I'm having a barbecue.",
@@ -16310,9 +16310,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgoingshopping.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/goshopping.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/gocamping.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/drawpictures.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingshopping.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingcamping.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdrawingpictures.png"
         ],
         "imageNames": [
           "I'm going shopping.",
@@ -16412,9 +16412,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgoingice-skating.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/rideabike.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watertheflowers.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/goice-skating.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imridingabike.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwateringtheflowers.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingice-skating.png"
         ],
         "imageNames": [
           "I'm riding a bike.",
@@ -16429,9 +16429,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/implayingchess.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/goswimming.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/dance.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/playchess.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingswimming.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdancing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/implayingchess.png"
         ],
         "imageNames": [
           "I'm going swimming.",
@@ -16480,9 +16480,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgoingswimming.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/watertheflowers.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/goswimming.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takephotos.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwateringtheflowers.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingswimming.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingphotos.png"
         ],
         "imageNames": [
           "I'm watering the flowers.",
@@ -16497,9 +16497,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/implayingthepiano.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/surftheinternet.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/goice-skating.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/playthepiano.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsurfingtheinternet.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingice-skating.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/implayingthepiano.png"
         ],
         "imageNames": [
           "I'm surfing the Internet.",
@@ -16514,9 +16514,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgoingbowling.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/dance.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takephotos.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/gobowling.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdancing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingphotos.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingbowling.png"
         ],
         "imageNames": [
           "I'm dancing.",
@@ -16582,9 +16582,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imlisteningtomusic.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/playboardgames.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/haveasleepover.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/listentomusic.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyareplayingboardgames.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarehavingasleepover.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imlisteningtomusic.png"
         ],
         "imageNames": [
           "They are playing board games.",
@@ -16650,9 +16650,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imcollectingstamps.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/singkaraoke.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/collectstamps.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/goshopping.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsingingkaraoke.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcollectingstamps.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingshopping.png"
         ],
         "imageNames": [
           "I'm singing karaoke.",
@@ -16667,9 +16667,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imbakingcupcakes.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/watchtv.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/haveasleepover.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/bakecupcakes.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwatchingtv.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/theyarehavingasleepover.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbakingcupcakes.png"
         ],
         "imageNames": [
           "I'm watching TV.",
@@ -16718,9 +16718,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwateringtheflowers.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/goice-skating.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/doorigami.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watertheflowers.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingice-skating.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingorigami.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwateringtheflowers.png"
         ],
         "imageNames": [
           "I'm going ice-skating.",
@@ -18017,9 +18017,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imjumping.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/jump.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/run.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/throw.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imjumping.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imrunning.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imthrowing.png"
         ],
         "imageNames": [
           "I'm jumping.",
@@ -18051,9 +18051,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imthrowing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/swim.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/run.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/throw.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imswimming.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imrunning.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imthrowing.png"
         ],
         "imageNames": [
           "I'm swimming.",
@@ -18323,9 +18323,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imcheering.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/win.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/run.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cheer.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwinning.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imrunning.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcheering.png"
         ],
         "imageNames": [
           "I'm winning.",
@@ -18425,9 +18425,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwinning.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/kick.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/throw.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/win.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imkicking.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imthrowing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwinning.png"
         ],
         "imageNames": [
           "I'm kicking.",
@@ -18799,9 +18799,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imrunning.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/win.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/score.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/run.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwinning.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imscoring.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imrunning.png"
         ],
         "imageNames": [
           "I'm winning.",
@@ -18833,9 +18833,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imswimming.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/cheer.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/throw.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/swim.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcheering.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imthrowing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imswimming.png"
         ],
         "imageNames": [
           "I'm cheering.",
@@ -18867,9 +18867,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imkicking.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/kick.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/win.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cheer.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imkicking.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwinning.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcheering.png"
         ],
         "imageNames": [
           "I'm kicking.",
@@ -18901,9 +18901,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imcatching.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/throw.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/catch.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/kick.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imthrowing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcatching.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imkicking.png"
         ],
         "imageNames": [
           "I'm throwing.",
@@ -22706,9 +22706,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgoingtobedearly.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/gotobedearly.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/doexercise.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takemedicine.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingtobedearly.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingexercise.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingmedicine.png"
         ],
         "imageNames": [
           "I'm going to bed early.",
@@ -22723,9 +22723,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsneezing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/seeadentist.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/havearest.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sneeze.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imseeingadentist.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavingarest.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsneezing.png"
         ],
         "imageNames": [
           "I'm seeing a dentist.",
@@ -22893,9 +22893,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imcutting.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/doexercise.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingexercise.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/brushyourteeth.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cut.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcutting.png"
         ],
         "imageNames": [
           "I'm doing exercise.",
@@ -22927,9 +22927,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imtakingmedicine.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/seeadentist.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takemedicine.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/gotobedearly.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imseeingadentist.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingmedicine.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingtobedearly.png"
         ],
         "imageNames": [
           "I'm seeing a dentist.",
@@ -22961,8 +22961,8 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imdrinkingwarmwater.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/drinkwarmwater.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/getupearly.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdrinkingwarmwater.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgettingupearly.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/brushyourteeth.png"
         ],
         "imageNames": [
@@ -23029,9 +23029,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imseeingadentist.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/eatvegetables.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/seeadentist.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/doexercise.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imeatingvegetables.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imseeingadentist.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingexercise.png"
         ],
         "imageNames": [
           "I'm eating vegetables.",
@@ -23165,9 +23165,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imeatingvegetables.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/havearest.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/doexercise.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/eatvegetables.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavingarest.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingexercise.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imeatingvegetables.png"
         ],
         "imageNames": [
           "I'm having a rest.",
@@ -23234,8 +23234,8 @@
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe5/photos/washyourhands.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cut.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/gotobedearly.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcutting.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingtobedearly.png"
         ],
         "imageNames": [
           "Wash your hands.",
@@ -24702,9 +24702,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imblowingupballoons.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/decorate.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/blowupballoons.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/singsongs.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdecorating.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imblowingupballoons.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsingingsongs.png"
         ],
         "imageNames": [
           "I'm decorating.",
@@ -24872,9 +24872,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imvisitingrelatives.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/visitrelatives.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/wrappresents.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/blowupballoons.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imvisitingrelatives.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwrappingpresents.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imblowingupballoons.png"
         ],
         "imageNames": [
           "I'm visiting relatives.",
@@ -25110,9 +25110,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imdecorating.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/decorate.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/wrappresents.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cheer.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdecorating.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwrappingpresents.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcheering.png"
         ],
         "imageNames": [
           "I'm decorating.",
@@ -25161,9 +25161,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwrappingpresents.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/gotothepagoda.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/wrappresents.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/blowupballoons.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingtothepagoda.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwrappingpresents.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imblowingupballoons.png"
         ],
         "imageNames": [
           "I'm going to the pagoda.",
@@ -25229,9 +25229,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwatchingfireworks.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/wrappresents.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/throw.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watchfireworks.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwrappingpresents.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imthrowing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwatchingfireworks.png"
         ],
         "imageNames": [
           "I'm wrapping presents.",
@@ -25263,9 +25263,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgivingpresents.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/givepresents.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/decorate.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/throw.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgivingpresents.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdecorating.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imthrowing.png"
         ],
         "imageNames": [
           "I'm giving presents.",
@@ -25314,9 +25314,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imthrowing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/makebanhchung.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/throw.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/gotothepagoda.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/immakingbanhchung.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imthrowing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingtothepagoda.png"
         ],
         "imageNames": [
           "I'm making banh chung.",
@@ -25433,9 +25433,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imcleaningthehouse.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/givepresents.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watchfireworks.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cleanthehouse.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgivingpresents.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwatchingfireworks.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcleaningthehouse.png"
         ],
         "imageNames": [
           "I'm giving presents.",
@@ -25603,9 +25603,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsingingsongs.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/givepresents.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/singsongs.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/throw.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgivingpresents.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsingingsongs.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imthrowing.png"
         ],
         "imageNames": [
           "I'm giving presents.",
@@ -29748,9 +29748,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imflying.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/cut.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/fly.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/visitgrandparents.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcutting.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imflying.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imvisitinggrandparents.png"
         ],
         "imageNames": [
           "I'm cutting.",
@@ -31472,9 +31472,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwrapping.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/pick.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/recycle.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/wrap.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/impicking.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imrecycling.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwrapping.png"
         ],
         "imageNames": [
           "I'm picking.",
@@ -31506,9 +31506,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imcleaningup.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/pick.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cleanup.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/recycle.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/impicking.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcleaningup.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imrecycling.png"
         ],
         "imageNames": [
           "I'm picking.",
@@ -31710,9 +31710,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imrecycling.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/pickup.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cutdowntrees.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/recycle.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/pickitup.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcuttingdowntrees.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imrecycling.png"
         ],
         "imageNames": [
           "Pick it up.",
@@ -31778,9 +31778,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/impicking.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/planttrees.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cleanup.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/pick.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/implantingtrees.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcleaningup.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/impicking.png"
         ],
         "imageNames": [
           "I'm planting trees.",
@@ -31812,9 +31812,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/implanting.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/plant.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cleanup.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/recycle.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/implanting.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcleaningup.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imrecycling.png"
         ],
         "imageNames": [
           "I'm planting.",
@@ -31863,9 +31863,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/implantingtrees.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/recycle.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/planttrees.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/pick.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imrecycling.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/implantingtrees.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/impicking.png"
         ],
         "imageNames": [
           "I'm recycling.",
@@ -32203,9 +32203,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imcuttingdowntrees.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/cleanup.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/pickup.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cutdowntrees.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcleaningup.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/pickitup.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcuttingdowntrees.png"
         ],
         "imageNames": [
           "I'm cleaning up.",
@@ -36382,9 +36382,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsailing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/geton.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/drive.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sail.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgettingon.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdriving.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsailing.png"
         ],
         "imageNames": [
           "I'm getting on.",
@@ -36552,9 +36552,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imflying.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/fly.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/ride.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/row.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imflying.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imriding.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imrowing.png"
         ],
         "imageNames": [
           "I'm flying.",
@@ -36620,9 +36620,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imdriving.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/row.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/drive.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sail.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imrowing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdriving.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsailing.png"
         ],
         "imageNames": [
           "I'm rowing.",
@@ -36688,9 +36688,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imrowing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/drive.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/row.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/getoff.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdriving.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imrowing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgettingoff.png"
         ],
         "imageNames": [
           "I'm driving.",
@@ -36722,9 +36722,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imriding.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/ride.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/fly.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/walk.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imriding.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imflying.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwalking.png"
         ],
         "imageNames": [
           "I'm riding.",
@@ -36739,9 +36739,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgettingon.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/walk.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takeabus.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/geton.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwalking.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingabus.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgettingon.png"
         ],
         "imageNames": [
           "I'm walking.",
@@ -36824,9 +36824,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwalking.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/fly.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/row.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/walk.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imflying.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imrowing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwalking.png"
         ],
         "imageNames": [
           "I'm flying.",
@@ -38004,9 +38004,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imbuyingsouvenirs.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/packasuitcase.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/bookaroom.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/buysouvenirs.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/impackingasuitcase.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbookingaroom.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbuyingsouvenirs.png"
         ],
         "imageNames": [
           "I'm packing a suitcase.",
@@ -38021,9 +38021,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgoingsightseeing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/gosightseeing.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/checkin.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/bookaroom.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingsightseeing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcheckingin.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbookingaroom.png"
         ],
         "imageNames": [
           "I'm going sightseeing.",
@@ -38038,9 +38038,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imswimminginthesea.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/swiminthesea.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/bookaroom.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/packasuitcase.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imswimminginthesea.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbookingaroom.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/impackingasuitcase.png"
         ],
         "imageNames": [
           "I'm swimming in the sea.",
@@ -38072,9 +38072,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imbookingaroom.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/bookaroom.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/swiminthesea.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/buysouvenirs.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbookingaroom.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imswimminginthesea.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbuyingsouvenirs.png"
         ],
         "imageNames": [
           "I'm booking a room.",
@@ -38157,9 +38157,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/impackingasuitcase.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/gosightseeing.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/packasuitcase.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/swiminthesea.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingsightseeing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/impackingasuitcase.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imswimminginthesea.png"
         ],
         "imageNames": [
           "I'm going sightseeing.",
@@ -38242,9 +38242,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imcheckingin.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/checkin.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/gosightseeing.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/buysouvenirs.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcheckingin.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingsightseeing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbuyingsouvenirs.png"
         ],
         "imageNames": [
           "I'm checking in.",
@@ -42489,8 +42489,8 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imrepairing.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/repair.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/search.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imrepairing.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsearching.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/cleantheboard.png"
         ],
         "imageNames": [
@@ -44689,9 +44689,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imcombingmyhair.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/combmyhair.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/catchthebus.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/gotobed.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcombingmyhair.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcatchingthebus.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingtobed.png"
         ],
         "imageNames": [
           "I'm combing my hair.",
@@ -44706,9 +44706,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/implayingfootball.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/washmyhair.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/havedinner.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/playfootball.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingmyhair.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavingdinner.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/implayingfootball.png"
         ],
         "imageNames": [
           "I'm washing my hair.",
@@ -44740,9 +44740,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imcatchingthebus.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/havedinner.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/packmyschoolbag.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/catchthebus.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavingdinner.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/impackingmyschoolbag.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcatchingthebus.png"
         ],
         "imageNames": [
           "I'm having dinner.",
@@ -44757,9 +44757,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsweepingthefloor.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/dohomework.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sweepthefloor.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takeashower.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoinghomework.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsweepingthefloor.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingashower.png"
         ],
         "imageNames": [
           "I'm doing homework.",
@@ -44774,9 +44774,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imstudyingathome.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/dohousework.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/studyathome.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takeanap.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoinghousework.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imstudyingathome.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakinganap.png"
         ],
         "imageNames": [
           "I'm doing housework.",
@@ -44808,9 +44808,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imtakingthebus.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/putonshoes.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/wakeup.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takethebus.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imputtingonmyshoes.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwakingup.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingthebus.png"
         ],
         "imageNames": [
           "I'm putting on my shoes.",
@@ -44825,9 +44825,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwateringtheplants.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/watertheplants.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/listentomusic.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/setthealarm.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwateringtheplants.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imlisteningtomusic.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsettingthealarm.png"
         ],
         "imageNames": [
           "I'm watering the plants.",
@@ -44842,9 +44842,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgettingup.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/watertheplants.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/getup.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watchcartoons.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwateringtheplants.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgettingup.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwatchingcartoons.png"
         ],
         "imageNames": [
           "I'm watering the plants.",
@@ -44859,9 +44859,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwashingthedishes.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/sleep.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/washthedishes.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takeashower.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsleeping.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingthedishes.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingashower.png"
         ],
         "imageNames": [
           "I'm sleeping.",
@@ -44876,9 +44876,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwatchingtv.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/feedthedog.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/drawapicture.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watchtv.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imfeedingthedog.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdrawingapicture.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwatchingtv.png"
         ],
         "imageNames": [
           "I'm feeding the dog.",
@@ -44893,9 +44893,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgettingdressed.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/drinkmilk.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/getdressed.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/havelunch.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdrinkingmilk.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgettingdressed.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavinglunch.png"
         ],
         "imageNames": [
           "I'm drinking milk.",
@@ -44910,9 +44910,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgoinghome.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/washthedishes.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/goswimming.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/gohome.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingthedishes.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingswimming.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoinghome.png"
         ],
         "imageNames": [
           "I'm washing the dishes.",
@@ -44944,9 +44944,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imhavinglunch.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/helpparents.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takeanap.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/havelunch.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhelpingparents.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakinganap.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavinglunch.png"
         ],
         "imageNames": [
           "I'm helping parents.",
@@ -44961,9 +44961,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwashingmyface.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/brushteeth.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/tidymyroom.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/washface.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbrushingmyteeth.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtidyingmyroom.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingmyface.png"
         ],
         "imageNames": [
           "I'm brushing my teeth.",
@@ -44995,9 +44995,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imdoinghomework.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/wakeup.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/dohomework.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/walktoschool.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwakingup.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoinghomework.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwalkingtoschool.png"
         ],
         "imageNames": [
           "I'm waking up.",
@@ -45012,9 +45012,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imfeedingthedog.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/practisethepiano.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/feedthedog.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/washface.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/impractisingthepiano.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imfeedingthedog.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingmyface.png"
         ],
         "imageNames": [
           "I'm practising the piano.",
@@ -45029,9 +45029,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imtakinganap.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/haveabath.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takeanap.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/washmyhands.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavingabath.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakinganap.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingmyhands.png"
         ],
         "imageNames": [
           "I'm having a bath.",
@@ -45063,9 +45063,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwashingmyhair.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/washmyhair.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/playfootball.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/washmyhands.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingmyhair.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/implayingfootball.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingmyhands.png"
         ],
         "imageNames": [
           "I'm washing my hair.",
@@ -45097,9 +45097,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsayinggoodnight.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/takeoffshoes.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/setthealarm.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/saygoodnight.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingoffmyshoes.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsettingthealarm.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsayinggoodnight.png"
         ],
         "imageNames": [
           "I'm taking off my shoes.",
@@ -45131,9 +45131,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imreadingabook.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/putonshoes.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/washmyhair.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/readabook.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imputtingonmyshoes.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingmyhair.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imreadingabook.png"
         ],
         "imageNames": [
           "I'm putting on my shoes.",
@@ -45165,9 +45165,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imbrushingmyteeth.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/drawapicture.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/helpparents.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/brushteeth.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdrawingapicture.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhelpingparents.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbrushingmyteeth.png"
         ],
         "imageNames": [
           "I'm drawing a picture.",
@@ -45182,9 +45182,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imhavingabath.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/haveabath.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/studyathome.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/gohome.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavingabath.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imstudyingathome.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoinghome.png"
         ],
         "imageNames": [
           "I'm having a bath.",
@@ -45233,9 +45233,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imputtingonmyshoes.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/putonshoes.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/dohomework.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/feedthedog.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imputtingonmyshoes.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoinghomework.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imfeedingthedog.png"
         ],
         "imageNames": [
           "I'm putting on my shoes.",
@@ -45250,9 +45250,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgoingswimming.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/getup.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watertheplants.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/goswimming.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgettingup.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwateringtheplants.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingswimming.png"
         ],
         "imageNames": [
           "I'm getting up.",
@@ -45267,9 +45267,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imhelpingparents.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/gohome.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/havelunch.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/helpparents.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoinghome.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavinglunch.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhelpingparents.png"
         ],
         "imageNames": [
           "I'm going home.",
@@ -45284,9 +45284,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/impractisingthepiano.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/ridetoschool.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/combmyhair.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/practisethepiano.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imridingtoschool.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcombingmyhair.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/impractisingthepiano.png"
         ],
         "imageNames": [
           "I'm riding to school.",
@@ -45301,9 +45301,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwakingup.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/wakeup.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/catchthebus.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watchcartoons.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwakingup.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcatchingthebus.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwatchingcartoons.png"
         ],
         "imageNames": [
           "I'm waking up.",
@@ -45318,9 +45318,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imhavingbreakfast.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/helpmumcook.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/goswimming.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/havebreakfast.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhelpingmumcook.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingswimming.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavingbreakfast.png"
         ],
         "imageNames": [
           "I'm helping Mum cook.",
@@ -45335,9 +45335,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imtakingoffmyshoes.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/takeoffshoes.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takethebus.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/getdressed.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingoffmyshoes.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingthebus.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgettingdressed.png"
         ],
         "imageNames": [
           "I'm taking off my shoes.",
@@ -45352,9 +45352,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imtidyingmyroom.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/tidymyroom.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/helpmumcook.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/washface.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtidyingmyroom.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhelpingmumcook.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingmyface.png"
         ],
         "imageNames": [
           "I'm tidying my room.",
@@ -45369,9 +45369,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imgoingtobed.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/gotobed.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/studyathome.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/packmyschoolbag.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingtobed.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imstudyingathome.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/impackingmyschoolbag.png"
         ],
         "imageNames": [
           "I'm going to bed.",
@@ -45403,9 +45403,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imridingtoschool.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/practisethepiano.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/brushteeth.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/ridetoschool.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/impractisingthepiano.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imbrushingmyteeth.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imridingtoschool.png"
         ],
         "imageNames": [
           "I'm practising the piano.",
@@ -45420,9 +45420,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/immakingmybed.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/getdressed.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/makemybed.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/domorningexercise.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgettingdressed.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/immakingmybed.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingmorningexercise.png"
         ],
         "imageNames": [
           "I'm getting dressed.",
@@ -45437,9 +45437,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imdrinkingmilk.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/drinkmilk.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/domorningexercise.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/readabook.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdrinkingmilk.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingmorningexercise.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imreadingabook.png"
         ],
         "imageNames": [
           "I'm drinking milk.",
@@ -45454,9 +45454,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imlisteningtomusic.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/listentomusic.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/haveabath.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/saygoodnight.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imlisteningtomusic.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavingabath.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsayinggoodnight.png"
         ],
         "imageNames": [
           "I'm listening to music.",
@@ -45471,9 +45471,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwalkingtoschool.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/gotobed.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/walktoschool.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takethebus.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imgoingtobed.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwalkingtoschool.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingthebus.png"
         ],
         "imageNames": [
           "I'm going to bed.",
@@ -45488,9 +45488,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imtakingashower.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/makemybed.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watchtv.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takeashower.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/immakingmybed.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwatchingtv.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingashower.png"
         ],
         "imageNames": [
           "I'm making my bed.",
@@ -45505,9 +45505,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsettingthealarm.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/studymaths.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/readabook.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/setthealarm.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imstudyingmaths.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imreadingabook.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsettingthealarm.png"
         ],
         "imageNames": [
           "I'm studying maths.",
@@ -45522,9 +45522,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/impackingmyschoolbag.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/walktoschool.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/packmyschoolbag.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/walkthedog.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwalkingtoschool.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/impackingmyschoolbag.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwalkingthedog.png"
         ],
         "imageNames": [
           "I'm walking to school.",
@@ -45590,9 +45590,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imstudyingmaths.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/studymaths.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/playfootball.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/sleep.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imstudyingmaths.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/implayingfootball.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsleeping.png"
         ],
         "imageNames": [
           "I'm studying maths.",
@@ -45692,9 +45692,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imdoingmorningexercise.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/studymaths.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/domorningexercise.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/havebreakfast.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imstudyingmaths.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoingmorningexercise.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavingbreakfast.png"
         ],
         "imageNames": [
           "I'm studying maths.",
@@ -45726,9 +45726,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imsleeping.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/sleep.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/takeoffshoes.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/washthedishes.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsleeping.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imtakingoffmyshoes.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingthedishes.png"
         ],
         "imageNames": [
           "I'm sleeping.",
@@ -45743,9 +45743,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwalkingthedog.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/ridetoschool.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/combmyhair.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/walkthedog.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imridingtoschool.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcombingmyhair.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwalkingthedog.png"
         ],
         "imageNames": [
           "I'm riding to school.",
@@ -45760,9 +45760,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imdoinghousework.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/saygoodnight.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/dohousework.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/havebreakfast.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsayinggoodnight.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdoinghousework.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imhavingbreakfast.png"
         ],
         "imageNames": [
           "I'm saying good night.",
@@ -45777,9 +45777,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imwatchingcartoons.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/sweepthefloor.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/watchcartoons.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/drinkmilk.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imsweepingthefloor.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwatchingcartoons.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imdrinkingmilk.png"
         ],
         "imageNames": [
           "I'm sweeping the floor.",
@@ -50228,8 +50228,8 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/addthem.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/washthedishes.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/add.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imwashingthedishes.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/addthem.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/lookattheboard.png"
         ],
         "imageNames": [
@@ -51477,8 +51477,8 @@
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe5/photos/look.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/hear.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/touch.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/icanhearit.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/icantouchit.png"
         ],
         "imageNames": [
           "Look.",
@@ -52207,9 +52207,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/icansmellit.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/smell.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/icansmellit.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/look.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/touch.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/icantouchit.png"
         ],
         "imageNames": [
           "I can smell it.",
@@ -52275,9 +52275,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/icanhearit.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/touch.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/smell.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/hear.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/icantouchit.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/icansmellit.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/icanhearit.png"
         ],
         "imageNames": [
           "I can touch it.",
@@ -52446,8 +52446,8 @@
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe5/photos/look.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/hear.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/touch.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/icanhearit.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/icantouchit.png"
         ],
         "imageNames": [
           "Look.",
@@ -53643,8 +53643,8 @@
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe5/photos/readaloud.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cut.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/handin.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcutting.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/handitin.png"
         ],
         "imageNames": [
           "Read aloud.",
@@ -53676,7 +53676,7 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/colourthepicture.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/answer.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/answerit.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/writeontheboard.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/colourthepicture.png"
         ],
@@ -53711,7 +53711,7 @@
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe5/photos/openyourbook.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/answer.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/answerit.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/lineup.png"
         ],
         "imageNames": [
@@ -53727,7 +53727,7 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/sitdown.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/spell.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/spellit.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/openyourbook.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/sitdown.png"
         ],
@@ -53967,7 +53967,7 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe5/photos/raiseyourhand.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/sitdown.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/crossout.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/crossitout.png"
         ],
         "imageNames": [
           "Raise your hand.",
@@ -54017,8 +54017,8 @@
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe5/photos/colourthepicture.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/spell.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/handin.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/spellit.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/handitin.png"
         ],
         "imageNames": [
           "Colour the picture.",
@@ -54067,7 +54067,7 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/answerit.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/answer.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/answerit.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/listen.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/lookattheboard.png"
         ],
@@ -54356,7 +54356,7 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/openyourbook.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/crossout.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/crossitout.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/openyourbook.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/sitdown.png"
         ],
@@ -54375,7 +54375,7 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe5/photos/listen.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/sitdown.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/crossout.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/crossitout.png"
         ],
         "imageNames": [
           "Listen.",
@@ -54492,9 +54492,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imcutting.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/say.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/crossout.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cut.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/sayit.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/crossitout.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcutting.png"
         ],
         "imageNames": [
           "Say it.",
@@ -54528,7 +54528,7 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe5/photos/colourthepicture.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/cleantheboard.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/answer.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/answerit.png"
         ],
         "imageNames": [
           "Colour the picture.",
@@ -54578,7 +54578,7 @@
         "question": "",
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe5/photos/goout.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/cut.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcutting.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/raiseyourhand.png"
         ],
         "imageNames": [
@@ -54628,9 +54628,9 @@
         "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/sayit.mp3",
         "question": "",
         "imageUrls": [
-          "https://hoangminhtiendev.github.io/ioe5/photos/cut.png",
+          "https://hoangminhtiendev.github.io/ioe5/photos/imcutting.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/point.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/say.png"
+          "https://hoangminhtiendev.github.io/ioe5/photos/sayit.png"
         ],
         "imageNames": [
           "I'm cutting.",
