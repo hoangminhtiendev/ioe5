@@ -1476,8 +1476,8 @@
           ""
         ],
         "imageNames": [
+          "I seldom visit my olive flat.",
           "I seldom visit my outside flat.",
-          "I seldom visit my open flat.",
           "I seldom visit my old flat."
         ],
         "correctIndex": 2,
@@ -1629,8 +1629,8 @@
           ""
         ],
         "imageNames": [
-          "She is fair than my old friend.",
-          "She is friendly than my old friend.",
+          "She is foggier than my old friend.",
+          "She is faster than my old friend.",
           "She is friendlier than my old friend."
         ],
         "correctIndex": 2,
@@ -1748,8 +1748,8 @@
           ""
         ],
         "imageNames": [
-          "She is fair than my old friends.",
-          "She is funny than my old friends.",
+          "She is fatter than my old friends.",
+          "She is foggier than my old friends.",
           "She is funnier than my old friends."
         ],
         "correctIndex": 2,
@@ -1808,7 +1808,7 @@
       },
       {
         "id": 1667,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/shemovedtohanoilateyear.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/shemovedtohanoilastyear.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -1816,12 +1816,12 @@
           ""
         ],
         "imageNames": [
-          "She moved to Hanoi last year.",
-          "She moved to Hue late year.",
-          "She moved to Hanoi late year."
+          "She moved to Hue last year.",
+          "She moved to Haiphong last year.",
+          "She moved to Hanoi last year."
         ],
         "correctIndex": 2,
-        "hint": "She moved to Hanoi late year: Cô ấy chuyển đến Hà Nội cuối năm"
+        "hint": "She moved to Hanoi last year: Cô ấy chuyển đến Hà Nội cuối năm"
       },
       {
         "id": 1668,
@@ -2551,12 +2551,12 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe5/photos/thebabyiscryinginthecradle.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/thebabyissleepinginthecradle.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/thebabyissleepinginthestroller.png"
+          "#N/A"
         ],
         "imageNames": [
           "The baby is crying in the cradle.",
           "The baby is sleeping in the cradle.",
-          "The baby is sleeping in the stroller."
+          "The baby is sleeping in the closet."
         ],
         "correctIndex": 1,
         "hint": "The baby is sleeping in the cradle: Em bé đang ngủ trong nôi."
@@ -3762,8 +3762,8 @@
         ],
         "imageNames": [
           "Her husband's mum works in a bakery.",
-          "Her husband's mum works in a baby.",
-          "Her husband's mum works in a bank."
+          "Her husband's mum works in a bank.",
+          "Her husband's mum works in a basket."
         ],
         "correctIndex": 0,
         "hint": "Her husband's mum works in a bakery: Mẹ chồng cô ấy làm ở tiệm bánh"
@@ -3778,7 +3778,7 @@
           ""
         ],
         "imageNames": [
-          "Dad is feeding the fan.",
+          "Dad is feeding the five.",
           "Dad is feeding the fish.",
           "Dad is fixing the fan."
         ],
@@ -3933,7 +3933,7 @@
         "imageNames": [
           "Dad used to clean on Sundays.",
           "Dad used to cook on Sundays.",
-          "Dad usually cook on Sundays."
+          "Dad usually cooks on Sundays."
         ],
         "correctIndex": 0,
         "hint": "Dad used to clean on Sundays: Trước đây bố hay dọn nhà ngày Chủ nhật"
@@ -4051,7 +4051,7 @@
         ],
         "imageNames": [
           "My cousins are playing in Mum's yard.",
-          "My cousins are planting in my yard.",
+          "My cousins are present in my yard.",
           "My cousins are playing in my yard."
         ],
         "correctIndex": 2,
@@ -4169,8 +4169,8 @@
           ""
         ],
         "imageNames": [
+          "Her husband works in a battery.",
           "Her husband works in a bakery.",
-          "Her husband works in a baby.",
           "Her husband works in a bank."
         ],
         "correctIndex": 2,
@@ -4348,7 +4348,7 @@
       },
       {
         "id": 1751,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/dadusuallycookonsundays.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/dadusuallycooksonsundays.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -4356,12 +4356,12 @@
           ""
         ],
         "imageNames": [
-          "Dad usually cook on Sundays.",
+          "Dad usually cooks on Sundays.",
           "Dad used to clean on Sundays.",
-          "Dad usually clean on Sundays."
+          "Dad usually cleans on Sundays."
         ],
         "correctIndex": 0,
-        "hint": "Dad usually cook on Sundays: Bố thường nấu ăn ngày Chủ nhật"
+        "hint": "Dad usually cooks on Sundays: Bố thường nấu ăn ngày Chủ nhật"
       },
       {
         "id": 1752,
@@ -8331,9 +8331,9 @@
           ""
         ],
         "imageNames": [
-          "He is bitter than his best friend.",
+          "He is blonder than his best friend.",
           "He is brighter than his best friend.",
-          "He is brave than his best friend."
+          "He is bigger than his best friend."
         ],
         "correctIndex": 1,
         "hint": "He is brighter than his best friend: Cậu ấy sáng dạ hơn bạn thân"
@@ -10370,7 +10370,7 @@
       },
       {
         "id": 1909,
-        "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/howmanylockersaretherethere.mp3",
+        "audioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/howmanylockersaretherehere.mp3",
         "question": "",
         "imageUrls": [
           "",
@@ -10379,11 +10379,11 @@
         ],
         "imageNames": [
           "How many lessons are there today?",
-          "How many lockers are there there?",
-          "How many lessons are there there?"
+          "How many lockers are there here?",
+          "How many lessons are there here?"
         ],
         "correctIndex": 1,
-        "hint": "How many lockers are there there?: Ở đó có bao nhiêu tủ đồ?"
+        "hint": "How many lockers are there here?: Ở đó có bao nhiêu tủ đồ?"
       },
       {
         "id": 1910,
@@ -10515,7 +10515,7 @@
         ],
         "imageNames": [
           "How many lessons are there today?",
-          "How many lockers are there there?",
+          "How many lockers are there here?",
           "How many lockers are there today?"
         ],
         "correctIndex": 0,
@@ -13071,9 +13071,9 @@
           ""
         ],
         "imageNames": [
-          "The washing machine is brave.",
+          "The washing machine is back.",
           "The washing machine is broken.",
-          "The washing machine is big."
+          "The washing machine is brown."
         ],
         "correctIndex": 1,
         "hint": "The washing machine is broken: Máy giặt bị hỏng"
@@ -19995,8 +19995,8 @@
         ],
         "imageNames": [
           "We clapped for the whole team.",
-          "We clapped for the wash team.",
-          "We clapped for the white team."
+          "We clapped for the windy team.",
+          "We clapped for the well team."
         ],
         "correctIndex": 0,
         "hint": "We clapped for the whole team: Chúng mình vỗ tay cho cả đội"
@@ -23731,7 +23731,7 @@
           ""
         ],
         "imageNames": [
-          "She sleeps a lot at night.",
+          "She sleeps a lot at nine.",
           "She sleeps a lot at noon.",
           "She sneezes a lot at noon."
         ],
@@ -24106,8 +24106,8 @@
         ],
         "imageNames": [
           "He should sleep at his house.",
-          "He should sleep at his hand.",
-          "He should sleep at his headache."
+          "He should sleep at his hospital.",
+          "He should sleep at his helicopter."
         ],
         "correctIndex": 0,
         "hint": "He should sleep at his house: Cậu ấy nên ngủ ở nhà mình"
@@ -24122,7 +24122,7 @@
           ""
         ],
         "imageNames": [
-          "I have a reading nose.",
+          "I have a root nose.",
           "I have a rash nose.",
           "I have a runny nose."
         ],
@@ -24243,7 +24243,7 @@
         "imageNames": [
           "Wear a mask when you go out.",
           "Wear a mac when you go outside.",
-          "Wear a mask when you go outside."
+          "Wear a necklace when you go outside."
         ],
         "correctIndex": 1,
         "hint": "Wear a mac when you go outside: Mặc áo mưa khi ra bên ngoài"
@@ -30213,8 +30213,8 @@
         ],
         "imageNames": [
           "A bear is heavier than me.",
-          "A bear is hot than me.",
-          "A bear is high than me."
+          "A bear is healthier than me.",
+          "A bear is houser than me."
         ],
         "correctIndex": 0,
         "hint": "A bear is heavier than me: Con gấu nặng hơn mình"
@@ -30247,8 +30247,8 @@
         ],
         "imageNames": [
           "Elephants are larger than horses.",
-          "Elephants are light than horses.",
-          "Elephants are like than horses."
+          "Elephants are lazier than horses.",
+          "Elephants are laster than horses."
         ],
         "correctIndex": 0,
         "hint": "Elephants are larger than horses: Voi to hơn ngựa"
@@ -30265,7 +30265,7 @@
         "imageNames": [
           "My duck likes paddling in water.",
           "My dog likes playing in water.",
-          "My duck likes playing in water."
+          "My duck likes pharmacy in water."
         ],
         "correctIndex": 0,
         "hint": "My duck likes paddling in water: Vịt của mình thích bơi lội dưới nước"
@@ -30331,8 +30331,8 @@
           ""
         ],
         "imageNames": [
-          "The horse is in the starfish.",
-          "The horse is in the squirrel.",
+          "The horse is in the station.",
+          "The horse is in the scale.",
           "The horse is in the stable."
         ],
         "correctIndex": 2,
@@ -30688,8 +30688,8 @@
           ""
         ],
         "imageNames": [
-          "The baby bird is hundred.",
           "The baby bird is humid.",
+          "The baby bird is heavy.",
           "The baby bird is hungry."
         ],
         "correctIndex": 2,
@@ -30843,7 +30843,7 @@
         "imageNames": [
           "My duck likes playing in water.",
           "My dog likes playing in water.",
-          "My dog likes paddling in water."
+          "My dog likes pool in water."
         ],
         "correctIndex": 1,
         "hint": "My dog likes playing in water: Chó của mình thích chơi dưới nước"
@@ -30960,8 +30960,8 @@
           ""
         ],
         "imageNames": [
-          "Elephants are like than hippos.",
-          "Elephants are lazy than hippos.",
+          "Elephants are laster than hippos.",
+          "Elephants are luckier than hippos.",
           "Elephants are lazier than hippos."
         ],
         "correctIndex": 2,
@@ -31250,8 +31250,8 @@
         ],
         "imageNames": [
           "A buffalo is hairier than me.",
-          "A buffalo is hot than me.",
-          "A buffalo is head than me."
+          "A buffalo is harder than me.",
+          "A buffalo is humidder than me."
         ],
         "correctIndex": 0,
         "hint": "A buffalo is hairier than me: Con trâu nhiều lông hơn mình"
@@ -34867,8 +34867,8 @@
           ""
         ],
         "imageNames": [
-          "We read about Antarctica this wing.",
-          "We read about Antarctica this wallet.",
+          "We read about Antarctica this weather.",
+          "We read about Antarctica this well.",
           "We read about Antarctica this week."
         ],
         "correctIndex": 2,
@@ -36966,8 +36966,8 @@
         ],
         "imageNames": [
           "Walking is safer than car trips.",
-          "Walking is sour than car trips.",
-          "Walking is silver than car trips."
+          "Walking is sadder than car trips.",
+          "Walking is softer than car trips."
         ],
         "correctIndex": 0,
         "hint": "Walking is safer than car trips: Đi bộ an toàn hơn đi ô tô"
@@ -37390,9 +37390,9 @@
           ""
         ],
         "imageNames": [
-          "Walking is salt than cycling.",
+          "Walking is softer than cycling.",
           "Walking is slower than cycling.",
-          "Walking is silver than cycling."
+          "Walking is stickier than cycling."
         ],
         "correctIndex": 1,
         "hint": "Walking is slower than cycling: Đi bộ chậm hơn đạp xe"
@@ -39284,8 +39284,8 @@
           ""
         ],
         "imageNames": [
-          "The tourist is home.",
-          "The tourist is hundred.",
+          "The tourist is handsome.",
+          "The tourist is house.",
           "The tourist is hungry."
         ],
         "correctIndex": 2,
@@ -39369,7 +39369,7 @@
           ""
         ],
         "imageNames": [
-          "We ate at night.",
+          "We antlers at night.",
           "We asked for help at night.",
           "We arrived at night."
         ],
@@ -39403,8 +39403,8 @@
           ""
         ],
         "imageNames": [
+          "We'll video the opposite city.",
           "We'll video the olive city.",
-          "We'll video the open city.",
           "We'll video the old city."
         ],
         "correctIndex": 2,
@@ -43958,7 +43958,7 @@
         "imageNames": [
           "Flying cars may be common.",
           "Flying cars may be cheap.",
-          "Flying cars may be clean."
+          "Flying cars may be car."
         ],
         "correctIndex": 0,
         "hint": "Flying cars may be common: Ô tô bay có thể phổ biến"
@@ -44161,7 +44161,7 @@
         ],
         "imageNames": [
           "Flying cars may be common.",
-          "Flying cars may be clean.",
+          "Flying cars may be crab.",
           "Flying cars may be cheap."
         ],
         "correctIndex": 2,
@@ -45048,12 +45048,12 @@
         "imageUrls": [
           "https://hoangminhtiendev.github.io/ioe5/photos/thechildrengocyclingonsaturday.png",
           "https://hoangminhtiendev.github.io/ioe5/photos/thechildrengoswimmingonsaturday.png",
-          "https://hoangminhtiendev.github.io/ioe5/photos/thechildrengoswimmingonsunday.png"
+          "#N/A"
         ],
         "imageNames": [
           "The children go cycling on Saturday.",
           "The children go swimming on Saturday.",
-          "The children go swimming on Sunday."
+          "The children go swimming on sandcastle."
         ],
         "correctIndex": 1,
         "hint": "The children go swimming on Saturday: Trẻ em đi bơi thứ Bảy."
@@ -48067,8 +48067,8 @@
           ""
         ],
         "imageNames": [
-          "The shop is open until night.",
-          "The shop is open until nine.",
+          "The shop is one until noon.",
+          "The shop is oval until noon.",
           "The shop is open until noon."
         ],
         "correctIndex": 2,
@@ -48221,8 +48221,8 @@
         ],
         "imageNames": [
           "The shop is open until nine.",
-          "The shop is open until night.",
-          "The shop is open until noon."
+          "The shop is olive until nine.",
+          "The shop is one until nine."
         ],
         "correctIndex": 0,
         "hint": "The shop is open until nine: Cửa hàng mở đến chín giờ"
@@ -48647,7 +48647,7 @@
         "imageNames": [
           "Library time is at noon.",
           "Lesson time is at noon.",
-          "Lunch time is at noon."
+          "lawyer time is at noon."
         ],
         "correctIndex": 1,
         "hint": "Lesson time is at noon: Giờ học là giữa trưa"

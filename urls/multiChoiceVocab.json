@@ -444,9 +444,9 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/amanisknockingatthedoor.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. A man is knocking at the dog.",
-          "B. A man is knocking at the deer.",
-          "C. A man is knocking at the duck.",
+          "A. A man is knocking at the dishwasher.",
+          "B. A man is knocking at the drone.",
+          "C. A man is knocking at the desk.",
           "D. A man is knocking at the door."
         ],
         "correctAnswerIndex": 3,
@@ -997,10 +997,10 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/myparentsaredancingatawedding.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. My parents are dancing at a wife.",
-          "B. My parents are dancing at a wing.",
+          "A. My parents are dancing at a weightlifting.",
+          "B. My parents are dancing at a winter.",
           "C. My parents are dancing at a wedding.",
-          "D. My parents are dancing at a wardrobe."
+          "D. My parents are dancing at a wall."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. My parents are dancing at a wedding.\n👉 My parents are dancing at a wedding.\nBố mẹ mình đang khiêu vũ ở đám cưới."
@@ -1068,9 +1068,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/herhusbandworksinabank.mp3",
         "choices": [
           "A. Her husband works in a bank.",
-          "B. Her husband works in a bakery.",
-          "C. Her husband works in a bride.",
-          "D. Her husband works in a brother."
+          "B. Her husband works in a bin.",
+          "C. Her husband works in a book.",
+          "D. Her husband works in a bakery."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. Her husband works in a bank.\n👉 🎧 Bài nghe: Her husband works in a bank.\nChồng cô ấy làm ở ngân hàng."
@@ -1221,9 +1221,9 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/thebabyissleepinginthecradle.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The baby is sleeping in the candle.",
-          "B. The baby is sleeping in the children.",
-          "C. The baby is sleeping in the couple.",
+          "A. The baby is sleeping in the canoe.",
+          "B. The baby is sleeping in the closet.",
+          "C. The baby is sleeping in the chair.",
           "D. The baby is sleeping in the cradle."
         ],
         "correctAnswerIndex": 3,
@@ -1263,10 +1263,10 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/thefamilyishavingdinneratthetable.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The family is having dinner at the toilet.",
-          "B. The family is having dinner at the tape.",
+          "A. The family is having dinner at the tower.",
+          "B. The family is having dinner at the temple.",
           "C. The family is having dinner at the table.",
-          "D. The family is having dinner at the television."
+          "D. The family is having dinner at the toilet."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The family is having dinner at the table.\n👉 The family is having dinner at the table.\nCả nhà đang ăn tối ở bàn."
@@ -1347,10 +1347,10 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/mumandherdaughterareshoppingatthesupermarket.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. Mum and her daughter are shopping at the sister.",
-          "B. Mum and her daughter are shopping at the son.",
+          "A. Mum and her daughter are shopping at the street.",
+          "B. Mum and her daughter are shopping at the star.",
           "C. Mum and her daughter are shopping at the supermarket.",
-          "D. Mum and her daughter are shopping at the stroller."
+          "D. Mum and her daughter are shopping at the submarine."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. Mum and her daughter are shopping at the supermarket.\n👉 Mum and her daughter are shopping at the supermarket.\nMẹ và con gái đang mua sắm ở siêu thị."
@@ -2789,9 +2789,9 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/thelazycatissleepingonthesofa.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The lazy cat is sleeping on the sink.",
-          "B. The lazy cat is sleeping on the shower.",
-          "C. The lazy cat is sleeping on the stool.",
+          "A. The lazy cat is sleeping on the shelf.",
+          "B. The lazy cat is sleeping on the stool.",
+          "C. The lazy cat is sleeping on the sigh.",
           "D. The lazy cat is sleeping on the sofa."
         ],
         "correctAnswerIndex": 3,
@@ -3209,9 +3209,9 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/heisyawningathisdesk.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. He is yawning at his doll.",
+          "A. He is yawning at his drawer.",
           "B. He is yawning at his desk.",
-          "C. He is yawning at his drawer.",
+          "C. He is yawning at his door.",
           "D. He is yawning at his drone."
         ],
         "correctAnswerIndex": 1,
@@ -4014,9 +4014,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/ioftenreadinthelibrary.mp3",
         "choices": [
-          "A. I often read in the llama.",
-          "B. I often read in the librarian.",
-          "C. I often read in the lifeguard.",
+          "A. I often read in the lobby.",
+          "B. I often read in the lake.",
+          "C. I often read in the lamp.",
           "D. I often read in the library."
         ],
         "correctAnswerIndex": 3,
@@ -4581,10 +4581,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thekeysareinthedrawer.mp3",
         "choices": [
-          "A. The keys are in the dishwasher.",
+          "A. The keys are in the desk.",
           "B. The keys are in the drawer.",
-          "C. The keys are in the dragon.",
-          "D. The keys are in the desk."
+          "C. The keys are in the digger.",
+          "D. The keys are in the dishwasher."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. The keys are in the drawer.\n👉 🎧 Bài nghe: The keys are in the drawer.\nChìa khóa ở trong ngăn kéo."
@@ -4861,9 +4861,9 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/mumiscookinginthekitchen.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. Mum is cooking in the kangaroo.",
-          "B. Mum is cooking in the kitten.",
-          "C. Mum is cooking in the kettle.",
+          "A. Mum is cooking in the canteen.",
+          "B. Mum is cooking in the aquarium.",
+          "C. Mum is cooking in the classroom.",
           "D. Mum is cooking in the kitchen."
         ],
         "correctAnswerIndex": 3,
@@ -6723,10 +6723,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/sheisflyingakiteonthehill.mp3",
         "choices": [
-          "A. She is flying a kitten on the hill.",
-          "B. She is flying a kitchen on the hill.",
+          "A. She is flying a kite on the hoof.",
+          "B. She is flying a kite on the hare.",
           "C. She is flying a kite on the hill.",
-          "D. She is flying a king on the hill."
+          "D. She is flying a kite on the hail."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. She is flying a kite on the hill.\n👉 🎧 Bài nghe: She is flying a kite on the hill.\nCô ấy thả diều trên đồi."
@@ -6814,10 +6814,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/canyoucatchtheball.mp3",
         "choices": [
-          "A. Can you catch the badminton?",
+          "A. Can you catch the bear?",
           "B. Can you catch the bat?",
           "C. Can you catch the ball?",
-          "D. Can you catch the board?"
+          "D. Can you catch the buffalo?"
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. Can you catch the ball?\n👉 🎧 Bài nghe: Can you catch the ball?\nBạn bắt được bóng không?."
@@ -7053,9 +7053,9 @@
         "questionAudioUrl": "",
         "choices": [
           "A. They are cycling up a hill.",
-          "B. They are cycling up a helmet.",
-          "C. They are cycling up a heavy.",
-          "D. They are cycling up a hourglass."
+          "B. They are cycling up a headache.",
+          "C. They are cycling up a hail.",
+          "D. They are cycling up a heart."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. They are cycling up a hill.\n👉 They are cycling up a hill.\nHọ đạp xe lên đồi."
@@ -7164,10 +7164,10 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/theboyiskickingtheballintothenet.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The boy is kicking the ball into the night.",
-          "B. The boy is kicking the ball into the nose.",
+          "A. The boy is kicking the ball into the notepad.",
+          "B. The boy is kicking the ball into the niece.",
           "C. The boy is kicking the ball into the net.",
-          "D. The boy is kicking the ball into the nurse."
+          "D. The boy is kicking the ball into the ninth."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The boy is kicking the ball into the net.\n👉 The boy is kicking the ball into the net.\nCậu bé sút bóng vào lưới."
@@ -7361,9 +7361,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/dontkicktheballintheclass.mp3",
         "choices": [
           "A. Don't kick the ball in the class.",
-          "B. Don't kick the bone in the class.",
-          "C. Don't kick the badminton in the class.",
-          "D. Don't kick the bat in the class."
+          "B. Don't kick the ball in the cap.",
+          "C. Don't kick the ball in the chess.",
+          "D. Don't kick the ball in the court."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. Don't kick the ball in the class.\n👉 🎧 Bài nghe: Don't kick the ball in the class.\nĐừng đá bóng trong lớp."
@@ -8039,9 +8039,9 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/thecatiseatingthefishontheplate.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The cat is eating the fish on the pear.",
-          "B. The cat is eating the fish on the porridge.",
-          "C. The cat is eating the fish on the pancake.",
+          "A. The cat is eating the fish on the porch.",
+          "B. The cat is eating the fish on the path.",
+          "C. The cat is eating the fish on the pavement.",
           "D. The cat is eating the fish on the plate."
         ],
         "correctAnswerIndex": 3,
@@ -8887,9 +8887,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/ihavearunnynose.mp3",
         "choices": [
           "A. I have a runny nose.",
-          "B. I have a right nose.",
-          "C. I have a rash nose.",
-          "D. I have a reading nose."
+          "B. I have a rash nose.",
+          "C. I have a roundabout nose.",
+          "D. I have a rough nose."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. I have a runny nose.\n👉 🎧 Bài nghe: I have a runny nose.\nMình bị sổ mũi."
@@ -9411,10 +9411,10 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/thelionsaredancinginthestreet.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The lions are dancing in the stroller.",
-          "B. The lions are dancing in the skirt.",
+          "A. The lions are dancing in the stove.",
+          "B. The lions are dancing in the sticker.",
           "C. The lions are dancing in the street.",
-          "D. The lions are dancing in the snowman."
+          "D. The lions are dancing in the satellite."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The lions are dancing in the street.\n👉 The lions are dancing in the street.\nMúa lân trên phố."
@@ -9565,9 +9565,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/grandpaisgivingheraredenvelope.mp3",
         "choices": [
-          "A. Grandpa is giving her a roundabout envelope.",
-          "B. Grandpa is giving her a root envelope.",
-          "C. Grandpa is giving her a reading envelope.",
+          "A. Grandpa is giving her a relaxed envelope.",
+          "B. Grandpa is giving her a rash envelope.",
+          "C. Grandpa is giving her a rough envelope.",
           "D. Grandpa is giving her a red envelope."
         ],
         "correctAnswerIndex": 3,
@@ -9957,10 +9957,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/heispoppingaredballoon.mp3",
         "choices": [
-          "A. He is popping a reading balloon.",
+          "A. He is popping a rainy balloon.",
           "B. He is popping a red balloon.",
-          "C. He is popping a relative balloon.",
-          "D. He is popping a rough balloon."
+          "C. He is popping a root balloon.",
+          "D. He is popping a relaxed balloon."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. He is popping a red balloon.\n👉 🎧 Bài nghe: He is popping a red balloon.\nCậu ấy làm nổ bóng bay đỏ."
@@ -10371,8 +10371,8 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/willyouwearajacket.mp3",
         "choices": [
           "A. Will you wear a jacket?",
-          "B. Will you wear a journalist?",
-          "C. Will you wear a judge?",
+          "B. Will you wear a jersey?",
+          "C. Will you wear a hat?",
           "D. Will you wear a jumper?"
         ],
         "correctAnswerIndex": 0,
@@ -10720,9 +10720,9 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/thechildrenarejumpinginthepuddles.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The children are jumping in the parents.",
-          "B. The children are jumping in the peas.",
-          "C. The children are jumping in the pigtails.",
+          "A. The children are jumping in the pavements.",
+          "B. The children are jumping in the planes.",
+          "C. The children are jumping in the printers.",
           "D. The children are jumping in the puddles."
         ],
         "correctAnswerIndex": 3,
@@ -10750,8 +10750,8 @@
         "choices": [
           "A. She is putting on her glasses and scarf.",
           "B. She is putting on her gloves and scarf.",
-          "C. She is putting on her grapes and scarf.",
-          "D. She is putting on her grandparents and scarf."
+          "C. She is putting on her goggles and scarf.",
+          "D. She is putting on her gown and scarf."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. She is putting on her gloves and scarf.\n👉 She is putting on her gloves and scarf.\nCô ấy đeo găng tay và khăn."
@@ -10762,9 +10762,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/sheisputtingonherglovesandscarf.mp3",
         "choices": [
-          "A. She is putting on her grandparents and scarf.",
+          "A. She is putting on her gown and scarf.",
           "B. She is putting on her glasses and scarf.",
-          "C. She is putting on her grapes and scarf.",
+          "C. She is putting on her goggles and scarf.",
           "D. She is putting on her gloves and scarf."
         ],
         "correctAnswerIndex": 3,
@@ -11036,9 +11036,9 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The bees are flying around the hive.",
-          "B. The bees are flying around the hippo.",
-          "C. The bees are flying around the horn.",
-          "D. The bees are flying around the horse."
+          "B. The bees are flying around the horse.",
+          "C. The bees are flying around the hen.",
+          "D. The bees are flying around the hamster."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The bees are flying around the hive.\n👉 The bees are flying around the hive.\nOng bay quanh tổ."
@@ -11259,10 +11259,10 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/thepeacockisshowingitscolourfultail.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The peacock is showing its collect tail.",
-          "B. The peacock is showing its close tail.",
+          "A. The peacock is showing its cross tail.",
+          "B. The peacock is showing its cub tail.",
           "C. The peacock is showing its colourful tail.",
-          "D. The peacock is showing its cross tail."
+          "D. The peacock is showing its collect tail."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The peacock is showing its colourful tail.\n👉 The peacock is showing its colourful tail.\nCông xoè đuôi sặc sỡ."
@@ -11343,10 +11343,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thehenisinthestraw.mp3",
         "choices": [
-          "A. The hen is in the sheep.",
+          "A. The hen is in the stick.",
           "B. The hen is in the straw.",
-          "C. The hen is in the shark.",
-          "D. The hen is in the snake."
+          "C. The hen is in the spade.",
+          "D. The hen is in the station."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. The hen is in the straw.\n👉 🎧 Bài nghe: The hen is in the straw.\nGà mái ở trong đống rơm."
@@ -11498,9 +11498,9 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The monkey is eating a banana in the tree.",
-          "B. The monkey is eating a banana in the tail.",
-          "C. The monkey is eating a banana in the tongue.",
-          "D. The monkey is eating a banana in the tiger."
+          "B. The monkey is eating a banana in the toilet.",
+          "C. The monkey is eating a banana in the tower.",
+          "D. The monkey is eating a banana in the temple."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The monkey is eating a banana in the tree.\n👉 The monkey is eating a banana in the tree.\nKhỉ ăn chuối trên cây."
@@ -11525,10 +11525,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/elephantsarelargerthanhorses.mp3",
         "choices": [
-          "A. Elephants are like than horses.",
+          "A. Elephants are littler than horses.",
           "B. Elephants are larger than horses.",
-          "C. Elephants are lovely than horses.",
-          "D. Elephants are late than horses."
+          "C. Elephants are lefter than horses.",
+          "D. Elephants are laster than horses."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. Elephants are larger than horses.\n👉 🎧 Bài nghe: Elephants are larger than horses.\nVoi to hơn ngựa."
@@ -11651,10 +11651,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/abuffaloishairierthanme.mp3",
         "choices": [
-          "A. A buffalo is home than me.",
+          "A. A buffalo is houser than me.",
           "B. A buffalo is hairier than me.",
-          "C. A buffalo is humid than me.",
-          "D. A buffalo is head than me."
+          "C. A buffalo is harder than me.",
+          "D. A buffalo is hungrier than me."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. A buffalo is hairier than me.\n👉 🎧 Bài nghe: A buffalo is hairier than me.\nCon trâu nhiều lông hơn mình."
@@ -13191,10 +13191,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/ourforeignfriendislearningtorideamotorbike.mp3",
         "choices": [
-          "A. Our foreign friend is learning to ride a microphone.",
+          "A. Our fork friend is learning to ride a motorbike.",
           "B. Our foreign friend is learning to ride a motorbike.",
-          "C. Our foreign friend is learning to ride a mosquito.",
-          "D. Our foreign friend is learning to ride a minibus."
+          "C. Our fat friend is learning to ride a motorbike.",
+          "D. Our fair friend is learning to ride a motorbike."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. Our foreign friend is learning to ride a motorbike.\n👉 🎧 Bài nghe: Our foreign friend is learning to ride a motorbike.\nBạn nước ngoài tập đi xe máy."
@@ -13261,10 +13261,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/heisholdingtheflagofjapan.mp3",
         "choices": [
-          "A. He is holding the fat of Japan.",
+          "A. He is holding the fries of Japan.",
           "B. He is holding the flag of Japan.",
-          "C. He is holding the floor of Japan.",
-          "D. He is holding the fence of Japan."
+          "C. He is holding the fish of Japan.",
+          "D. He is holding the frog of Japan."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. He is holding the flag of Japan.\n👉 🎧 Bài nghe: He is holding the flag of Japan.\nCậu ấy cầm cờ Nhật Bản."
@@ -13843,7 +13843,7 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The old man is getting out of a trolley.",
-          "B. The old man is getting out of a traffic.",
+          "B. The old man is getting out of a train.",
           "C. The old man is getting out of a taxi.",
           "D. The old man is getting out of a tram."
         ],
@@ -14010,10 +14010,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theboyiswearingahelmetonhismotorbikeseat.mp3",
         "choices": [
-          "A. The boy is wearing a helicopter on his motorbike seat.",
+          "A. The boy is wearing a headband on his motorbike seat.",
           "B. The boy is wearing a helmet on his motorbike seat.",
           "C. The boy is wearing a hat on his motorbike seat.",
-          "D. The boy is wearing a handbag on his motorbike seat."
+          "D. The boy is wearing a hoodie on his motorbike seat."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. The boy is wearing a helmet on his motorbike seat.\n👉 🎧 Bài nghe: The boy is wearing a helmet on his motorbike seat.\nCậu bé đội mũ bảo hiểm ngồi sau xe máy."
@@ -15747,9 +15747,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thefarmerisfeedingthepigs.mp3",
         "choices": [
           "A. The farmer is feeding the pigs.",
-          "B. The farmer is feeding the pigtails.",
-          "C. The farmer is feeding the paints.",
-          "D. The farmer is feeding the peas."
+          "B. The farmer is feeding the popcorn.",
+          "C. The farmer is feeding the parentses.",
+          "D. The farmer is feeding the peases."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The farmer is feeding the pigs.\n👉 🎧 Bài nghe: The farmer is feeding the pigs.\nNông dân cho lợn ăn."
@@ -15900,10 +15900,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/agardenerisatthegate.mp3",
         "choices": [
-          "A. A gardener is at the goat.",
-          "B. A gardener is at the guard.",
+          "A. A gardener is at the gift.",
+          "B. A gardener is at the grass.",
           "C. A gardener is at the gate.",
-          "D. A gardener is at the gardener."
+          "D. A gardener is at the gym."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. A gardener is at the gate.\n👉 🎧 Bài nghe: A gardener is at the gate.\nNgười làm vườn đang ở cổng."
@@ -17133,9 +17133,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/beforebedireadabit.mp3",
         "choices": [
           "A. Before bed, I read a bit.",
-          "B. Before bed, I read a biscuit.",
-          "C. Before bed, I read a biologist.",
-          "D. Before bed, I read a bee."
+          "B. Before bed, I read a blackboard.",
+          "C. Before bed, I read a blue.",
+          "D. Before bed, I read a bag."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. Before bed, I read a bit.\n👉 🎧 Bài nghe: Before bed, I read a bit.\nTrước khi ngủ mình đọc một lát."
@@ -17342,9 +17342,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/iclosemybagbeforeschool.mp3",
         "choices": [
-          "A. I close my bean before school.",
-          "B. I close my band before school.",
-          "C. I close my boat before school.",
+          "A. I close my bath before school.",
+          "B. I close my blender before school.",
+          "C. I close my book before school.",
           "D. I close my bag before school."
         ],
         "correctAnswerIndex": 3,
@@ -17580,10 +17580,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/afterlunchireadalittle.mp3",
         "choices": [
-          "A. After lunch, I read a limousine.",
-          "B. After lunch, I read a lion.",
+          "A. After lunch, I read a letter.",
+          "B. After lunch, I read a white.",
           "C. After lunch, I read a little.",
-          "D. After lunch, I read a llama."
+          "D. After lunch, I read a book."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. After lunch, I read a little.\n👉 🎧 Bài nghe: After lunch, I read a little.\nĂn trưa xong mình đọc một lát."
@@ -18106,9 +18106,9 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The alarm clock is ringing at six.",
-          "B. The alarm clock is ringing at sixty.",
-          "C. The alarm clock is ringing at seventy.",
-          "D. The alarm clock is ringing at seventeen."
+          "B. The alarm clock is ringing at seaside.",
+          "C. The alarm clock is ringing at sundial.",
+          "D. The alarm clock is ringing at summer."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The alarm clock is ringing at six.\n👉 The alarm clock is ringing at six.\nĐồng hồ reo lúc 6 giờ."
@@ -18612,7 +18612,7 @@
           "A. They have lunch at noon.",
           "B. It's Sunday evening and the family is at home.",
           "C. Lesson time is at noon.",
-          "D. Lunch time is at noon."
+          "D. lips time is at noon."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. Lesson time is at noon.\n👉 🎧 Bài nghe: Lesson time is at noon.\nGiờ học là giữa trưa."
@@ -19520,9 +19520,9 @@
         "questionAudioUrl": "",
         "choices": [
           "A. She has a rough balloon and a blue kite.",
-          "B. She has a reading balloon and a blue kite.",
+          "B. She has a rash balloon and a blue kite.",
           "C. She has a red balloon and a blue kite.",
-          "D. She has a relative balloon and a blue kite."
+          "D. She has a round balloon and a blue kite."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. She has a red balloon and a blue kite.\n👉 She has a red balloon and a blue kite.\nCô ấy có bóng đỏ, diều xanh."
@@ -20304,7 +20304,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/shehasaredballoonandayellowkite.mp3",
         "choices": [
           "A. She has a rough balloon and a yellow kite.",
-          "B. She has a reading balloon and a yellow kite.",
+          "B. She has a rash balloon and a yellow kite.",
           "C. She has a red balloon and a yellow kite.",
           "D. She has a relative balloon and a yellow kite."
         ],
@@ -20576,10 +20576,10 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/thebirdisflyingoverthehouse.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The bird is flying over the hair.",
-          "B. The bird is flying over the helmet.",
+          "A. The bird is flying over the hare.",
+          "B. The bird is flying over the hive.",
           "C. The bird is flying over the house.",
-          "D. The bird is flying over the hive."
+          "D. The bird is flying over the hamster."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The bird is flying over the house.\n👉 The bird is flying over the house.\nChim bay qua trên mái nhà."
@@ -20954,10 +20954,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/closeyourbookonthedesk.mp3",
         "choices": [
-          "A. Close your backpack on the desk.",
-          "B. Close your bike on the desk.",
+          "A. Close your book on the door.",
+          "B. Close your book on the dolphin.",
           "C. Close your book on the desk.",
-          "D. Close your boy on the desk."
+          "D. Close your book on the drawer."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. Close your book on the desk.\n👉 🎧 Bài nghe: Close your book on the desk.\nGập sách trên bàn."
