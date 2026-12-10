@@ -1121,7 +1121,7 @@
         "imageNames": [
           "Can you introduce us to your coin?",
           "Can you introduce us to your cousin?",
-          "Can you introduce us to your child?"
+          "Can you introduce us to your brother?"
         ],
         "correctIndex": 1,
         "hint": "Can you introduce us to your cousin?: Bạn giới thiệu chúng mình với em họ nhé?"
@@ -1137,7 +1137,7 @@
         ],
         "imageNames": [
           "My new neighbour is a pianist.",
-          "My new neighbour is a pal.",
+          "My new neighbour is a painter.",
           "My new neighbour is a planet."
         ],
         "correctIndex": 0,
@@ -1172,7 +1172,7 @@
         "imageNames": [
           "Can you tell me about your cat?",
           "Can you tell me about your class?",
-          "Can you tell me about your child?"
+          "Can you tell me about your clothes?"
         ],
         "correctIndex": 1,
         "hint": "Can you tell me about your class?: Bạn kể về lớp của bạn được không?"
@@ -1391,8 +1391,8 @@
           ""
         ],
         "imageNames": [
-          "I really miss my fine teacher.",
-          "I really miss my funny teacher.",
+          "I really miss my first teacher.",
+          "I really miss my new teacher.",
           "I really miss my former teacher."
         ],
         "correctIndex": 2,
@@ -1461,7 +1461,7 @@
         "imageNames": [
           "Could you tell me about your club?",
           "Could you tell me about your cone?",
-          "Could you tell me about your child?"
+          "Could you tell me about your cardigan?"
         ],
         "correctIndex": 0,
         "hint": "Could you tell me about your club?: Bạn có thể kể về câu lạc bộ của bạn không?"
@@ -1629,7 +1629,7 @@
           ""
         ],
         "imageNames": [
-          "She is foggier than my old friend.",
+          "She is funnier than my old friend.",
           "She is faster than my old friend.",
           "She is friendlier than my old friend."
         ],
@@ -1748,8 +1748,8 @@
           ""
         ],
         "imageNames": [
-          "She is fatter than my old friends.",
-          "She is foggier than my old friends.",
+          "She is friendlier than my old friends.",
+          "She is fitter than my old friends.",
           "She is funnier than my old friends."
         ],
         "correctIndex": 2,
@@ -1800,7 +1800,7 @@
         ],
         "imageNames": [
           "I remember my first teacher.",
-          "I remember my friendly teacher.",
+          "I remember my former teacher.",
           "I remember my fork teacher."
         ],
         "correctIndex": 0,
@@ -1953,7 +1953,7 @@
         ],
         "imageNames": [
           "My neighbour is a pupil.",
-          "My neighbour is a pal.",
+          "My neighbour is a painter.",
           "My neighbour is a puppet."
         ],
         "correctIndex": 0,
@@ -1987,8 +1987,8 @@
         ],
         "imageNames": [
           "Let's keep in touch by post some time.",
-          "Let's keep in touch by post some tummy.",
-          "Let's keep in touch by post some thumb."
+          "Let's keep in touch by post in time.",
+          "Let's keep in touch by post at times."
         ],
         "correctIndex": 0,
         "hint": "Let's keep in touch by post some time: Có dịp mình liên lạc qua thư nhé"
@@ -3423,7 +3423,7 @@
         "imageNames": [
           "Both of my pants are teachers.",
           "Both of my parents are teachers.",
-          "Both of my pigtails are teachers."
+          "Both of my pals are teachers."
         ],
         "correctIndex": 1,
         "hint": "Both of my parents are teachers: Cả bố và mẹ mình đều là giáo viên"
@@ -3456,7 +3456,7 @@
         ],
         "imageNames": [
           "She resembles her grandfather.",
-          "She resembles her groom.",
+          "She resembles her grandpa.",
           "She resembles her grandma."
         ],
         "correctIndex": 2,
@@ -3608,7 +3608,7 @@
           ""
         ],
         "imageNames": [
-          "Did you help your mother clean?",
+          "Did you help your mother work?",
           "Did you help your mum's friend cook?",
           "Did you help your mother cook?"
         ],
@@ -3659,7 +3659,7 @@
           ""
         ],
         "imageNames": [
-          "She respects her groom.",
+          "She respects her grandma.",
           "She respects her grandmother.",
           "She respects her grandpa."
         ],
@@ -3694,7 +3694,7 @@
         ],
         "imageNames": [
           "My baby brother is learning to write.",
-          "My baby brother is learning to wave.",
+          "My baby brother is learning to walk.",
           "My baby brother is learning to watch."
         ],
         "correctIndex": 0,
@@ -3744,7 +3744,7 @@
           ""
         ],
         "imageNames": [
-          "Her excited sister is a newsreader.",
+          "Her elder sister is a newsreader.",
           "Her eldest sister is a newsreader.",
           "Her eighty sister is a newsreader."
         ],
@@ -3797,7 +3797,7 @@
         "imageNames": [
           "Who does the hospital with you?",
           "Who does the housework with you?",
-          "Who does the husband with you?"
+          "Who does the homework with you?"
         ],
         "correctIndex": 1,
         "hint": "Who does the housework with you?: Ai làm việc nhà cùng bạn?"
@@ -4035,7 +4035,7 @@
         "imageNames": [
           "My cousins are planting in Mum's yard.",
           "My crayons are planting in Mum's yard.",
-          "My crutches are planting in Mum's yard."
+          "My parents are planting in Mum's yard."
         ],
         "correctIndex": 0,
         "hint": "My cousins are planting in Mum's yard: Các em họ đang trồng cây trong sân của mẹ"
@@ -4051,7 +4051,7 @@
         ],
         "imageNames": [
           "My cousins are playing in Mum's yard.",
-          "My cousins are present in my yard.",
+          "My cousins are needed in my yard.",
           "My cousins are playing in my yard."
         ],
         "correctIndex": 2,
@@ -4358,7 +4358,7 @@
         "imageNames": [
           "Dad usually cooks on Sundays.",
           "Dad used to clean on Sundays.",
-          "Dad usually cleans on Sundays."
+          "Dad usually irons on Sundays."
         ],
         "correctIndex": 0,
         "hint": "Dad usually cooks on Sundays: Bố thường nấu ăn ngày Chủ nhật"
@@ -5656,7 +5656,7 @@
         ],
         "imageNames": [
           "His first tooth is moving.",
-          "His first tooth is meeting.",
+          "His first tooth is missing.",
           "His first tooth is mixing."
         ],
         "correctIndex": 0,
@@ -5740,9 +5740,9 @@
           ""
         ],
         "imageNames": [
-          "The nervous bus driver looks strong.",
+          "The next bus driver looks strong.",
           "The new bus driver looks strong.",
-          "The near bus driver looks strong."
+          "The last bus driver looks strong."
         ],
         "correctIndex": 1,
         "hint": "The new bus driver looks strong: Bác tài xế mới trông khỏe mạnh"
@@ -5758,7 +5758,7 @@
         ],
         "imageNames": [
           "Who was the little girl in red?",
-          "Who was the like girl in red?",
+          "Who was the tall girl in red?",
           "Who was the long girl in red?"
         ],
         "correctIndex": 0,
@@ -5825,7 +5825,7 @@
           ""
         ],
         "imageNames": [
-          "Is your friend handsome?",
+          "Is your friend clean?",
           "Is your friend heavy?",
           "Is your father heavy?"
         ],
@@ -6048,7 +6048,7 @@
         "imageNames": [
           "The waiter with curly hair is new.",
           "The waitress with curly hair is new.",
-          "The weight with curly hair is new."
+          "The woman with curly hair is new."
         ],
         "correctIndex": 1,
         "hint": "The waitress with curly hair is new: Cô phục vụ tóc xoăn là người mới"
@@ -6149,7 +6149,7 @@
         ],
         "imageNames": [
           "My cousin has straight blond hair.",
-          "My cousin has short blond hair.",
+          "My cousin has short red hair.",
           "My cousin has short black hair."
         ],
         "correctIndex": 2,
@@ -6267,7 +6267,7 @@
           ""
         ],
         "imageNames": [
-          "The tall boy is my blonde.",
+          "The tall boy is my buddy.",
           "The tall boy is my brother.",
           "The tall boy is my baby."
         ],
@@ -6318,7 +6318,7 @@
           ""
         ],
         "imageNames": [
-          "The near boy looks smart.",
+          "The little boy looks smart.",
           "The number boy looks smart.",
           "The new boy looks smart."
         ],
@@ -6608,7 +6608,7 @@
         ],
         "imageNames": [
           "The worm with curly hair is nice.",
-          "The weight with curly hair is nice.",
+          "The boy with curly hair is nice.",
           "The woman with curly hair is nice."
         ],
         "correctIndex": 2,
@@ -7890,7 +7890,7 @@
         ],
         "imageNames": [
           "He is popular in our class.",
-          "He is popular in our castle.",
+          "He is popular in our club.",
           "He is popular in our crab."
         ],
         "correctIndex": 0,
@@ -7991,7 +7991,7 @@
           ""
         ],
         "imageNames": [
-          "They looked pleased.",
+          "They looked proud.",
           "They look pleased.",
           "They looked puzzled."
         ],
@@ -8095,7 +8095,7 @@
         "imageNames": [
           "I'm worried about my friend.",
           "I'm worried about my feet.",
-          "I'm worried about my frown."
+          "I'm worried about my foot."
         ],
         "correctIndex": 0,
         "hint": "I'm worried about my friend: Mình lo cho bạn mình"
@@ -8110,7 +8110,7 @@
           ""
         ],
         "imageNames": [
-          "She is furious with everyone.",
+          "She is fighting with everyone.",
           "She is funny with everyone.",
           "She is friendly with everyone."
         ],
@@ -8144,9 +8144,9 @@
           ""
         ],
         "imageNames": [
-          "My friend is grumpy to all of us.",
+          "My friend is good to all of us.",
           "My friend is gentle to all of us.",
-          "My friend is greedy to all of us."
+          "My friend is generous to all of us."
         ],
         "correctIndex": 1,
         "hint": "My friend is gentle to all of us: Bạn mình dịu dàng với cả nhóm"
@@ -8212,7 +8212,7 @@
           ""
         ],
         "imageNames": [
-          "She is furious with every child.",
+          "She is friendly with every child.",
           "She is funny with every child.",
           "She is foggy with every child."
         ],
@@ -8248,7 +8248,7 @@
         "imageNames": [
           "She was too timid to ask.",
           "She was too tidy to ask.",
-          "She was too talkative to ask."
+          "She was too tired to ask."
         ],
         "correctIndex": 0,
         "hint": "She was too timid to ask: Cô ấy nhát quá không dám hỏi"
@@ -8265,7 +8265,7 @@
         "imageNames": [
           "What a generous girl!",
           "What a ginger girl!",
-          "What a grumpy girl!"
+          "What a happy girl!"
         ],
         "correctIndex": 0,
         "hint": "What a generous girl!: Cô bé thật hào phóng!"
@@ -8282,7 +8282,7 @@
         "imageNames": [
           "She was ugly because she left it.",
           "She was unhappy because she left it.",
-          "She was uniform because she left it."
+          "She was upset because she left it."
         ],
         "correctIndex": 1,
         "hint": "She was unhappy because she left it: Cô ấy không vui vì để quên nó"
@@ -8331,7 +8331,7 @@
           ""
         ],
         "imageNames": [
-          "He is blonder than his best friend.",
+          "He is better than his best friend.",
           "He is brighter than his best friend.",
           "He is bigger than his best friend."
         ],
@@ -8349,7 +8349,7 @@
         ],
         "imageNames": [
           "Our new pupil is quiet and smart.",
-          "Our nervous pupil is quiet and smart.",
+          "Our newest pupil is quiet and smart.",
           "Our naughty pupil is quiet and smart."
         ],
         "correctIndex": 0,
@@ -8468,7 +8468,7 @@
         ],
         "imageNames": [
           "My sister is patient with children.",
-          "My sister is present with children.",
+          "My sister is painting with children.",
           "My sister is polite with children."
         ],
         "correctIndex": 0,
@@ -8588,7 +8588,7 @@
         "imageNames": [
           "He is braver than his baby.",
           "He is braver than his brother.",
-          "He is braver than his blush."
+          "He is braver than his mum."
         ],
         "correctIndex": 1,
         "hint": "He is braver than his brother: Cậu ấy gan dạ hơn anh mình"
@@ -8637,9 +8637,9 @@
           ""
         ],
         "imageNames": [
-          "I was annoyed by his architect.",
+          "I was annoyed by his actions.",
           "I was annoyed by his attitude.",
-          "I was annoyed by his autumn."
+          "I was annoyed by his answer."
         ],
         "correctIndex": 1,
         "hint": "I was annoyed by his attitude: Mình bực vì thái độ của cậu ấy"
@@ -8671,7 +8671,7 @@
           ""
         ],
         "imageNames": [
-          "She looked at my photography.",
+          "She looked at my pencil.",
           "She looked at my painting.",
           "She looked at my puzzle."
         ],
@@ -8689,7 +8689,7 @@
         ],
         "imageNames": [
           "He is polite in our club.",
-          "He is polite in our cube.",
+          "He is polite in our class.",
           "He is polite in our clock."
         ],
         "correctIndex": 0,
@@ -8739,9 +8739,9 @@
           ""
         ],
         "imageNames": [
-          "My friend is gray to animals.",
+          "My friend is generous to animals.",
           "My friend is good to animals.",
-          "My friend is grumpy to animals."
+          "My friend is great to animals."
         ],
         "correctIndex": 1,
         "hint": "My friend is good to animals: Bạn mình tốt với động vật"
@@ -8808,7 +8808,7 @@
         ],
         "imageNames": [
           "My brother is lazy now.",
-          "My brother is like now.",
+          "My brother is late now.",
           "My brother is lonely now."
         ],
         "correctIndex": 0,
@@ -8842,7 +8842,7 @@
         ],
         "imageNames": [
           "My sister is polite with customers.",
-          "My sister is pat with customers.",
+          "My sister is patient with customers.",
           "My sister is pale with customers."
         ],
         "correctIndex": 0,
@@ -8859,7 +8859,7 @@
         ],
         "imageNames": [
           "I was amazed by his ankle.",
-          "I was amazed by his actor.",
+          "I was amazed by his attitude.",
           "I was amazed by his answer."
         ],
         "correctIndex": 2,
@@ -8876,7 +8876,7 @@
         ],
         "imageNames": [
           "They looked pleased.",
-          "They look puzzled.",
+          "They look proud.",
           "They look pleased."
         ],
         "correctIndex": 2,
@@ -8910,8 +8910,8 @@
         ],
         "imageNames": [
           "We were eager to start.",
-          "We were eager to share.",
-          "We were eager to stop."
+          "We were eager to study.",
+          "We were eager to swim."
         ],
         "correctIndex": 0,
         "hint": "We were eager to start: Chúng mình nóng lòng muốn bắt đầu"
@@ -10091,7 +10091,7 @@
         "imageNames": [
           "My timetable is busy this timetable.",
           "My timetable is busy this term.",
-          "My timetable is busy this test."
+          "My timetable is busy this Thursday."
         ],
         "correctIndex": 1,
         "hint": "My timetable is busy this term: Học kỳ này lịch mình bận"
@@ -10193,7 +10193,7 @@
         "imageNames": [
           "She is grey at setting puzzles.",
           "She is great at setting puzzles.",
-          "She is glad at setting puzzles."
+          "She is good at setting puzzles."
         ],
         "correctIndex": 1,
         "hint": "She is great at setting puzzles: Cô ấy rất giỏi ra câu đố"
@@ -10363,7 +10363,7 @@
         "imageNames": [
           "I'll bring my crossroads.",
           "I'll bring my crayons.",
-          "I'll bring my crutches."
+          "I'll bring my calculator."
         ],
         "correctIndex": 1,
         "hint": "I'll bring my crayons: Mình sẽ mang bút sáp"
@@ -10395,7 +10395,7 @@
           ""
         ],
         "imageNames": [
-          "The lab is over the geography.",
+          "The lab is over the hall.",
           "The lab is over the gym.",
           "The lab is over the globe."
         ],
@@ -10448,7 +10448,7 @@
         "imageNames": [
           "She is the brightest pupil in Group 5.",
           "She is the blue pupil in Group 5.",
-          "She is the bitter pupil in Group 5."
+          "She is the best pupil in Group 5."
         ],
         "correctIndex": 0,
         "hint": "She is the brightest pupil in Group 5: Cô ấy là học sinh sáng dạ nhất nhóm 5"
@@ -10548,9 +10548,9 @@
           ""
         ],
         "imageNames": [
-          "I forgot my history at home.",
+          "I forgot my housework at home.",
           "I forgot my homework at home.",
-          "I forgot my hopscotch at home."
+          "I forgot my headphones at home."
         ],
         "correctIndex": 1,
         "hint": "I forgot my homework at home: Mình quên bài tập ở nhà"
@@ -10890,7 +10890,7 @@
         "imageNames": [
           "Our head girl will give a tour.",
           "Our head girl will give a timetable.",
-          "Our head girl will give a test."
+          "Our head girl will give a talk."
         ],
         "correctIndex": 0,
         "hint": "Our head girl will give a tour: Bạn lớp trưởng nữ sẽ dẫn tham quan"
@@ -11111,7 +11111,7 @@
         "imageNames": [
           "My timetable is better this Thursday.",
           "My timetable is breezy this Thursday.",
-          "My timetable is back this Thursday."
+          "My timetable is busy this Thursday."
         ],
         "correctIndex": 0,
         "hint": "My timetable is better this Thursday: Thứ Năm này lịch mình ổn hơn"
@@ -11144,7 +11144,7 @@
         ],
         "imageNames": [
           "Our headmaster will give a talk.",
-          "Our headmaster will give a test.",
+          "Our headmaster will give a tour.",
           "Our headmaster will give a timetable."
         ],
         "correctIndex": 0,
@@ -12342,7 +12342,7 @@
         "imageNames": [
           "I usually study in the attic.",
           "I usually study in the armchair.",
-          "I usually study in the appliance."
+          "I usually study in the balcony."
         ],
         "correctIndex": 0,
         "hint": "I usually study in the attic: Mình thường học trên gác xép"
@@ -12376,7 +12376,7 @@
         "imageNames": [
           "I usually sleep in the armchair.",
           "I usually sleep in the apartment.",
-          "I usually sleep in the appliance."
+          "I usually sleep in the attic."
         ],
         "correctIndex": 0,
         "hint": "I usually sleep in the armchair: Mình thường ngủ trên ghế bành"
@@ -12408,7 +12408,7 @@
           ""
         ],
         "imageNames": [
-          "He is tiling his rice.",
+          "He is rolling his suitcase.",
           "He is tiling his roof.",
           "He is tiling his router."
         ],
@@ -12595,8 +12595,8 @@
           ""
         ],
         "imageNames": [
-          "Our sofa is too open.",
-          "Our sofa is too outside.",
+          "Our sofa is too orange.",
+          "Our sofa is too ordinary.",
           "Our sofa is too old."
         ],
         "correctIndex": 2,
@@ -12682,7 +12682,7 @@
         "imageNames": [
           "Which room is ugly?",
           "Which room is untidy?",
-          "Which room is unhappy?"
+          "Which room is upstairs?"
         ],
         "correctIndex": 1,
         "hint": "Which room is untidy?: Phòng nào bừa bộn?"
@@ -12851,7 +12851,7 @@
         ],
         "imageNames": [
           "I live on the first floor now.",
-          "I live on the fast floor now.",
+          "I live on the fifth floor now.",
           "I live on the flat floor now."
         ],
         "correctIndex": 0,
@@ -12987,7 +12987,7 @@
         ],
         "imageNames": [
           "He is tidying his router.",
-          "He is tidying his rice.",
+          "He is repairing his roof.",
           "He is tidying his room."
         ],
         "correctIndex": 2,
@@ -14813,7 +14813,7 @@
         ],
         "imageNames": [
           "I like our peaceful village.",
-          "I like our pat village.",
+          "I like our pretty village.",
           "I like our principal village."
         ],
         "correctIndex": 0,
@@ -15034,7 +15034,7 @@
         ],
         "imageNames": [
           "The air here is foggy.",
-          "The air here is fair.",
+          "The air here is fine.",
           "The air here is fresh."
         ],
         "correctIndex": 2,
@@ -15238,8 +15238,8 @@
         ],
         "imageNames": [
           "The fruit market is nice today.",
-          "The fruit market is narrow today.",
-          "The fruit market is nervous today."
+          "The fruit market is noisy today.",
+          "The fruit market is dirty today."
         ],
         "correctIndex": 0,
         "hint": "The fruit market is nice today: Chợ trái cây hôm nay thật thú vị"
@@ -15254,7 +15254,7 @@
           ""
         ],
         "imageNames": [
-          "His town is furious for silk.",
+          "His town is fine for silk.",
           "His town is famous for silk.",
           "His town is foggy for silk."
         ],
@@ -15373,7 +15373,7 @@
           ""
         ],
         "imageNames": [
-          "The flower shop is narrow.",
+          "The flower shop is neat.",
           "The flower shop is new.",
           "The flower shop is nice."
         ],
@@ -15407,7 +15407,7 @@
           ""
         ],
         "imageNames": [
-          "Take the furious road.",
+          "Take the fourth road.",
           "Take the foggy road.",
           "Take the first road."
         ],
@@ -15527,8 +15527,8 @@
         ],
         "imageNames": [
           "The flower market is noisy today.",
-          "The flower market is narrow today.",
-          "The flower market is nice today."
+          "The flower market is nice today.",
+          "The flower market is sunny today."
         ],
         "correctIndex": 0,
         "hint": "The flower market is noisy today: Chợ hoa hôm nay ồn ào"
@@ -15612,7 +15612,7 @@
         ],
         "imageNames": [
           "I love our pretty village.",
-          "I love our pat village.",
+          "I love our peaceful village.",
           "I love our purple village."
         ],
         "correctIndex": 0,
@@ -16929,7 +16929,7 @@
         "imageNames": [
           "I used to colour cards.",
           "I used to collect coins.",
-          "I used to collect cards."
+          "I used to collect stamps."
         ],
         "correctIndex": 1,
         "hint": "I used to collect coins: Mình từng sưu tầm xu"
@@ -16996,8 +16996,8 @@
         ],
         "imageNames": [
           "I nearly always miss that play.",
-          "I nearly always miss that photography.",
-          "I nearly always miss that prince."
+          "I nearly always miss that programme.",
+          "I nearly always miss that blouse."
         ],
         "correctIndex": 0,
         "hint": "I nearly always miss that play: Mình gần như luôn lỡ vở kịch đó"
@@ -17217,7 +17217,7 @@
         ],
         "imageNames": [
           "Cycling is my favourite hobby.",
-          "Cycling is my fast hobby.",
+          "Cycling is my family hobby.",
           "Cycling is my fork hobby."
         ],
         "correctIndex": 0,
@@ -17320,7 +17320,7 @@
         "imageNames": [
           "The show was flat.",
           "The show was fantastic.",
-          "The show was favourite."
+          "The show was fun."
         ],
         "correctIndex": 1,
         "hint": "The show was fantastic: Buổi diễn thật tuyệt"
@@ -17505,9 +17505,9 @@
           ""
         ],
         "imageNames": [
-          "Shall we video the award?",
+          "Shall we video the airport?",
           "Shall we video the aquarium?",
-          "Shall we video the autograph?"
+          "Shall we video the apartment?"
         ],
         "correctIndex": 1,
         "hint": "Shall we video the aquarium?: Mình quay phim thủy cung nhé?"
@@ -17693,7 +17693,7 @@
         ],
         "imageNames": [
           "I never miss that programme.",
-          "I never miss that princess.",
+          "I never miss that play.",
           "I never miss that picture."
         ],
         "correctIndex": 0,
@@ -19042,7 +19042,7 @@
           ""
         ],
         "imageNames": [
-          "Sports Day was glad fun.",
+          "Sports Day was good fun.",
           "Sports Day was gray fun.",
           "Sports Day was great fun."
         ],
@@ -19076,7 +19076,7 @@
           ""
         ],
         "imageNames": [
-          "Hopscotch is a full game.",
+          "Hopscotch is a fun game.",
           "Hopscotch is a folk game.",
           "Hopscotch is a fat game."
         ],
@@ -19179,7 +19179,7 @@
         ],
         "imageNames": [
           "You must wear a hat when you ride.",
-          "You must wear a helmet when you row.",
+          "You must wear a helmet when you race.",
           "You must wear a hat when you row."
         ],
         "correctIndex": 2,
@@ -19246,7 +19246,7 @@
           ""
         ],
         "imageNames": [
-          "She is glad at taekwondo.",
+          "She is good at taekwondo.",
           "She is great at taekwondo.",
           "She is green at taekwondo."
         ],
@@ -19264,7 +19264,7 @@
         ],
         "imageNames": [
           "We surf when the sea is close.",
-          "We surf when the sea is collect.",
+          "We surf when the sea is cool.",
           "We surf when the sea is clear."
         ],
         "correctIndex": 2,
@@ -19382,7 +19382,7 @@
           ""
         ],
         "imageNames": [
-          "Swimming Day was greedy fun.",
+          "Swimming Day was great fun.",
           "Swimming Day was good fun.",
           "Swimming Day was glad fun."
         ],
@@ -19621,7 +19621,7 @@
         ],
         "imageNames": [
           "She is good at table tennis.",
-          "She is gray at table tennis.",
+          "She is great at table tennis.",
           "She is generous at table tennis."
         ],
         "correctIndex": 0,
@@ -19790,7 +19790,7 @@
           ""
         ],
         "imageNames": [
-          "Our team wanted the favourite match.",
+          "Our team wanted the final match.",
           "Our team wanted the first match.",
           "Our team wanted the flat match."
         ],
@@ -19826,7 +19826,7 @@
         "imageNames": [
           "He is captain of our team.",
           "He is captain of our tennis.",
-          "He is captain of our tournament."
+          "He is captain of our tennis club."
         ],
         "correctIndex": 0,
         "hint": "He is captain of our team: Cậu ấy là đội trưởng đội mình"
@@ -19876,7 +19876,7 @@
         ],
         "imageNames": [
           "I'm learning to ski this week.",
-          "I'm learning to ski this winner.",
+          "I'm learning to ski this weekend.",
           "I'm learning to ski this wedding."
         ],
         "correctIndex": 0,
@@ -19996,7 +19996,7 @@
         "imageNames": [
           "We clapped for the whole team.",
           "We clapped for the windy team.",
-          "We clapped for the well team."
+          "We clapped for the white team."
         ],
         "correctIndex": 0,
         "hint": "We clapped for the whole team: Chúng mình vỗ tay cho cả đội"
@@ -21719,7 +21719,7 @@
         ],
         "imageNames": [
           "Would you like some mango juice?",
-          "Would you like some melon juice?",
+          "Would you like some melon jam?",
           "Would you like some melon jelly?"
         ],
         "correctIndex": 2,
@@ -21788,7 +21788,7 @@
         "imageNames": [
           "There isn't any butter in the box.",
           "There isn't any beef in the box.",
-          "There isn't any broccoli in the box."
+          "There isn't any bread in the box."
         ],
         "correctIndex": 0,
         "hint": "There isn't any butter in the box: Trong hộp không có bơ"
@@ -22161,7 +22161,7 @@
         ],
         "imageNames": [
           "Cook the carrots carefully.",
-          "Chop the carrots carefully.",
+          "Clean the carrots carefully.",
           "Cut the carrots carefully."
         ],
         "correctIndex": 2,
@@ -22229,7 +22229,7 @@
         ],
         "imageNames": [
           "Cut the carrots carefully.",
-          "Chop the carrots carefully.",
+          "Clean the carrots carefully.",
           "Cook the carrots carefully."
         ],
         "correctIndex": 2,
@@ -22279,7 +22279,7 @@
           ""
         ],
         "imageNames": [
-          "Mum is frying some flour.",
+          "Mum is frying some food.",
           "Mum is frying some fish.",
           "Mum is frying some fog."
         ],
@@ -23493,7 +23493,7 @@
           ""
         ],
         "imageNames": [
-          "The dietitian can help you.",
+          "The electrician can help you.",
           "The doctor can help you.",
           "The dentist can help you."
         ],
@@ -23578,7 +23578,7 @@
           ""
         ],
         "imageNames": [
-          "The pain is very slim.",
+          "The pain is very severe.",
           "The pain is very small.",
           "The pain is very strong."
         ],
@@ -23716,7 +23716,7 @@
         "imageNames": [
           "Don't rest in the head sun.",
           "Don't rest in the harsh sun.",
-          "Don't rest in the hurt sun."
+          "Don't rest in the hot sun."
         ],
         "correctIndex": 1,
         "hint": "Don't rest in the harsh sun: Đừng nghỉ dưới nắng gắt"
@@ -23835,7 +23835,7 @@
         "imageNames": [
           "I must check my teeth tonight.",
           "I must check my temperature today.",
-          "I must check my teeth today."
+          "I must check my teeth daily."
         ],
         "correctIndex": 0,
         "hint": "I must check my teeth tonight: Tối nay mình phải kiểm tra răng"
@@ -23970,7 +23970,7 @@
         ],
         "imageNames": [
           "Go to bed earlier this worker.",
-          "Go to bed earlier this whistle.",
+          "Go to bed earlier this winter.",
           "Go to bed earlier this week."
         ],
         "correctIndex": 2,
@@ -24123,7 +24123,7 @@
         ],
         "imageNames": [
           "I have a root nose.",
-          "I have a rash nose.",
+          "I have a red nose.",
           "I have a runny nose."
         ],
         "correctIndex": 2,
@@ -24141,7 +24141,7 @@
         "imageNames": [
           "The pill is very small.",
           "The pill is very strong.",
-          "The pill is very slim."
+          "The pill is very sweet."
         ],
         "correctIndex": 0,
         "hint": "The pill is very small: Viên thuốc rất nhỏ"
@@ -24190,9 +24190,9 @@
           ""
         ],
         "imageNames": [
-          "The doctor says I should read.",
+          "The doctor says I should relax.",
           "The doctor says I should rest.",
-          "The doctor says I should ride."
+          "The doctor says I should walk."
         ],
         "correctIndex": 1,
         "hint": "The doctor says I should rest: Bác sĩ bảo mình nên nghỉ"
@@ -24309,7 +24309,7 @@
           ""
         ],
         "imageNames": [
-          "Please wipe your fever.",
+          "Please wipe your foot.",
           "Please wipe your finger.",
           "Please wipe your feet."
         ],
@@ -24498,7 +24498,7 @@
         "imageNames": [
           "The dentist can help you.",
           "The doctor can help you.",
-          "The dietitian can help you."
+          "The electrician can help you."
         ],
         "correctIndex": 1,
         "hint": "The doctor can help you: Bác sĩ có thể giúp bạn"
@@ -25694,7 +25694,7 @@
         ],
         "imageNames": [
           "Even Grandma had a great time.",
-          "Even Grandma had a gray time.",
+          "Even Grandma had a good time.",
           "Even Grandma had a game time."
         ],
         "correctIndex": 0,
@@ -25779,7 +25779,7 @@
         ],
         "imageNames": [
           "People wash new clothes at Tet.",
-          "People wear nice clothes at Tet.",
+          "People wear warm clothes at Tet.",
           "People wear new clothes at Tet."
         ],
         "correctIndex": 2,
@@ -25814,7 +25814,7 @@
         "imageNames": [
           "I'll visit my tailor.",
           "I'll visit my teacher.",
-          "I'll visit my temple."
+          "I'll visit my tourist."
         ],
         "correctIndex": 1,
         "hint": "I'll visit my teacher: Mình sẽ thăm cô giáo"
@@ -26018,7 +26018,7 @@
         "imageNames": [
           "People wear nice clothes at Tet.",
           "People wash nice clothes at Tet.",
-          "People wash new clothes at Tet."
+          "People wear neat clothes at Tet."
         ],
         "correctIndex": 1,
         "hint": "People wash nice clothes at Tet: Người ta giặt quần áo đẹp dịp Tết"
@@ -26118,9 +26118,9 @@
           ""
         ],
         "imageNames": [
-          "The drum dance was golden.",
+          "The drum dance was great.",
           "The drum dance was good.",
-          "The drum dance was ginger."
+          "The drum dance was wonderful."
         ],
         "correctIndex": 1,
         "hint": "The drum dance was good: Múa trống khá hay"
@@ -26186,7 +26186,7 @@
           ""
         ],
         "imageNames": [
-          "Did you ever see the fast festival?",
+          "Did you ever see the flower festival?",
           "Did you ever see the folk festival?",
           "Did you ever see the fun festival?"
         ],
@@ -26341,7 +26341,7 @@
         "imageNames": [
           "The party began at nine.",
           "The parade began at nine.",
-          "The party begins at nine."
+          "The party stops at nine."
         ],
         "correctIndex": 0,
         "hint": "The party began at nine: Buổi tiệc đã bắt đầu lúc chín giờ"
@@ -26459,8 +26459,8 @@
         ],
         "imageNames": [
           "The dragon dance was great.",
-          "The dragon dance was game.",
-          "The dragon dance was gray."
+          "The dragon dance was good.",
+          "The dragon dance was grand."
         ],
         "correctIndex": 0,
         "hint": "The dragon dance was great: Múa rồng rất tuyệt"
@@ -26594,9 +26594,9 @@
           ""
         ],
         "imageNames": [
-          "Everyone had a glad time.",
+          "Everyone had a great time.",
           "Everyone had a good time.",
-          "Everyone had a grumpy time."
+          "Everyone had a grand time."
         ],
         "correctIndex": 1,
         "hint": "Everyone had a good time: Mọi người đã rất vui"
@@ -26646,7 +26646,7 @@
         ],
         "imageNames": [
           "She mended a light lantern.",
-          "She mended a like lantern.",
+          "She mended a lovely lantern.",
           "She mended a little lantern."
         ],
         "correctIndex": 2,
@@ -27927,7 +27927,7 @@
           ""
         ],
         "imageNames": [
-          "My raincoat is nervous.",
+          "My raincoat is neat.",
           "My raincoat is new.",
           "My raincoat is noisy."
         ],
@@ -28063,7 +28063,7 @@
           ""
         ],
         "imageNames": [
-          "Weekend days can be very cross.",
+          "Weekend days can be very crowded.",
           "Weekend days can be very clean.",
           "Weekend days can be very calm."
         ],
@@ -28184,7 +28184,7 @@
         "imageNames": [
           "These trainers are too tiny.",
           "These trousers are too tiny.",
-          "These toilets are too tiny."
+          "These shoes are too tiny."
         ],
         "correctIndex": 0,
         "hint": "These trainers are too tiny: Giày thể thao này bé quá"
@@ -28235,7 +28235,7 @@
         "imageNames": [
           "These trainers are too tight.",
           "These trousers are too tight.",
-          "These toilets are too tight."
+          "These shoes are too tight."
         ],
         "correctIndex": 1,
         "hint": "These trousers are too tight: Quần này chật quá"
@@ -28252,7 +28252,7 @@
         "imageNames": [
           "Winter days can be very cloudy.",
           "Winter days can be very cold.",
-          "Winter days can be very cool."
+          "Winter days can be very windy."
         ],
         "correctIndex": 1,
         "hint": "Winter days can be very cold: Ngày đông có thể rất lạnh"
@@ -28301,7 +28301,7 @@
           ""
         ],
         "imageNames": [
-          "How much is that bull?",
+          "How much is that scarf?",
           "How much is that belt?",
           "How much is that blouse?"
         ],
@@ -28370,7 +28370,7 @@
         ],
         "imageNames": [
           "I'd like to take this thunderstorm.",
-          "I'd like to take this temperature.",
+          "I'd like to take this shirt.",
           "I'd like to take this tie."
         ],
         "correctIndex": 2,
@@ -28490,7 +28490,7 @@
         "imageNames": [
           "How is that belt?",
           "How is that blouse?",
-          "How is that balloon?"
+          "How is that scarf?"
         ],
         "correctIndex": 1,
         "hint": "How is that blouse?: Chiếc áo cánh đó thế nào?"
@@ -28540,7 +28540,7 @@
         ],
         "imageNames": [
           "My umbrella is so wet.",
-          "My umbrella is so wash.",
+          "My umbrella is so wide.",
           "My umbrella is so warm."
         ],
         "correctIndex": 0,
@@ -28949,7 +28949,7 @@
         "imageNames": [
           "She is taking off her skirt.",
           "She is taking off her scarf.",
-          "She is taking off her sunshine."
+          "She is taking off her socks."
         ],
         "correctIndex": 1,
         "hint": "She is taking off her scarf: Cô ấy đang tháo khăn"
@@ -30213,8 +30213,8 @@
         ],
         "imageNames": [
           "A bear is heavier than me.",
-          "A bear is healthier than me.",
-          "A bear is houser than me."
+          "A bear is hairier than me.",
+          "A bear is lighter than me."
         ],
         "correctIndex": 0,
         "hint": "A bear is heavier than me: Con gấu nặng hơn mình"
@@ -30248,7 +30248,7 @@
         "imageNames": [
           "Elephants are larger than horses.",
           "Elephants are lazier than horses.",
-          "Elephants are laster than horses."
+          "Elephants are bigger than horses."
         ],
         "correctIndex": 0,
         "hint": "Elephants are larger than horses: Voi to hơn ngựa"
@@ -30348,9 +30348,9 @@
           ""
         ],
         "imageNames": [
-          "Mice are close animals.",
+          "Mice are clever animals.",
           "Mice are curious animals.",
-          "Mice are cross animals."
+          "Mice are funny animals."
         ],
         "correctIndex": 1,
         "hint": "Mice are curious animals: Chuột là loài tò mò"
@@ -30366,7 +30366,7 @@
         ],
         "imageNames": [
           "A baby elephant is very huge.",
-          "A baby elephant is very head.",
+          "A baby elephant is very heavy.",
           "A baby elephant is very hot."
         ],
         "correctIndex": 0,
@@ -30620,7 +30620,7 @@
           ""
         ],
         "imageNames": [
-          "Dolphins are very fair animals.",
+          "Dolphins are very friendly animals.",
           "Dolphins are very funny animals.",
           "Dolphins are very fork animals."
         ],
@@ -30724,7 +30724,7 @@
         "imageNames": [
           "Monkeys are clean animals.",
           "Monkeys are clever animals.",
-          "Monkeys are close animals."
+          "Monkeys are curious animals."
         ],
         "correctIndex": 1,
         "hint": "Monkeys are clever animals: Khỉ là loài thông minh"
@@ -30740,8 +30740,8 @@
         ],
         "imageNames": [
           "Otters can swim very well.",
-          "Otters can swim very wash.",
-          "Otters can swim very welcome."
+          "Otters can swim very weirdly.",
+          "Otters can swim very wisely."
         ],
         "correctIndex": 0,
         "hint": "Otters can swim very well: Rái cá bơi rất giỏi"
@@ -30960,8 +30960,8 @@
           ""
         ],
         "imageNames": [
-          "Elephants are laster than hippos.",
-          "Elephants are luckier than hippos.",
+          "Elephants are larger than hippos.",
+          "Elephants are bigger than hippos.",
           "Elephants are lazier than hippos."
         ],
         "correctIndex": 2,
@@ -30996,7 +30996,7 @@
         "imageNames": [
           "The zebra is reading.",
           "The zebra is running.",
-          "The zebra is rolling."
+          "The zebra is resting."
         ],
         "correctIndex": 1,
         "hint": "The zebra is running: Ngựa vằn đang chạy"
@@ -31250,8 +31250,8 @@
         ],
         "imageNames": [
           "A buffalo is hairier than me.",
-          "A buffalo is harder than me.",
-          "A buffalo is humidder than me."
+          "A buffalo is heavier than me.",
+          "A buffalo is larger than me."
         ],
         "correctIndex": 0,
         "hint": "A buffalo is hairier than me: Con trâu nhiều lông hơn mình"
@@ -32414,7 +32414,7 @@
         "imageNames": [
           "Fresh air is great for plants.",
           "Fresh air is green for plants.",
-          "Fresh air is greedy for plants."
+          "Fresh air is good for plants."
         ],
         "correctIndex": 0,
         "hint": "Fresh air is great for plants: Không khí sạch rất tốt cho cây"
@@ -32684,7 +32684,7 @@
           ""
         ],
         "imageNames": [
-          "The sunshine is wash today.",
+          "The sunshine is weak today.",
           "The sunshine is warm today.",
           "The sunshine is windy today."
         ],
@@ -32820,7 +32820,7 @@
           ""
         ],
         "imageNames": [
-          "Factories can pollute the arrow.",
+          "Factories can pollute the atmosphere.",
           "Factories can pollute the actress.",
           "Factories can pollute the air."
         ],
@@ -33126,7 +33126,7 @@
           ""
         ],
         "imageNames": [
-          "Let's clear the bank this wrap.",
+          "Let's clean the beach this week.",
           "Let's clear the bank this waterfall.",
           "Let's clear the bank this weekend."
         ],
@@ -33212,7 +33212,7 @@
         ],
         "imageNames": [
           "Let's clean the beach this waterfall.",
-          "Let's clean the beach this wrap.",
+          "Let's clean the beach this week.",
           "Let's clean the beach this weekend."
         ],
         "correctIndex": 2,
@@ -33229,8 +33229,8 @@
         ],
         "imageNames": [
           "The area in the city is dusty.",
-          "The arrow in the city is dusty.",
-          "The air in the city is dusty."
+          "The air in the city is dusty.",
+          "The guitar in the city is dusty."
         ],
         "correctIndex": 0,
         "hint": "The area in the city is dusty: Khu vực trong phố đầy bụi"
@@ -33263,7 +33263,7 @@
         ],
         "imageNames": [
           "The pool is free of fish.",
-          "The pool is fair of fish.",
+          "The pool is full of fish.",
           "The pool is fine of fish."
         ],
         "correctIndex": 0,
@@ -33331,8 +33331,8 @@
         ],
         "imageNames": [
           "The lake here is very clean.",
-          "The lake here is very close.",
-          "The lake here is very collect."
+          "The lake here is very calm.",
+          "The lake here is very cold."
         ],
         "correctIndex": 0,
         "hint": "The lake here is very clean: Hồ ở đây rất sạch"
@@ -33400,7 +33400,7 @@
         "imageNames": [
           "The starlight is weak today.",
           "The sunshine is weak today.",
-          "The starlight is warm today."
+          "The starlight is wonderful today."
         ],
         "correctIndex": 0,
         "hint": "The starlight is weak today: Ánh sao hôm nay yếu ớt"
@@ -34698,8 +34698,8 @@
         ],
         "imageNames": [
           "People in Laos are very polite.",
-          "People in Laos are very plane.",
-          "People in Laos are very pat."
+          "People in Laos are very patient.",
+          "People in Laos are very proud."
         ],
         "correctIndex": 0,
         "hint": "People in Laos are very polite: Người dân Lào rất lịch sự"
@@ -34867,8 +34867,8 @@
           ""
         ],
         "imageNames": [
-          "We read about Antarctica this weather.",
-          "We read about Antarctica this well.",
+          "We read about Antarctica this weekend.",
+          "We read about Antarctica this email.",
           "We read about Antarctica this week."
         ],
         "correctIndex": 2,
@@ -34903,7 +34903,7 @@
         "imageNames": [
           "The stockings in Rome are noisy.",
           "The squares in Rome are noisy.",
-          "The seeds in Rome are noisy."
+          "The streets in Rome are noisy."
         ],
         "correctIndex": 1,
         "hint": "The squares in Rome are noisy: Quảng trường ở Rô-ma ồn ào"
@@ -34918,7 +34918,7 @@
           ""
         ],
         "imageNames": [
-          "Singapore is collect and modern.",
+          "Singapore is busy and modern.",
           "Singapore is clean and modern.",
           "Singapore is close and modern."
         ],
@@ -34987,8 +34987,8 @@
         ],
         "imageNames": [
           "Vung Tau is a lively city.",
-          "Vung Tau is a lucky city.",
-          "Vung Tau is a like city."
+          "Vung Tau is a lovely city.",
+          "Vung Tau is a large city."
         ],
         "correctIndex": 0,
         "hint": "Vung Tau is a lively city: Vũng Tàu là thành phố sôi động"
@@ -35021,7 +35021,7 @@
         ],
         "imageNames": [
           "Sydney is crowded and modern.",
-          "Sydney is collect and modern.",
+          "Sydney is cold and modern.",
           "Sydney is close and modern."
         ],
         "correctIndex": 0,
@@ -35037,8 +35037,8 @@
           ""
         ],
         "imageNames": [
-          "Vinh is a lucky city.",
-          "Vinh is a like city.",
+          "Vinh is a lively city.",
+          "Vinh is a large city.",
           "Vinh is a lovely city."
         ],
         "correctIndex": 2,
@@ -35173,7 +35173,7 @@
           ""
         ],
         "imageNames": [
-          "Cuban folk music is pat.",
+          "Cuban folk music is pretty.",
           "Cuban folk music is pale.",
           "Cuban folk music is popular."
         ],
@@ -35209,7 +35209,7 @@
         "imageNames": [
           "We learnt about Germany this week.",
           "We learnt about Germany this writer.",
-          "We learnt about Germany this witch."
+          "We learnt about Germany this weekend."
         ],
         "correctIndex": 0,
         "hint": "We learnt about Germany this week: Tuần này chúng mình học về Đức"
@@ -35326,7 +35326,7 @@
           ""
         ],
         "imageNames": [
-          "I'd love to laze in Sydney.",
+          "I'd love to land in Sydney.",
           "I'd love to learn in Sydney.",
           "I'd love to live in Sydney."
         ],
@@ -35362,7 +35362,7 @@
         "imageNames": [
           "I'd love to learn in Sydney.",
           "I'd love to live in Sydney.",
-          "I'd love to laze in Sydney."
+          "I'd love to land in Sydney."
         ],
         "correctIndex": 0,
         "hint": "I'd love to learn in Sydney: Mình muốn đi học ở Xít-ni"
@@ -35445,7 +35445,7 @@
           ""
         ],
         "imageNames": [
-          "Toronto is a minus city.",
+          "Toronto is a modern city.",
           "Toronto is a major city.",
           "Toronto is a magic city."
         ],
@@ -35498,7 +35498,7 @@
         "imageNames": [
           "Chinese food is popular.",
           "Chinese food is pilot.",
-          "Chinese food is pat."
+          "Chinese food is plain."
         ],
         "correctIndex": 0,
         "hint": "Chinese food is popular: Đồ ăn Trung Quốc được ưa chuộng"
@@ -35666,8 +35666,8 @@
           ""
         ],
         "imageNames": [
-          "Australia is very furious.",
-          "Australia is very full.",
+          "Australia is very famous.",
+          "Australia is very flat.",
           "Australia is very far."
         ],
         "correctIndex": 2,
@@ -35684,7 +35684,7 @@
         ],
         "imageNames": [
           "Asia is very famous.",
-          "Asia is very favourite.",
+          "Asia is very far.",
           "Asia is very freezing."
         ],
         "correctIndex": 0,
@@ -36966,8 +36966,8 @@
         ],
         "imageNames": [
           "Walking is safer than car trips.",
-          "Walking is sadder than car trips.",
-          "Walking is softer than car trips."
+          "Walking is slower than car trips.",
+          "Walking is simpler than car trips."
         ],
         "correctIndex": 0,
         "hint": "Walking is safer than car trips: Đi bộ an toàn hơn đi ô tô"
@@ -37188,7 +37188,7 @@
         "imageNames": [
           "We got there safely.",
           "We got there slowly.",
-          "We got there silently."
+          "We got there today."
         ],
         "correctIndex": 0,
         "hint": "We got there safely: Chúng mình đến nơi an toàn"
@@ -37204,7 +37204,7 @@
         ],
         "imageNames": [
           "We got there safely.",
-          "We got there silently.",
+          "We got there today.",
           "We got there slowly."
         ],
         "correctIndex": 2,
@@ -37221,7 +37221,7 @@
         ],
         "imageNames": [
           "She repaired her bike today.",
-          "She raced her bike today.",
+          "She rinsed her bike today.",
           "She rode her bike today."
         ],
         "correctIndex": 2,
@@ -37256,7 +37256,7 @@
         "imageNames": [
           "Can you repair a moped?",
           "Can you repair a motorbike?",
-          "Can you repair a motorcycle?"
+          "Can you repair a mixer?"
         ],
         "correctIndex": 0,
         "hint": "Can you repair a moped?: Bạn sửa được xe gắn máy không?"
@@ -37272,8 +37272,8 @@
         ],
         "imageNames": [
           "Is the stop over there?",
-          "Is the stand over there?",
-          "Is the station over there?"
+          "Is the station over there?",
+          "Is the books over there?"
         ],
         "correctIndex": 0,
         "hint": "Is the stop over there?: Trạm dừng ở đằng kia phải không?"
@@ -37390,9 +37390,9 @@
           ""
         ],
         "imageNames": [
-          "Walking is softer than cycling.",
+          "Walking is safer than cycling.",
           "Walking is slower than cycling.",
-          "Walking is stickier than cycling."
+          "Walking is simpler than cycling."
         ],
         "correctIndex": 1,
         "hint": "Walking is slower than cycling: Đi bộ chậm hơn đạp xe"
@@ -37459,7 +37459,7 @@
         ],
         "imageNames": [
           "The bus is very old.",
-          "The barge is very old.",
+          "The boat is very old.",
           "The bike is very old."
         ],
         "correctIndex": 2,
@@ -37476,8 +37476,8 @@
         ],
         "imageNames": [
           "Our van is new.",
-          "Our van is nervous.",
-          "Our van is ninth."
+          "Our van is noisy.",
+          "Our van is nice."
         ],
         "correctIndex": 0,
         "hint": "Our van is new: Xe tải nhỏ của mình còn mới"
@@ -37545,7 +37545,7 @@
         "imageNames": [
           "We caught the last bus.",
           "We caught the lovely bus.",
-          "We caught the like bus."
+          "We caught the first bus."
         ],
         "correctIndex": 0,
         "hint": "We caught the last bus: Chúng mình bắt chuyến xe cuối"
@@ -37577,7 +37577,7 @@
           ""
         ],
         "imageNames": [
-          "The barge is very old.",
+          "The boat is very old.",
           "The bike is very old.",
           "The bus is very old."
         ],
@@ -37645,7 +37645,7 @@
           ""
         ],
         "imageNames": [
-          "We called the like boat.",
+          "We called the next boat.",
           "We called the light boat.",
           "We called the last boat."
         ],
@@ -37900,7 +37900,7 @@
           ""
         ],
         "imageNames": [
-          "My coach was late this motorcycle.",
+          "My coach was late this afternoon.",
           "My coach was late this minibus.",
           "My coach was late this morning."
         ],
@@ -39099,7 +39099,7 @@
         "imageNames": [
           "They swam on the beach.",
           "They sat on the beach.",
-          "They sang on the beach."
+          "They skate on the beach."
         ],
         "correctIndex": 0,
         "hint": "They swam on the beach: Họ đã bơi ở bãi biển"
@@ -39216,7 +39216,7 @@
           ""
         ],
         "imageNames": [
-          "We tried some like food.",
+          "We tried some local food.",
           "We tried some lovely food.",
           "We tried some lazy food."
         ],
@@ -39285,7 +39285,7 @@
         ],
         "imageNames": [
           "The tourist is handsome.",
-          "The tourist is house.",
+          "The tourist is happy.",
           "The tourist is hungry."
         ],
         "correctIndex": 2,
@@ -39369,7 +39369,7 @@
           ""
         ],
         "imageNames": [
-          "We antlers at night.",
+          "We waited at night.",
           "We asked for help at night.",
           "We arrived at night."
         ],
@@ -39422,7 +39422,7 @@
         "imageNames": [
           "The hostel is close.",
           "The hostel is cheap.",
-          "The hostel is collect."
+          "The hostel is crowded."
         ],
         "correctIndex": 1,
         "hint": "The hostel is cheap: Nhà trọ giá rẻ"
@@ -39471,9 +39471,9 @@
           ""
         ],
         "imageNames": [
-          "He messaged his friends there.",
+          "He met his friends there.",
           "He missed his friends there.",
-          "He met his friends there."
+          "He braids his friends there."
         ],
         "correctIndex": 1,
         "hint": "He missed his friends there: Cậu ấy nhớ bạn khi ở đó"
@@ -39575,7 +39575,7 @@
         "imageNames": [
           "She counted the shells.",
           "She collected the shells.",
-          "She carried the shells."
+          "She carries the shells."
         ],
         "correctIndex": 1,
         "hint": "She collected the shells: Cô ấy đã nhặt vỏ sò"
@@ -39898,7 +39898,7 @@
         "imageNames": [
           "We slept by the seaside.",
           "We stayed by the seaside.",
-          "We studied by the seaside."
+          "We strolled by the seaside."
         ],
         "correctIndex": 1,
         "hint": "We stayed by the seaside: Chúng mình đã ở bên bờ biển"
@@ -39915,7 +39915,7 @@
         "imageNames": [
           "We slept by the seaside.",
           "We stayed by the seaside.",
-          "We studied by the seaside."
+          "We strolled by the seaside."
         ],
         "correctIndex": 0,
         "hint": "We slept by the seaside: Chúng mình đã ngủ bên bờ biển"
@@ -39931,8 +39931,8 @@
         ],
         "imageNames": [
           "The bay was clean.",
-          "The bay was cross.",
-          "The bay was close."
+          "The bay was calm.",
+          "The bay was cold."
         ],
         "correctIndex": 0,
         "hint": "The bay was clean: Vịnh rất sạch"
@@ -39981,9 +39981,9 @@
           ""
         ],
         "imageNames": [
-          "Borrow a torch for the trip.",
+          "Bring a torch for the trip.",
           "Buy a torch for the trip.",
-          "Bring a torch for the trip."
+          "Building a torch for the trip."
         ],
         "correctIndex": 1,
         "hint": "Buy a torch for the trip: Mua đèn pin đi chơi nhé"
@@ -40051,7 +40051,7 @@
         "imageNames": [
           "They sat on the beach.",
           "They swam on the beach.",
-          "They sang on the beach."
+          "They swim on the beach."
         ],
         "correctIndex": 0,
         "hint": "They sat on the beach: Họ đã ngồi trên bãi biển"
@@ -40084,7 +40084,7 @@
         ],
         "imageNames": [
           "She collected the shells.",
-          "She carried the shells.",
+          "She counted the shells.",
           "She counted the shells."
         ],
         "correctIndex": 2,
@@ -40168,7 +40168,7 @@
           ""
         ],
         "imageNames": [
-          "We took some lonely food.",
+          "We took some lovely food.",
           "We took some local food.",
           "We took some like food."
         ],
@@ -40185,7 +40185,7 @@
           ""
         ],
         "imageNames": [
-          "He messaged his friends there.",
+          "He leaves his friends there.",
           "He met his friends there.",
           "He missed his friends there."
         ],
@@ -41332,7 +41332,7 @@
         ],
         "imageNames": [
           "Is she a secretary?",
-          "Is she a stylist?",
+          "Is she a singer?",
           "Is she a student?"
         ],
         "correctIndex": 0,
@@ -41350,7 +41350,7 @@
         "imageNames": [
           "A gardener is at the gate.",
           "A guard is at the gate.",
-          "A guide is at the gate."
+          "A photographer is at the gate."
         ],
         "correctIndex": 1,
         "hint": "A guard is at the gate: Bảo vệ đang ở cổng"
@@ -41366,8 +41366,8 @@
         ],
         "imageNames": [
           "The manager is very busy.",
-          "The maid is very busy.",
-          "The mechanic is very busy."
+          "The mechanic is very busy.",
+          "The mat is very busy."
         ],
         "correctIndex": 0,
         "hint": "The manager is very busy: Quản lý rất bận"
@@ -41469,7 +41469,7 @@
         "imageNames": [
           "Cleaners start work early.",
           "Cooks start work early.",
-          "Clerks start work early."
+          "Bakers start work early."
         ],
         "correctIndex": 0,
         "hint": "Cleaners start work early: Lao công đi làm sớm"
@@ -41486,7 +41486,7 @@
         "imageNames": [
           "The cleaner works at night.",
           "The chef works at night.",
-          "The clerk works at night."
+          "The nurse works at night."
         ],
         "correctIndex": 0,
         "hint": "The cleaner works at night: Cô lao công làm ca đêm"
@@ -41569,7 +41569,7 @@
           ""
         ],
         "imageNames": [
-          "I assist the young astronaut.",
+          "I like the young astronaut.",
           "I ask the young astronaut.",
           "I admire the young astronaut."
         ],
@@ -41586,7 +41586,7 @@
           ""
         ],
         "imageNames": [
-          "I'd like to be a poet.",
+          "I'd like to be a cleaner.",
           "I'd like to be a painter.",
           "I'd like to be a pilot."
         ],
@@ -41637,7 +41637,7 @@
           ""
         ],
         "imageNames": [
-          "Her job is ideal.",
+          "Her job is dangerous.",
           "Her job is interesting.",
           "Her job is important."
         ],
@@ -41671,7 +41671,7 @@
           ""
         ],
         "imageNames": [
-          "The surgeon is famous.",
+          "The soldier is famous.",
           "The singer is famous.",
           "The sailor is famous."
         ],
@@ -41707,7 +41707,7 @@
         "imageNames": [
           "Guards work outdoors.",
           "Gardeners work outdoors.",
-          "Guides work outdoors."
+          "Scientists work outdoors."
         ],
         "correctIndex": 1,
         "hint": "Gardeners work outdoors: Người làm vườn làm ngoài trời"
@@ -41774,7 +41774,7 @@
         ],
         "imageNames": [
           "She works for a big company.",
-          "She works for a big charity.",
+          "She works for a big city.",
           "She works for a big clinic."
         ],
         "correctIndex": 2,
@@ -41790,7 +41790,7 @@
           ""
         ],
         "imageNames": [
-          "Is she a stylist?",
+          "Is she a shopkeeper?",
           "Is she a secretary?",
           "Is she a student?"
         ],
@@ -41807,9 +41807,9 @@
           ""
         ],
         "imageNames": [
-          "The maid is very busy.",
+          "The manager is very busy.",
           "The mechanic is very busy.",
-          "The manager is very busy."
+          "The magician is very busy."
         ],
         "correctIndex": 1,
         "hint": "The mechanic is very busy: Thợ máy rất bận"
@@ -41859,7 +41859,7 @@
         ],
         "imageNames": [
           "The sailor is famous.",
-          "The surgeon is famous.",
+          "The soldier is famous.",
           "The singer is famous."
         ],
         "correctIndex": 2,
@@ -41909,7 +41909,7 @@
           ""
         ],
         "imageNames": [
-          "I assist the young astronaut.",
+          "I applaud the young astronaut.",
           "I ask the young astronaut.",
           "I admire the young astronaut."
         ],
@@ -42080,8 +42080,8 @@
         ],
         "imageNames": [
           "Her dream is to design.",
-          "Her dream is to drive.",
-          "Her dream is to dance."
+          "Her dream is to dance.",
+          "Her dream is to drink."
         ],
         "correctIndex": 0,
         "hint": "Her dream is to design: Ước mơ của cô ấy là thiết kế"
@@ -42131,7 +42131,7 @@
         ],
         "imageNames": [
           "The cleaner works at night.",
-          "The clerk works at night.",
+          "The road works at night.",
           "The chef works at night."
         ],
         "correctIndex": 2,
@@ -42148,7 +42148,7 @@
         ],
         "imageNames": [
           "She works for a big clinic.",
-          "She works for a big charity.",
+          "She works for a big club.",
           "She works for a big company."
         ],
         "correctIndex": 2,
@@ -42183,7 +42183,7 @@
         "imageNames": [
           "Guards work outdoors.",
           "Gardeners work outdoors.",
-          "Guides work outdoors."
+          "Firefighters work outdoors."
         ],
         "correctIndex": 0,
         "hint": "Guards work outdoors: Bảo vệ làm việc ngoài trời"
@@ -42199,7 +42199,7 @@
         ],
         "imageNames": [
           "A guard is at the gate.",
-          "A guide is at the gate.",
+          "A singer is at the gate.",
           "A gardener is at the gate."
         ],
         "correctIndex": 2,
@@ -42250,7 +42250,7 @@
         ],
         "imageNames": [
           "A nurse works here.",
-          "A novelist works here.",
+          "A cleaner works here.",
           "A newsreader works here."
         ],
         "correctIndex": 0,
@@ -42267,7 +42267,7 @@
         ],
         "imageNames": [
           "I'd like to be a painter.",
-          "I'd like to be a poet.",
+          "I'd like to be a sailor.",
           "I'd like to be a pilot."
         ],
         "correctIndex": 2,
@@ -42318,7 +42318,7 @@
         ],
         "imageNames": [
           "He wants to be a waiter.",
-          "He wants to be a weaver.",
+          "He wants to be a worker.",
           "He wants to be a writer."
         ],
         "correctIndex": 0,
@@ -42351,7 +42351,7 @@
           ""
         ],
         "imageNames": [
-          "Her job is ideal.",
+          "Her job is dangerous.",
           "Her job is interesting.",
           "Her job is important."
         ],
@@ -42386,7 +42386,7 @@
         ],
         "imageNames": [
           "Her dream is to dance.",
-          "Her dream is to drive.",
+          "Her dream is to dance.",
           "Her dream is to design."
         ],
         "correctIndex": 0,
@@ -42438,7 +42438,7 @@
         "imageNames": [
           "He wants to be a writer.",
           "He wants to be a waiter.",
-          "He wants to be a weaver."
+          "He wants to be a worker."
         ],
         "correctIndex": 0,
         "hint": "He wants to be a writer: Cậu ấy muốn làm nhà văn"
@@ -43599,7 +43599,7 @@
           ""
         ],
         "imageNames": [
-          "Don't say your password.",
+          "Don't save your password.",
           "Don't show your password.",
           "Don't share your password."
         ],
@@ -43634,7 +43634,7 @@
         ],
         "imageNames": [
           "Charge the battery tonight.",
-          "Change the battery tonight.",
+          "Cut the battery tonight.",
           "Check the battery tonight."
         ],
         "correctIndex": 2,
@@ -43651,7 +43651,7 @@
         ],
         "imageNames": [
           "Don't show your password.",
-          "Don't say your password.",
+          "Don't forget your password.",
           "Don't share your password."
         ],
         "correctIndex": 0,
@@ -43669,7 +43669,7 @@
         "imageNames": [
           "He missed a video call.",
           "He made a video call.",
-          "He muted a video call."
+          "He makes a video call."
         ],
         "correctIndex": 0,
         "hint": "He missed a video call: Cậu ấy lỡ một cuộc gọi video"
@@ -43753,7 +43753,7 @@
         ],
         "imageNames": [
           "She reads the message.",
-          "She removes the message.",
+          "She won the message.",
           "She records the message."
         ],
         "correctIndex": 2,
@@ -43924,7 +43924,7 @@
         "imageNames": [
           "The screen is very weak.",
           "The speaker is very weak.",
-          "The signal is very weak."
+          "The shelf is very weak."
         ],
         "correctIndex": 1,
         "hint": "The speaker is very weak: Loa rất yếu"
@@ -43958,7 +43958,7 @@
         "imageNames": [
           "Flying cars may be common.",
           "Flying cars may be cheap.",
-          "Flying cars may be car."
+          "Flying cars may be clever."
         ],
         "correctIndex": 0,
         "hint": "Flying cars may be common: Ô tô bay có thể phổ biến"
@@ -43990,7 +43990,7 @@
           ""
         ],
         "imageNames": [
-          "The signal is very weak.",
+          "The shelf is very weak.",
           "The screen is very weak.",
           "The speaker is very weak."
         ],
@@ -44025,7 +44025,7 @@
         ],
         "imageNames": [
           "Push this button to start.",
-          "Pull this button to start.",
+          "Taste this button to start.",
           "Press this button to start."
         ],
         "correctIndex": 2,
@@ -44092,9 +44092,9 @@
           ""
         ],
         "imageNames": [
-          "Change the battery tonight.",
+          "Check the battery tonight.",
           "Charge the battery tonight.",
-          "Check the battery tonight."
+          "Cut the battery tonight."
         ],
         "correctIndex": 1,
         "hint": "Charge the battery tonight: Sạc pin tối nay"
@@ -44161,7 +44161,7 @@
         ],
         "imageNames": [
           "Flying cars may be common.",
-          "Flying cars may be crab.",
+          "Flying cars may be clever.",
           "Flying cars may be cheap."
         ],
         "correctIndex": 2,
@@ -44245,8 +44245,8 @@
           ""
         ],
         "imageNames": [
-          "She removes the message.",
           "She records the message.",
+          "She won the message.",
           "She reads the message."
         ],
         "correctIndex": 2,
@@ -44655,7 +44655,7 @@
         "imageNames": [
           "He made a video call.",
           "He missed a video call.",
-          "He muted a video call."
+          "He wants a video call."
         ],
         "correctIndex": 0,
         "hint": "He made a video call: Cậu ấy gọi video"
@@ -45800,7 +45800,7 @@
         ],
         "imageNames": [
           "I pack my bag at night.",
-          "I pack my backache at night.",
+          "I pack my book at night.",
           "I pack my bathtub at night."
         ],
         "correctIndex": 0,
@@ -45886,7 +45886,7 @@
         "imageNames": [
           "I put down my bag at night.",
           "I put down my bear at night.",
-          "I put down my badminton at night."
+          "I put down my book at night."
         ],
         "correctIndex": 0,
         "hint": "I put down my bag at night: Buổi tối mình đặt cặp xuống"
@@ -45953,7 +45953,7 @@
         ],
         "imageNames": [
           "We walk the dog on Sundays.",
-          "We weigh the dog on Sundays.",
+          "We watch the dog on Sundays.",
           "We wash the dog on Sundays."
         ],
         "correctIndex": 2,
@@ -46004,8 +46004,8 @@
         ],
         "imageNames": [
           "We walk the dog every evening.",
-          "We weigh the dog every evening.",
-          "We wash the dog every evening."
+          "We wash the dog every evening.",
+          "We watched the dog every evening."
         ],
         "correctIndex": 0,
         "hint": "We walk the dog every evening: Tối nào chúng mình cũng dắt chó đi dạo"
@@ -46020,9 +46020,9 @@
           ""
         ],
         "imageNames": [
-          "He watches the car.",
+          "He washes the car.",
           "He wipes the car.",
-          "He washes the car."
+          "He watched the car."
         ],
         "correctIndex": 1,
         "hint": "He wipes the car: Anh ấy lau xe"
@@ -46106,7 +46106,7 @@
         ],
         "imageNames": [
           "I close my bag before school.",
-          "I cover my bag before school.",
+          "I clean my bag before school.",
           "I check my bag before school."
         ],
         "correctIndex": 2,
@@ -46124,7 +46124,7 @@
         "imageNames": [
           "What time do you go out?",
           "What time do you get up?",
-          "What time do you get home?"
+          "What time do you get dressed?"
         ],
         "correctIndex": 1,
         "hint": "What time do you get up?: Bạn thức dậy lúc mấy giờ?"
@@ -46293,7 +46293,7 @@
         ],
         "imageNames": [
           "He does his homework.",
-          "He dislikes his homework.",
+          "He brushes his homework.",
           "He delays his homework."
         ],
         "correctIndex": 2,
@@ -46360,7 +46360,7 @@
           ""
         ],
         "imageNames": [
-          "He watches the car.",
+          "He washes the car.",
           "He washes the car.",
           "He wipes the car."
         ],
@@ -46394,7 +46394,7 @@
           ""
         ],
         "imageNames": [
-          "She braids her heavy.",
+          "She braids her ponytail.",
           "She braids her head.",
           "She braids her hair."
         ],
@@ -46600,7 +46600,7 @@
         "imageNames": [
           "She brushes her head.",
           "She brushes her hair.",
-          "She brushes her heavy."
+          "She brushes her hands."
         ],
         "correctIndex": 1,
         "hint": "She brushes her hair: Cô ấy chải tóc"
@@ -46683,7 +46683,7 @@
           ""
         ],
         "imageNames": [
-          "I carry my bag at seven.",
+          "I clean my bag at seven.",
           "I check my bag at seven.",
           "I close my bag at seven."
         ],
@@ -46718,7 +46718,7 @@
         ],
         "imageNames": [
           "We walk the dog every evening.",
-          "We weigh the dog every evening.",
+          "We wash the dog every evening.",
           "We wash the dog every evening."
         ],
         "correctIndex": 2,
@@ -46734,7 +46734,7 @@
           ""
         ],
         "imageNames": [
-          "We weigh the dog on Sundays.",
+          "We watch the dog on Sundays.",
           "We wash the dog on Sundays.",
           "We walk the dog on Sundays."
         ],
@@ -46803,7 +46803,7 @@
         ],
         "imageNames": [
           "I check my bag before school.",
-          "I cover my bag before school.",
+          "I carry my bag before school.",
           "I close my bag before school."
         ],
         "correctIndex": 2,
@@ -48460,7 +48460,7 @@
         "imageNames": [
           "Please wait a minute.",
           "Please wait a moment.",
-          "Please wait a month."
+          "Please wait a mountain."
         ],
         "correctIndex": 0,
         "hint": "Please wait a minute: Vui lòng đợi một phút"
@@ -48645,7 +48645,7 @@
           ""
         ],
         "imageNames": [
-          "Library time is at noon.",
+          "Break time is at noon.",
           "Lesson time is at noon.",
           "lawyer time is at noon."
         ],
@@ -48680,8 +48680,8 @@
         ],
         "imageNames": [
           "Please wait a moment.",
-          "Please wait a month.",
-          "Please wait a minute."
+          "Please wait a minute.",
+          "Please wait a mushroom."
         ],
         "correctIndex": 0,
         "hint": "Please wait a moment: Vui lòng đợi một lát"
@@ -48850,7 +48850,7 @@
         ],
         "imageNames": [
           "Our test is next Monday.",
-          "Our test is next March.",
+          "Our test is next bus.",
           "Our test is next month."
         ],
         "correctIndex": 2,
@@ -49070,8 +49070,8 @@
           ""
         ],
         "imageNames": [
-          "We'll start in a month.",
           "We'll start in a moment.",
+          "We'll start in a mirror.",
           "We'll start in a minute."
         ],
         "correctIndex": 2,
@@ -50405,7 +50405,7 @@
         "imageNames": [
           "Most pupils like maths.",
           "Many pupils like maths.",
-          "More pupils like maths."
+          "Two pupils like maths."
         ],
         "correctIndex": 0,
         "hint": "Most pupils like maths: Hầu hết học sinh thích Toán"
@@ -51101,7 +51101,7 @@
         ],
         "imageNames": [
           "A square is on the board.",
-          "A semicircle is on the board.",
+          "A sun is on the board.",
           "A star is on the board."
         ],
         "correctIndex": 2,
@@ -51117,7 +51117,7 @@
           ""
         ],
         "imageNames": [
-          "More pupils like maths.",
+          "Two pupils like maths.",
           "Most pupils like maths.",
           "Many pupils like maths."
         ],
@@ -51152,7 +51152,7 @@
         ],
         "imageNames": [
           "The answer is a horn.",
-          "The answer is a half.",
+          "The answer is a hundredth.",
           "The answer is a hundred."
         ],
         "correctIndex": 2,
@@ -51237,7 +51237,7 @@
         ],
         "imageNames": [
           "A star is on the board.",
-          "A semicircle is on the board.",
+          "A heart is on the board.",
           "A square is on the board."
         ],
         "correctIndex": 2,
@@ -52536,7 +52536,7 @@
         ],
         "imageNames": [
           "The green bird can sing.",
-          "The golden bird can sing.",
+          "The yellow bird can sing.",
           "The grey bird can sing."
         ],
         "correctIndex": 2,
@@ -52569,7 +52569,7 @@
           ""
         ],
         "imageNames": [
-          "The flowers smell strong.",
+          "The flowers smell different.",
           "The flowers smell strange.",
           "The flowers smell sweet."
         ],
@@ -52603,7 +52603,7 @@
           ""
         ],
         "imageNames": [
-          "My new shoes are comfortable.",
+          "My new shoes are colourful.",
           "My new shoes are clean.",
           "My new shoes are cheap."
         ],
@@ -52723,7 +52723,7 @@
         ],
         "imageNames": [
           "The purple one is mine.",
-          "The pale one is mine.",
+          "The blue one is mine.",
           "The pink one is mine."
         ],
         "correctIndex": 2,
@@ -52808,7 +52808,7 @@
         ],
         "imageNames": [
           "Her voice is clear.",
-          "Her voice is cheerful.",
+          "Her voice is cute.",
           "Her voice is calm."
         ],
         "correctIndex": 0,
@@ -52824,7 +52824,7 @@
           ""
         ],
         "imageNames": [
-          "The golden bird can sing.",
+          "The blue bird can sing.",
           "The grey bird can sing.",
           "The green bird can sing."
         ],
@@ -52876,7 +52876,7 @@
         ],
         "imageNames": [
           "Silk feels soft.",
-          "Silk feels slippery.",
+          "Silk feels embarrassed.",
           "Silk feels smooth."
         ],
         "correctIndex": 2,
@@ -52978,7 +52978,7 @@
         ],
         "imageNames": [
           "It's a small shape.",
-          "It's a strange shape.",
+          "It's a star shape.",
           "It's a square shape."
         ],
         "correctIndex": 2,
@@ -53063,7 +53063,7 @@
         ],
         "imageNames": [
           "The glasses are full.",
-          "The glasses are fragile.",
+          "The glasses are funny.",
           "The glasses are fine."
         ],
         "correctIndex": 2,
@@ -53114,7 +53114,7 @@
         ],
         "imageNames": [
           "The lemon is very sour.",
-          "The lolly is very sour.",
+          "The banana is very sour.",
           "The lime is very sour."
         ],
         "correctIndex": 0,
@@ -53148,7 +53148,7 @@
         ],
         "imageNames": [
           "My new shoes are cheap.",
-          "My new shoes are comfortable.",
+          "My new shoes are colourful.",
           "My new shoes are clean."
         ],
         "correctIndex": 2,
@@ -53217,7 +53217,7 @@
         "imageNames": [
           "The pink one is mine.",
           "The purple one is mine.",
-          "The pale one is mine."
+          "The blue one is mine."
         ],
         "correctIndex": 1,
         "hint": "The purple one is mine: Cái màu tím là của mình"
@@ -53285,7 +53285,7 @@
         "imageNames": [
           "The music sounds loud.",
           "The music sounds lovely.",
-          "The music sounds lively."
+          "The music sounds funny."
         ],
         "correctIndex": 0,
         "hint": "The music sounds loud: Nhạc nghe to quá"
@@ -53352,7 +53352,7 @@
         ],
         "imageNames": [
           "The music sounds lovely.",
-          "The music sounds lively.",
+          "The music sounds funny.",
           "The music sounds loud."
         ],
         "correctIndex": 0,
@@ -53368,7 +53368,7 @@
           ""
         ],
         "imageNames": [
-          "That sight is wonderful.",
+          "That weekend is wonderful.",
           "That sound is wonderful.",
           "That smell is wonderful."
         ],
@@ -53403,7 +53403,7 @@
         ],
         "imageNames": [
           "The lime is very sour.",
-          "The lolly is very sour.",
+          "The pear is very sour.",
           "The lemon is very sour."
         ],
         "correctIndex": 0,
@@ -53419,8 +53419,8 @@
           ""
         ],
         "imageNames": [
-          "The glasses are fragile.",
           "The glasses are fine.",
+          "The glasses are fantastic.",
           "The glasses are full."
         ],
         "correctIndex": 2,
@@ -53454,7 +53454,7 @@
         ],
         "imageNames": [
           "Silk feels smooth.",
-          "Silk feels slippery.",
+          "Silk feels shiny.",
           "Silk feels soft."
         ],
         "correctIndex": 2,
@@ -53555,7 +53555,7 @@
           ""
         ],
         "imageNames": [
-          "The flowers smell strong.",
+          "The flowers smell different.",
           "The flowers smell sweet.",
           "The flowers smell strange."
         ],
@@ -53607,7 +53607,7 @@
         ],
         "imageNames": [
           "That smell is wonderful.",
-          "That sight is wonderful.",
+          "That weekend is wonderful.",
           "That sound is wonderful."
         ],
         "correctIndex": 0,
@@ -54769,7 +54769,7 @@
           ""
         ],
         "imageNames": [
-          "Go back to your spot.",
+          "Go back to your school.",
           "Go back to your seat.",
           "Go back to your side."
         ],
@@ -54788,7 +54788,7 @@
         "imageNames": [
           "Copy the dialogue.",
           "Complete the dialogue.",
-          "Correct the dialogue."
+          "Circle the dialogue."
         ],
         "correctIndex": 0,
         "hint": "Copy the dialogue: Chép đoạn hội thoại"
@@ -54905,7 +54905,7 @@
           ""
         ],
         "imageNames": [
-          "Correct the dialogue.",
+          "Count the dialogue.",
           "Copy the dialogue.",
           "Complete the dialogue."
         ],
@@ -54957,8 +54957,8 @@
         ],
         "imageNames": [
           "Listen and repeat.",
-          "Listen and reply.",
-          "Listen and read."
+          "Listen and read.",
+          "Listen and red."
         ],
         "correctIndex": 0,
         "hint": "Listen and repeat: Nghe và nhắc lại"
@@ -54990,9 +54990,9 @@
           ""
         ],
         "imageNames": [
-          "Trace the page carefully.",
+          "Tear the page carefully.",
           "Turn the page carefully.",
-          "Tear the page carefully."
+          "Try the page carefully."
         ],
         "correctIndex": 1,
         "hint": "Turn the page carefully: Lật trang cẩn thận"
@@ -55058,7 +55058,7 @@
           ""
         ],
         "imageNames": [
-          "Put your report here.",
+          "Put your picture here.",
           "Put your ruler here.",
           "Put your rubber here."
         ],
@@ -55230,7 +55230,7 @@
         "imageNames": [
           "Put your ruler here.",
           "Put your rubber here.",
-          "Put your report here."
+          "Put your picture here."
         ],
         "correctIndex": 1,
         "hint": "Put your rubber here: Để cục tẩy vào đây"
@@ -55281,7 +55281,7 @@
         "imageNames": [
           "Describe the picture.",
           "Draw the picture.",
-          "Discuss the picture."
+          "Decorate the picture."
         ],
         "correctIndex": 1,
         "hint": "Draw the picture: Vẽ bức tranh"
@@ -55297,8 +55297,8 @@
         ],
         "imageNames": [
           "Let's choose the answers.",
-          "Let's change the answers.",
-          "Let's check the answers."
+          "Let's check the answers.",
+          "Let's clear the answers."
         ],
         "correctIndex": 0,
         "hint": "Let's choose the answers: Cùng chọn đáp án"
@@ -55349,7 +55349,7 @@
         "imageNames": [
           "Let's choose the answers.",
           "Let's check the answers.",
-          "Let's change the answers."
+          "Let's correct the answers."
         ],
         "correctIndex": 1,
         "hint": "Let's check the answers: Cùng kiểm tra đáp án"
@@ -55364,8 +55364,8 @@
           ""
         ],
         "imageNames": [
-          "Stay here, please.",
           "Sit here, please.",
+          "Spring here, please.",
           "Stand here, please."
         ],
         "correctIndex": 2,
@@ -55382,7 +55382,7 @@
         ],
         "imageNames": [
           "Listen and read.",
-          "Listen and reply.",
+          "Listen and read.",
           "Listen and repeat."
         ],
         "correctIndex": 0,
@@ -55399,7 +55399,7 @@
         ],
         "imageNames": [
           "Go back to your seat.",
-          "Go back to your spot.",
+          "Go back to your scarf.",
           "Go back to your side."
         ],
         "correctIndex": 2,
@@ -55417,7 +55417,7 @@
         "imageNames": [
           "Draw the picture.",
           "Describe the picture.",
-          "Discuss the picture."
+          "Divide the picture."
         ],
         "correctIndex": 1,
         "hint": "Describe the picture: Miêu tả bức tranh"
@@ -55433,7 +55433,7 @@
         ],
         "imageNames": [
           "Read the story aloud.",
-          "Record the story aloud.",
+          "Repeat the story aloud.",
           "Retell the story aloud."
         ],
         "correctIndex": 2,
@@ -55553,7 +55553,7 @@
         "imageNames": [
           "Read the story aloud.",
           "Retell the story aloud.",
-          "Record the story aloud."
+          "Repeat the story aloud."
         ],
         "correctIndex": 0,
         "hint": "Read the story aloud: Đọc to câu chuyện"
@@ -55570,7 +55570,7 @@
         "imageNames": [
           "Tear the page carefully.",
           "Turn the page carefully.",
-          "Trace the page carefully."
+          "Tear the page carefully."
         ],
         "correctIndex": 0,
         "hint": "Tear the page carefully: Xé trang cẩn thận"
@@ -55670,7 +55670,7 @@
           ""
         ],
         "imageNames": [
-          "Stay here, please.",
+          "Sit here, please.",
           "Stand here, please.",
           "Sit here, please."
         ],
@@ -55840,7 +55840,7 @@
           ""
         ],
         "imageNames": [
-          "Pass your nest.",
+          "Pass your ruler.",
           "Pass your notebook.",
           "Pass your nosebleed."
         ],

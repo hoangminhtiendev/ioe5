@@ -124,7 +124,7 @@
         "choices": [
           "A. The parents are clapping for their friend.",
           "B. The pants are clapping for their friend.",
-          "C. The pigtails are clapping for their friend.",
+          "C. The players are clapping for their friend.",
           "D. The pupils are clapping for their friend."
         ],
         "correctAnswerIndex": 3,
@@ -250,7 +250,7 @@
         "choices": [
           "A. Can you introduce us to your curtain?",
           "B. Can you introduce us to your cousin?",
-          "C. Can you introduce us to your child?",
+          "C. Can you introduce us to your baby?",
           "D. Can you introduce us to your corn?"
         ],
         "correctAnswerIndex": 1,
@@ -307,7 +307,7 @@
           "A. She is giving her friend a printer.",
           "B. She is giving her friend a present.",
           "C. She is giving her friend a pear.",
-          "D. She is giving her friend a pal."
+          "D. She is giving her friend a puzzle."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. She is giving her friend a present.\n👉 She is giving her friend a present.\nCô ấy đang tặng quà cho bạn."
@@ -375,8 +375,8 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/ireallymissmyformerteacher.mp3",
         "choices": [
           "A. I really miss my former teacher.",
-          "B. I really miss my furious teacher.",
-          "C. I really miss my friendly teacher.",
+          "B. I really miss my first teacher.",
+          "C. I really miss my new teacher.",
           "D. I really miss my fat teacher."
         ],
         "correctAnswerIndex": 0,
@@ -572,8 +572,8 @@
         "choices": [
           "A. Let's keep in touch by post some towel.",
           "B. Let's keep in touch by post some time.",
-          "C. Let's keep in touch by post some tongue.",
-          "D. Let's keep in touch by post some tail."
+          "C. Let's keep in touch by post at times.",
+          "D. Let's keep in touch by post in time."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. Let's keep in touch by post some time.\n👉 🎧 Bài nghe: Let's keep in touch by post some time.\nCó dịp mình liên lạc qua thư nhé."
@@ -710,10 +710,10 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/heiswavingtohisfriendattheschoolgate.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. He is waving to his forest at the school gate.",
+          "A. He is waving to his father at the school gate.",
           "B. He is waving to his friend at the school gate.",
           "C. He is waving to his football at the school gate.",
-          "D. He is waving to his fairy at the school gate."
+          "D. He is waving to his family at the school gate."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. He is waving to his friend at the school gate.\n👉 He is waving to his friend at the school gate.\nCậu ấy đang vẫy tay chào bạn ở cổng trường."
@@ -781,9 +781,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/mynewfriendisstandinginfrontofme.mp3",
         "choices": [
           "A. My new friend is standing in front of me.",
-          "B. My near friend is standing in front of me.",
+          "B. My best friend is standing in front of me.",
           "C. My nappy friend is standing in front of me.",
-          "D. My narrow friend is standing in front of me."
+          "D. My old friend is standing in front of me."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. My new friend is standing in front of me.\n👉 🎧 Bài nghe: My new friend is standing in front of me.\nBạn mới đang đứng trước mình."
@@ -998,7 +998,7 @@
         "questionAudioUrl": "",
         "choices": [
           "A. My parents are dancing at a weightlifting.",
-          "B. My parents are dancing at a winter.",
+          "B. My parents are dancing at a welcome party.",
           "C. My parents are dancing at a wedding.",
           "D. My parents are dancing at a wall."
         ],
@@ -1011,7 +1011,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/mycousinsareplantinginmumsyard.mp3",
         "choices": [
-          "A. My crutches are planting in Mum's yard.",
+          "A. My grandparents are planting in Mum's yard.",
           "B. My chips are planting in Mum's yard.",
           "C. My crayons are planting in Mum's yard.",
           "D. My cousins are planting in Mum's yard."
@@ -1109,7 +1109,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/mumaskedmetowatertheplants.mp3",
         "choices": [
-          "A. Mum asked me to water the pigtails.",
+          "A. Mum asked me to water the pots.",
           "B. Mum asked me to water the plants.",
           "C. Mum asked me to water the parents.",
           "D. Mum asked me to water the peas."
@@ -1137,7 +1137,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/whodidthehomeworkwithyou.mp3",
         "choices": [
-          "A. Who did the husband with you?",
+          "A. Who did the housework with you?",
           "B. Who did the hat with you?",
           "C. Who did the homework with you?",
           "D. Who did the hedgehog with you?"
@@ -1418,8 +1418,8 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/mybabybrotherislearningtowrite.mp3",
         "choices": [
           "A. My baby brother is learning to watch.",
-          "B. My baby brother is learning to wipe.",
-          "C. My baby brother is learning to wave.",
+          "B. My baby brother is learning to walk.",
+          "C. My baby brother is learning to wash.",
           "D. My baby brother is learning to write."
         ],
         "correctAnswerIndex": 3,
@@ -1614,7 +1614,7 @@
         "questionAudioUrl": "",
         "choices": [
           "A. Grandparents are walking with their grandmother.",
-          "B. Grandparents are walking with their groom.",
+          "B. Grandparents are walking with their granddaughter.",
           "C. Grandparents are walking with their grandson.",
           "D. Grandparents are walking with their grandfather."
         ],
@@ -1746,10 +1746,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thenewboylookssmart.mp3",
         "choices": [
-          "A. The noisy boy looks smart.",
-          "B. The near boy looks smart.",
+          "A. The little boy looks smart.",
+          "B. The clever boy looks smart.",
           "C. The new boy looks smart.",
-          "D. The ninth boy looks smart."
+          "D. The kind boy looks smart."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The new boy looks smart.\n👉 🎧 Bài nghe: The new boy looks smart.\nCậu bạn mới trông bảnh bao."
@@ -1985,7 +1985,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thewaitresswithcurlyhairisnew.mp3",
         "choices": [
           "A. The wallet with curly hair is new.",
-          "B. The weight with curly hair is new.",
+          "B. The woman with curly hair is new.",
           "C. The waitress with curly hair is new.",
           "D. The wing with curly hair is new."
         ],
@@ -2140,7 +2140,7 @@
         "choices": [
           "A. The tidy girl has a black ponytail.",
           "B. The thin girl has a black ponytail.",
-          "C. The thankful girl has a black ponytail.",
+          "C. The short girl has a black ponytail.",
           "D. The tall girl has a black ponytail."
         ],
         "correctAnswerIndex": 3,
@@ -2363,7 +2363,7 @@
         "questionAudioUrl": "",
         "choices": [
           "A. He is shorter and younger than his beard.",
-          "B. He is shorter and younger than his blonde.",
+          "B. He is shorter and younger than his grandparents.",
           "C. He is shorter and younger than his brother.",
           "D. He is shorter and younger than his baby."
         ],
@@ -2435,7 +2435,7 @@
           "A. The clown has a fair face.",
           "B. The clown has a funny face.",
           "C. The clown has a fat face.",
-          "D. The clown has a first face."
+          "D. The clown has a friendly face."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. The clown has a funny face.\n👉 🎧 Bài nghe: The clown has a funny face.\nChú hề có khuôn mặt vui."
@@ -2474,7 +2474,7 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/hehasfrecklesonhisface.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. He has freckles on his florist.",
+          "A. He has freckles on his foot.",
           "B. He has freckles on his forehead.",
           "C. He has freckles on his face.",
           "D. He has freckles on his fat."
@@ -2490,7 +2490,7 @@
         "choices": [
           "A. The strong man is lifting a heavy box.",
           "B. The short man is lifting a heavy box.",
-          "C. The slim man is lifting a heavy box.",
+          "C. The thin man is lifting a heavy box.",
           "D. The small man is lifting a heavy box."
         ],
         "correctAnswerIndex": 0,
@@ -2610,7 +2610,7 @@
           "A. My sister is patient with children.",
           "B. My sister is pale with children.",
           "C. My sister is plane with children.",
-          "D. My sister is principal with children."
+          "D. My sister is polite with children."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. My sister is patient with children.\n👉 🎧 Bài nghe: My sister is patient with children.\nChị mình kiên nhẫn với trẻ em."
@@ -2705,9 +2705,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theboyisthirstyandwantssomewater.mp3",
         "choices": [
-          "A. The boy is thirsty and wants some whistle.",
+          "A. The boy is thirsty and wants some juice.",
           "B. The boy is thirsty and wants some water.",
-          "C. The boy is thirsty and wants some writer.",
+          "C. The boy is thirsty and wants some milk.",
           "D. The boy is thirsty and wants some winter."
         ],
         "correctAnswerIndex": 1,
@@ -2720,9 +2720,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theclownismakingalittlegirlcry.mp3",
         "choices": [
           "A. The clown is making a lazy girl cry.",
-          "B. The clown is making a lonely girl cry.",
+          "B. The clown is making a lost girl cry.",
           "C. The clown is making a little girl cry.",
-          "D. The clown is making a like girl cry."
+          "D. The clown is making a lonely girl cry."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The clown is making a little girl cry.\n👉 🎧 Bài nghe: The clown is making a little girl cry.\nChú hề làm một bé gái khóc."
@@ -2761,10 +2761,10 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/sheisworriedbecausehermotherisill.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. She is wash because her mother is ill.",
+          "A. She is sad because her mother is ill.",
           "B. She is worried because her mother is ill.",
-          "C. She is wood because her mother is ill.",
-          "D. She is well because her mother is ill."
+          "C. She is upset because her mother is ill.",
+          "D. She is white because her mother is ill."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. She is worried because her mother is ill.\n👉 She is worried because her mother is ill.\nCô ấy lo lắng vì mẹ bị ốm."
@@ -2791,7 +2791,7 @@
         "choices": [
           "A. The lazy cat is sleeping on the shelf.",
           "B. The lazy cat is sleeping on the stool.",
-          "C. The lazy cat is sleeping on the sigh.",
+          "C. The lazy cat is sleeping on the desk.",
           "D. The lazy cat is sleeping on the sofa."
         ],
         "correctAnswerIndex": 3,
@@ -2817,7 +2817,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/shewastootimidtoask.mp3",
         "choices": [
-          "A. She was too talkative to ask.",
+          "A. She was too tired to ask.",
           "B. She was too thirsty to ask.",
           "C. She was too tidy to ask.",
           "D. She was too timid to ask."
@@ -2831,7 +2831,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/ournewpupilisquickandsweet.mp3",
         "choices": [
-          "A. Our near pupil is quick and sweet.",
+          "A. Our newest pupil is quick and sweet.",
           "B. Our nervous pupil is quick and sweet.",
           "C. Our naughty pupil is quick and sweet.",
           "D. Our new pupil is quick and sweet."
@@ -2916,7 +2916,7 @@
         "questionAudioUrl": "",
         "choices": [
           "A. He is shy and is hiding behind his money.",
-          "B. He is shy and is hiding behind his moonlight.",
+          "B. He is shy and is hiding behind his mum.",
           "C. He is shy and is hiding behind his mother.",
           "D. He is shy and is hiding behind his monitor."
         ],
@@ -2985,9 +2985,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/imworriedaboutmyfriend.mp3",
         "choices": [
-          "A. I'm worried about my fringe.",
+          "A. I'm worried about my foot.",
           "B. I'm worried about my field.",
-          "C. I'm worried about my frown.",
+          "C. I'm worried about my feet.",
           "D. I'm worried about my friend."
         ],
         "correctAnswerIndex": 3,
@@ -3168,7 +3168,7 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The children are excited about the pants.",
-          "B. The children are excited about the pigtails.",
+          "B. The children are excited about the picnic.",
           "C. The children are excited about the presents.",
           "D. The children are excited about the parents."
         ],
@@ -3525,9 +3525,9 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The pupils are singing in the music room.",
-          "B. The pigtails are singing in the music room.",
+          "B. The parents are singing in the music room.",
           "C. The pants are singing in the music room.",
-          "D. The parents are singing in the music room."
+          "D. The penguins are singing in the music room."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The pupils are singing in the music room.\n👉 The pupils are singing in the music room.\nHọc sinh đang hát trong phòng nhạc."
@@ -3569,7 +3569,7 @@
           "A. The lab is over the globe.",
           "B. The lab is over the grandmother.",
           "C. The lab is over the gym.",
-          "D. The lab is over the geography."
+          "D. The lab is over the hall."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The lab is over the gym.\n👉 🎧 Bài nghe: The lab is over the gym.\nPhòng thí nghiệm ở phía trên nhà thể chất."
@@ -3708,7 +3708,7 @@
         "choices": [
           "A. He handed in his project.",
           "B. He handed in his playground.",
-          "C. He handed in his pear.",
+          "C. He handed in his paper.",
           "D. He handed in his pencil."
         ],
         "correctAnswerIndex": 0,
@@ -3762,7 +3762,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/mytimetableisbusythisterm.mp3",
         "choices": [
-          "A. My timetable is busy this test.",
+          "A. My timetable is busy this Tuesday.",
           "B. My timetable is busy this term.",
           "C. My timetable is busy this timetable.",
           "D. My timetable is busy this turtle."
@@ -4273,8 +4273,8 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/sheisironingawhiteshirt.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. She is ironing a wash shirt.",
-          "B. She is ironing a well shirt.",
+          "A. She is ironing a blue shirt.",
+          "B. She is ironing a black shirt.",
           "C. She is ironing a wavy shirt.",
           "D. She is ironing a white shirt."
         ],
@@ -4399,8 +4399,8 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thebathroomisdownstairs.mp3",
         "choices": [
-          "A. The bathroom is dwarf.",
-          "B. The bathroom is dress.",
+          "A. The bathroom is dirty.",
+          "B. The bathroom is damp.",
           "C. The bathroom is downstairs.",
           "D. The bathroom is drawing."
         ],
@@ -4791,8 +4791,8 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/iliveonthefirstfloornow.mp3",
         "choices": [
-          "A. I live on the fast floor now.",
-          "B. I live on the fine floor now.",
+          "A. I live on the fifth floor now.",
+          "B. I live on the third floor now.",
           "C. I live on the flat floor now.",
           "D. I live on the first floor now."
         ],
@@ -5093,9 +5093,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theflowermarketisnoisytoday.mp3",
         "choices": [
           "A. The flower market is number today.",
-          "B. The flower market is naughty today.",
+          "B. The flower market is nice today.",
           "C. The flower market is noisy today.",
-          "D. The flower market is narrow today."
+          "D. The flower market is neat today."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The flower market is noisy today.\n👉 🎧 Bài nghe: The flower market is noisy today.\nChợ hoa hôm nay ồn ào."
@@ -5106,7 +5106,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/ilikeourpeacefulvillage.mp3",
         "choices": [
-          "A. I like our pat village.",
+          "A. I like our pretty village.",
           "B. I like our peaceful village.",
           "C. I like our present village.",
           "D. I like our pale village."
@@ -5177,7 +5177,7 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The woman is selling vegetables at the museum.",
-          "B. The woman is selling vegetables at the march.",
+          "B. The woman is selling vegetables at the bookshop.",
           "C. The woman is selling vegetables at the mask.",
           "D. The woman is selling vegetables at the market."
         ],
@@ -5275,7 +5275,7 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The street is corner with motorbikes.",
-          "B. The street is cross with motorbikes.",
+          "B. The street is covered with motorbikes.",
           "C. The street is close with motorbikes.",
           "D. The street is crowded with motorbikes."
         ],
@@ -5316,7 +5316,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theflowershopisnew.mp3",
         "choices": [
-          "A. The flower shop is narrow.",
+          "A. The flower shop is nice.",
           "B. The flower shop is number.",
           "C. The flower shop is new.",
           "D. The flower shop is noisy."
@@ -5554,7 +5554,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theairhereisfresh.mp3",
         "choices": [
-          "A. The air here is furious.",
+          "A. The air here is foggy.",
           "B. The air here is friendly.",
           "C. The air here is fresh.",
           "D. The air here is first."
@@ -5920,7 +5920,7 @@
         "choices": [
           "A. Check the skis carefully.",
           "B. Check the stockings carefully.",
-          "C. Check the seeds carefully.",
+          "C. Check the street carefully.",
           "D. Check the signs carefully."
         ],
         "correctAnswerIndex": 3,
@@ -6038,8 +6038,8 @@
         "questionAudioUrl": "",
         "choices": [
           "A. She is red a comic book in bed.",
-          "B. She is right a comic book in bed.",
-          "C. She is roundabout a comic book in bed.",
+          "B. She is rewriting a comic book in bed.",
+          "C. She is reviewing a comic book in bed.",
           "D. She is reading a comic book in bed."
         ],
         "correctAnswerIndex": 3,
@@ -6052,9 +6052,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/inearlyalwaysmissthatplay.mp3",
         "choices": [
           "A. I nearly always miss that picture.",
-          "B. I nearly always miss that painting.",
+          "B. I nearly always miss that programme.",
           "C. I nearly always miss that play.",
-          "D. I nearly always miss that puppet."
+          "D. I nearly always miss that time."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. I nearly always miss that play.\n👉 🎧 Bài nghe: I nearly always miss that play.\nMình gần như luôn lỡ vở kịch đó."
@@ -6093,9 +6093,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/shallwevideotheaquarium.mp3",
         "choices": [
-          "A. Shall we video the award?",
+          "A. Shall we video the airport?",
           "B. Shall we video the aquarium?",
-          "C. Shall we video the autograph?",
+          "C. Shall we video the animals?",
           "D. Shall we video the audience?"
         ],
         "correctAnswerIndex": 1,
@@ -6121,7 +6121,7 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/theyarebuyingticketsforthefilm.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. They are buying tickets for the fringe.",
+          "A. They are buying tickets for the family.",
           "B. They are buying tickets for the flute.",
           "C. They are buying tickets for the film.",
           "D. They are buying tickets for the fairy."
@@ -6152,7 +6152,7 @@
           "A. They are playing chess in the living room.",
           "B. They are playing chess in the little room.",
           "C. They are playing chess in the lovely room.",
-          "D. They are playing chess in the like room."
+          "D. They are playing chess in the music room."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. They are playing chess in the living room.\n👉 🎧 Bài nghe: They are playing chess in the living room.\nHọ chơi cờ trong phòng khách."
@@ -6193,7 +6193,7 @@
         "choices": [
           "A. The fox is looking at the concert in the tree.",
           "B. The fox is looking at the crow in the tree.",
-          "C. The fox is looking at the cartoon in the tree.",
+          "C. The fox is looking at the cat in the tree.",
           "D. The fox is looking at the circus in the tree."
         ],
         "correctAnswerIndex": 1,
@@ -6205,10 +6205,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/ilovecampingwithmyparents.mp3",
         "choices": [
-          "A. I love camping with my paints.",
-          "B. I love camping with my peas.",
+          "A. I love camping with my photographers.",
+          "B. I love camping with my passengers.",
           "C. I love camping with my parents.",
-          "D. I love camping with my pigtails."
+          "D. I love camping with my postmen."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. I love camping with my parents.\n👉 🎧 Bài nghe: I love camping with my parents.\nMình mê cắm trại cùng bố mẹ."
@@ -6275,10 +6275,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theshowwasfantastic.mp3",
         "choices": [
-          "A. The show was fast.",
+          "A. The show was fine.",
           "B. The show was fantastic.",
-          "C. The show was full.",
-          "D. The show was fork."
+          "C. The show was funny.",
+          "D. The show was fun."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. The show was fantastic.\n👉 🎧 Bài nghe: The show was fantastic.\nBuổi diễn thật tuyệt."
@@ -6737,10 +6737,10 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/theaudienceisclappingattheconcert.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The audience is clapping at the cartoon.",
+          "A. The audience is clapping at the cinema.",
           "B. The audience is clapping at the circus.",
           "C. The audience is clapping at the concert.",
-          "D. The audience is clapping at the clip."
+          "D. The audience is clapping at the candle."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The audience is clapping at the concert.\n👉 The audience is clapping at the concert.\nKhán giả vỗ tay ở buổi hoà nhạc."
@@ -6802,7 +6802,7 @@
         "choices": [
           "A. I'm learning to ski this windmill.",
           "B. I'm learning to ski this week.",
-          "C. I'm learning to ski this winner.",
+          "C. I'm learning to ski this winter.",
           "D. I'm learning to ski this wardrobe."
         ],
         "correctAnswerIndex": 1,
@@ -6899,9 +6899,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/youmustwearahelmetwhenyouride.mp3",
         "choices": [
           "A. You must wear a helmet when you run.",
-          "B. You must wear a helmet when you roll.",
+          "B. You must wear a helmet when you race.",
           "C. You must wear a helmet when you ride.",
-          "D. You must wear a helmet when you race."
+          "D. You must wear a helmet when you rollerblade."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. You must wear a helmet when you ride.\n👉 🎧 Bài nghe: You must wear a helmet when you ride.\nĐạp xe phải đội mũ bảo hiểm."
@@ -6998,7 +6998,7 @@
         "choices": [
           "A. The boy is putting a shuttlecock in his badminton.",
           "B. The boy is putting a shuttlecock in his ball.",
-          "C. The boy is putting a shuttlecock in his bun.",
+          "C. The boy is putting a shuttlecock in his box.",
           "D. The boy is putting a shuttlecock in his bag."
         ],
         "correctAnswerIndex": 3,
@@ -7164,10 +7164,10 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/theboyiskickingtheballintothenet.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The boy is kicking the ball into the notepad.",
-          "B. The boy is kicking the ball into the niece.",
+          "A. The boy is kicking the ball into the goal.",
+          "B. The boy is kicking the ball into the whistle.",
           "C. The boy is kicking the ball into the net.",
-          "D. The boy is kicking the ball into the ninth."
+          "D. The boy is kicking the ball into the neighbour's garden."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The boy is kicking the ball into the net.\n👉 The boy is kicking the ball into the net.\nCậu bé sút bóng vào lưới."
@@ -7193,9 +7193,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/hopscotchisafolkgame.mp3",
         "choices": [
           "A. Hopscotch is a flat game.",
-          "B. Hopscotch is a favourite game.",
+          "B. Hopscotch is a fun game.",
           "C. Hopscotch is a folk game.",
-          "D. Hopscotch is a fine game."
+          "D. Hopscotch is a board game."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. Hopscotch is a folk game.\n👉 🎧 Bài nghe: Hopscotch is a folk game.\nNhảy lò cò là trò dân gian."
@@ -7542,7 +7542,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/ourteamwonthefinalmatch.mp3",
         "choices": [
-          "A. Our team won the fun match.",
+          "A. Our team won the first match.",
           "B. Our team won the furious match.",
           "C. Our team won the final match.",
           "D. Our team won the flat match."
@@ -7830,7 +7830,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/mushroomsaretasty.mp3",
         "choices": [
           "A. Mushrooms are tidy.",
-          "B. Mushrooms are twin.",
+          "B. Mushrooms are tiny.",
           "C. Mushrooms are tight.",
           "D. Mushrooms are tasty."
         ],
@@ -8168,7 +8168,7 @@
           "A. Mum bought some paints.",
           "B. Mum bought some peaches.",
           "C. Mum bought some peas.",
-          "D. Mum bought some pigtails."
+          "D. Mum bought some pears."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. Mum bought some peaches.\n👉 🎧 Bài nghe: Mum bought some peaches.\nMẹ mua ít đào."
@@ -8236,7 +8236,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thereisntanybutterinthebox.mp3",
         "choices": [
           "A. There isn't any beef in the box.",
-          "B. There isn't any broccoli in the box.",
+          "B. There isn't any bread in the box.",
           "C. There isn't any butter in the box.",
           "D. There isn't any banana in the box."
         ],
@@ -8364,7 +8364,7 @@
           "A. The mangoes are ripe.",
           "B. The mangoes are round.",
           "C. The mangoes are reading.",
-          "D. The mangoes are relative."
+          "D. The mangoes are small."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The mangoes are ripe.\n👉 🎧 Bài nghe: The mangoes are ripe.\nXoài đã chín."
@@ -8459,10 +8459,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/theporridgeistoosalty.mp3",
         "choices": [
-          "A. The porridge is too sour.",
+          "A. The porridge is too sweet.",
           "B. The porridge is too salty.",
           "C. The porridge is too spicy.",
-          "D. The porridge is too sweet."
+          "D. The porridge is too orange."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. The porridge is too salty.\n👉 🎧 Bài nghe: The porridge is too salty.\nCháo mặn quá."
@@ -8621,9 +8621,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/pleasewashyourface.mp3",
         "choices": [
           "A. Please wash your forehead.",
-          "B. Please wash your fever.",
+          "B. Please wash your foot.",
           "C. Please wash your face.",
-          "D. Please wash your flu."
+          "D. Please wash your freckles."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. Please wash your face.\n👉 🎧 Bài nghe: Please wash your face.\nHãy rửa mặt."
@@ -8887,9 +8887,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/ihavearunnynose.mp3",
         "choices": [
           "A. I have a runny nose.",
-          "B. I have a rash nose.",
+          "B. I have a red nose.",
           "C. I have a roundabout nose.",
-          "D. I have a rough nose."
+          "D. I have a small nose."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. I have a runny nose.\n👉 🎧 Bài nghe: I have a runny nose.\nMình bị sổ mũi."
@@ -8956,7 +8956,7 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/thenurseisgivingtheboyaninjection.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The nurse is giving the boy an invitation.",
+          "A. The nurse is giving the boy an ice pack.",
           "B. The nurse is giving the boy an island.",
           "C. The nurse is giving the boy an insect.",
           "D. The nurse is giving the boy an injection."
@@ -9330,7 +9330,7 @@
           "A. Santa Claus is coming down the card.",
           "B. Santa Claus is coming down the chimney.",
           "C. Santa Claus is coming down the costume.",
-          "D. Santa Claus is coming down the cheer."
+          "D. Santa Claus is coming down the corridor."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. Santa Claus is coming down the chimney.\n👉 Santa Claus is coming down the chimney.\nÔng già Noel chui xuống ống khói."
@@ -9721,7 +9721,7 @@
         "choices": [
           "A. They are watching fireworks from their wall.",
           "B. They are watching fireworks from their window.",
-          "C. They are watching fireworks from their witch.",
+          "C. They are watching fireworks from their wooden balcony.",
           "D. They are watching fireworks from their watermelon."
         ],
         "correctAnswerIndex": 1,
@@ -9960,7 +9960,7 @@
           "A. He is popping a rainy balloon.",
           "B. He is popping a red balloon.",
           "C. He is popping a root balloon.",
-          "D. He is popping a relaxed balloon."
+          "D. He is popping a blue balloon."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. He is popping a red balloon.\n👉 🎧 Bài nghe: He is popping a red balloon.\nCậu ấy làm nổ bóng bay đỏ."
@@ -10330,7 +10330,7 @@
         "choices": [
           "A. She is trying on her sweater.",
           "B. She is trying on her swimsuit.",
-          "C. She is trying on her summer.",
+          "C. She is trying on her socks.",
           "D. She is trying on her skirt."
         ],
         "correctAnswerIndex": 0,
@@ -10358,7 +10358,7 @@
         "choices": [
           "A. It is stormy, and the boy is wearing shorts.",
           "B. It is sunny, and the boy is wearing shorts.",
-          "C. It is sporty, and the boy is wearing shorts.",
+          "C. It is rainy, and the boy is wearing shorts.",
           "D. It is snowy, and the boy is wearing shorts."
         ],
         "correctAnswerIndex": 1,
@@ -10384,8 +10384,8 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/cooldrinksareniceinsummer.mp3",
         "choices": [
-          "A. Cool drinks are near in summer.",
-          "B. Cool drinks are naughty in summer.",
+          "A. Cool drinks are cheap in summer.",
+          "B. Cool drinks are needed in summer.",
           "C. Cool drinks are nice in summer.",
           "D. Cool drinks are noisy in summer."
         ],
@@ -10596,7 +10596,7 @@
         "choices": [
           "A. In spring, the flowers are blooming.",
           "B. In spring, the flowers are buying.",
-          "C. In spring, the flowers are baking.",
+          "C. In spring, the flowers are beautiful.",
           "D. In spring, the flowers are blowing."
         ],
         "correctAnswerIndex": 0,
@@ -10624,7 +10624,7 @@
         "choices": [
           "A. You should wear a warm coat.",
           "B. You should wear a windy coat.",
-          "C. You should wear a wash coat.",
+          "C. You should wear a green coat.",
           "D. You should wear a wet coat."
         ],
         "correctAnswerIndex": 0,
@@ -10751,7 +10751,7 @@
           "A. She is putting on her glasses and scarf.",
           "B. She is putting on her gloves and scarf.",
           "C. She is putting on her goggles and scarf.",
-          "D. She is putting on her gown and scarf."
+          "D. She is putting on her socks and scarf."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. She is putting on her gloves and scarf.\n👉 She is putting on her gloves and scarf.\nCô ấy đeo găng tay và khăn."
@@ -10762,7 +10762,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/sheisputtingonherglovesandscarf.mp3",
         "choices": [
-          "A. She is putting on her gown and scarf.",
+          "A. She is putting on her socks and scarf.",
           "B. She is putting on her glasses and scarf.",
           "C. She is putting on her goggles and scarf.",
           "D. She is putting on her gloves and scarf."
@@ -10805,8 +10805,8 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/summerhereisverywindy.mp3",
         "choices": [
           "A. Summer here is very windy.",
-          "B. Summer here is very wash.",
-          "C. Summer here is very warm.",
+          "B. Summer here is very cold.",
+          "C. Summer here is very hot.",
           "D. Summer here is very wet."
         ],
         "correctAnswerIndex": 0,
@@ -11063,9 +11063,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/otterscanswimverywell.mp3",
         "choices": [
-          "A. Otters can swim very wood.",
-          "B. Otters can swim very wild.",
-          "C. Otters can swim very wash.",
+          "A. Otters can swim very weirdly.",
+          "B. Otters can swim very wisely.",
+          "C. Otters can swim very wildly.",
           "D. Otters can swim very well."
         ],
         "correctAnswerIndex": 3,
@@ -11525,9 +11525,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/elephantsarelargerthanhorses.mp3",
         "choices": [
-          "A. Elephants are littler than horses.",
+          "A. Elephants are lazier than horses.",
           "B. Elephants are larger than horses.",
-          "C. Elephants are lefter than horses.",
+          "C. Elephants are bigger than horses.",
           "D. Elephants are laster than horses."
         ],
         "correctAnswerIndex": 1,
@@ -11651,10 +11651,10 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/abuffaloishairierthanme.mp3",
         "choices": [
-          "A. A buffalo is houser than me.",
+          "A. A buffalo is heavier than me.",
           "B. A buffalo is hairier than me.",
-          "C. A buffalo is harder than me.",
-          "D. A buffalo is hungrier than me."
+          "C. A buffalo is braver than me.",
+          "D. A buffalo is larger than me."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. A buffalo is hairier than me.\n👉 🎧 Bài nghe: A buffalo is hairier than me.\nCon trâu nhiều lông hơn mình."
@@ -11805,8 +11805,8 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/monkeysarecleveranimals.mp3",
         "choices": [
-          "A. Monkeys are close animals.",
-          "B. Monkeys are cross animals.",
+          "A. Monkeys are curious animals.",
+          "B. Monkeys are funny animals.",
           "C. Monkeys are clever animals.",
           "D. Monkeys are clean animals."
         ],
@@ -11896,7 +11896,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thesunshineiswarmtoday.mp3",
         "choices": [
-          "A. The sunshine is wash today.",
+          "A. The sunshine is weak today.",
           "B. The sunshine is wide today.",
           "C. The sunshine is warm today.",
           "D. The sunshine is windy today."
@@ -12037,8 +12037,8 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thelandhereisverycalm.mp3",
         "choices": [
           "A. The land here is very calm.",
-          "B. The land here is very close.",
-          "C. The land here is very collect.",
+          "B. The land here is very cold.",
+          "C. The land here is very cheap.",
           "D. The land here is very clean."
         ],
         "correctAnswerIndex": 0,
@@ -12120,7 +12120,7 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/thesunisrisingoverthesea.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The sun is rising over the seed.",
+          "A. The sun is rising over the sand.",
           "B. The sun is rising over the sea.",
           "C. The sun is rising over the sky.",
           "D. The sun is rising over the stream."
@@ -12149,7 +12149,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thegroundiswarmnow.mp3",
         "choices": [
           "A. The ground is windy now.",
-          "B. The ground is wash now.",
+          "B. The ground is wet now.",
           "C. The ground is warm now.",
           "D. The ground is wide now."
         ],
@@ -12247,7 +12247,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thepoolisfreeoffish.mp3",
         "choices": [
           "A. The pool is free of fish.",
-          "B. The pool is fair of fish.",
+          "B. The pool is full of fish.",
           "C. The pool is fork of fish.",
           "D. The pool is funny of fish."
         ],
@@ -12261,7 +12261,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thepondisfulloffish.mp3",
         "choices": [
           "A. The pond is fun of fish.",
-          "B. The pond is fair of fish.",
+          "B. The pond is free of fish.",
           "C. The pond is full of fish.",
           "D. The pond is freezing of fish."
         ],
@@ -12458,7 +12458,7 @@
         "choices": [
           "A. The tree is funny of red flowers.",
           "B. The tree is full of red flowers.",
-          "C. The tree is fair of red flowers.",
+          "C. The tree is free of red flowers.",
           "D. The tree is first of red flowers."
         ],
         "correctAnswerIndex": 1,
@@ -12527,7 +12527,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thesealookscalmthismorning.mp3",
         "choices": [
           "A. The sea looks calm this mountain.",
-          "B. The sea looks calm this mother.",
+          "B. The sea looks calm this afternoon.",
           "C. The sea looks calm this mud.",
           "D. The sea looks calm this morning."
         ],
@@ -12541,7 +12541,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thestarlightisweaktoday.mp3",
         "choices": [
           "A. The starlight is weak today.",
-          "B. The starlight is wash today.",
+          "B. The starlight is wonderful today.",
           "C. The starlight is wide today.",
           "D. The starlight is worried today."
         ],
@@ -12612,7 +12612,7 @@
         "choices": [
           "A. Let's clean the beach this weekend.",
           "B. Let's clean the beach this wind.",
-          "C. Let's clean the beach this wrap.",
+          "C. Let's clean the beach this week.",
           "D. Let's clean the beach this waterfall."
         ],
         "correctAnswerIndex": 0,
@@ -12669,7 +12669,7 @@
           "A. The spring water is cloudy.",
           "B. The spring water is cold.",
           "C. The spring water is cool.",
-          "D. The spring water is collect."
+          "D. The spring water is clear."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The spring water is cool.\n👉 🎧 Bài nghe: The spring water is cool.\nNước mạch mát."
@@ -12759,7 +12759,7 @@
         "choices": [
           "A. The sneakers are learning about flags in class.",
           "B. The skates are learning about flags in class.",
-          "C. The seeds are learning about flags in class.",
+          "C. The seniors are learning about flags in class.",
           "D. The students are learning about flags in class."
         ],
         "correctAnswerIndex": 3,
@@ -13079,9 +13079,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/pupilsinlaosareverypatient.mp3",
         "choices": [
-          "A. Pupils in Laos are very principal.",
-          "B. Pupils in Laos are very pale.",
-          "C. Pupils in Laos are very plain.",
+          "A. Pupils in Laos are very polite.",
+          "B. Pupils in Laos are very proud.",
+          "C. Pupils in Laos are very peaceful.",
           "D. Pupils in Laos are very patient."
         ],
         "correctAnswerIndex": 3,
@@ -13095,8 +13095,8 @@
         "choices": [
           "A. Australia is very fast.",
           "B. Australia is very far.",
-          "C. Australia is very fine.",
-          "D. Australia is very furious."
+          "C. Australia is very famous.",
+          "D. Australia is very flat."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. Australia is very far.\n👉 🎧 Bài nghe: Australia is very far.\nNước Úc rất xa."
@@ -13528,9 +13528,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/vinhisalovelycity.mp3",
         "choices": [
           "A. Vinh is a lovely city.",
-          "B. Vinh is a like city.",
-          "C. Vinh is a late city.",
-          "D. Vinh is a lucky city."
+          "B. Vinh is a large city.",
+          "C. Vinh is a lively city.",
+          "D. Vinh is a modern city."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. Vinh is a lovely city.\n👉 🎧 Bài nghe: Vinh is a lovely city.\nVinh là thành phố đáng yêu."
@@ -13662,8 +13662,8 @@
         "choices": [
           "A. They are good to school by bus.",
           "B. They are going to school by bus.",
-          "C. They are greedy to school by bus.",
-          "D. They are game to school by bus."
+          "C. They are getting to school by bus.",
+          "D. They are getting on the bus to school."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. They are going to school by bus.\n👉 They are going to school by bus.\nHọ đi học bằng xe buýt."
@@ -13704,7 +13704,7 @@
         "choices": [
           "A. Can you repair a minibus?",
           "B. Can you repair a moped?",
-          "C. Can you repair a motorcycle?",
+          "C. Can you repair a machine?",
           "D. Can you repair a motorbike?"
         ],
         "correctAnswerIndex": 1,
@@ -13814,7 +13814,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/wecalledthelastboat.mp3",
         "choices": [
-          "A. We called the like boat.",
+          "A. We called the next boat.",
           "B. We called the little boat.",
           "C. We called the last boat.",
           "D. We called the lucky boat."
@@ -14550,7 +14550,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/sheboughtsomesouvenirs.mp3",
         "choices": [
           "A. She bought some slippers.",
-          "B. She bought some stairs.",
+          "B. She bought some sweets.",
           "C. She bought some skates.",
           "D. She bought some souvenirs."
         ],
@@ -14578,8 +14578,8 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thehotelwasverycheap.mp3",
         "choices": [
           "A. The hotel was very cheap.",
-          "B. The hotel was very cross.",
-          "C. The hotel was very close.",
+          "B. The hotel was very crowded.",
+          "C. The hotel was very calm.",
           "D. The hotel was very clean."
         ],
         "correctAnswerIndex": 0,
@@ -14605,7 +14605,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/wetooksomelocalfood.mp3",
         "choices": [
-          "A. We took some like food.",
+          "A. We took some lovely food.",
           "B. We took some local food.",
           "C. We took some long food.",
           "D. We took some loud food."
@@ -14634,9 +14634,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thebaywasclean.mp3",
         "choices": [
           "A. The bay was clean.",
-          "B. The bay was close.",
-          "C. The bay was cross.",
-          "D. The bay was collect."
+          "B. The bay was calm.",
+          "C. The bay was crowded.",
+          "D. The bay was cold."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The bay was clean.\n👉 🎧 Bài nghe: The bay was clean.\nVịnh rất sạch."
@@ -14804,7 +14804,7 @@
           "A. The suitcase is too full to climb.",
           "B. The suitcase is too full to colour.",
           "C. The suitcase is too full to close.",
-          "D. The suitcase is too full to copy."
+          "D. The suitcase is too full to carry."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. The suitcase is too full to close.\n👉 The suitcase is too full to close.\nVa li đầy quá không đóng được."
@@ -14816,7 +14816,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thesuitcaseistoofulltoclose.mp3",
         "choices": [
           "A. The suitcase is too full to colour.",
-          "B. The suitcase is too full to cook.",
+          "B. The suitcase is too full to carry.",
           "C. The suitcase is too full to close.",
           "D. The suitcase is too full to climb."
         ],
@@ -14888,7 +14888,7 @@
           "A. The plane tickets are in her backpack.",
           "B. The plane tickets are in her bag.",
           "C. The plane tickets are in her binoculars.",
-          "D. The plane tickets are in her beach."
+          "D. The plane tickets are in her book."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. The plane tickets are in her bag.\n👉 The plane tickets are in her bag.\nVé máy bay trong túi cô ấy."
@@ -15025,9 +15025,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thehostelischeap.mp3",
         "choices": [
-          "A. The hostel is cross.",
+          "A. The hostel is calm.",
           "B. The hostel is clean.",
-          "C. The hostel is collect.",
+          "C. The hostel is cold.",
           "D. The hostel is cheap."
         ],
         "correctAnswerIndex": 3,
@@ -15258,8 +15258,8 @@
         "choices": [
           "A. An engineer can help.",
           "B. An engineer can hop.",
-          "C. An engineer can hug.",
-          "D. An engineer can hit."
+          "C. An engineer can climb.",
+          "D. An engineer can hum."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. An engineer can help.\n👉 🎧 Bài nghe: An engineer can help.\nKỹ sư có thể giúp."
@@ -15677,9 +15677,9 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/herjobisimportant.mp3",
         "choices": [
           "A. Her job is inside.",
-          "B. Her job is ill.",
+          "B. Her job is dangerous.",
           "C. Her job is important.",
-          "D. Her job is itchy."
+          "D. Her job is interesting."
         ],
         "correctAnswerIndex": 2,
         "hint": "✅ C. Her job is important.\n👉 🎧 Bài nghe: Her job is important.\nCông việc cô ấy quan trọng."
@@ -15748,8 +15748,8 @@
         "choices": [
           "A. The farmer is feeding the pigs.",
           "B. The farmer is feeding the popcorn.",
-          "C. The farmer is feeding the parentses.",
-          "D. The farmer is feeding the peases."
+          "C. The farmer is feeding the pig.",
+          "D. The farmer is feeding the parrot."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. The farmer is feeding the pigs.\n👉 🎧 Bài nghe: The farmer is feeding the pigs.\nNông dân cho lợn ăn."
@@ -15762,7 +15762,7 @@
         "choices": [
           "A. The sailor is foggy.",
           "B. The sailor is fork.",
-          "C. The sailor is fair.",
+          "C. The sailor is friendly.",
           "D. The sailor is famous."
         ],
         "correctAnswerIndex": 3,
@@ -15830,7 +15830,7 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/thepilotisflyingabigplane.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The pilot is favourite a big plane.",
+          "A. The pilot is fixing a big plane.",
           "B. The pilot is fast a big plane.",
           "C. The pilot is freezing a big plane.",
           "D. The pilot is flying a big plane."
@@ -16229,9 +16229,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/camerasareuseful.mp3",
         "choices": [
-          "A. Cameras are uniform.",
-          "B. Cameras are upset.",
-          "C. Cameras are underground.",
+          "A. Cameras are useless.",
+          "B. Cameras are unusual.",
+          "C. Cameras are unique.",
           "D. Cameras are useful."
         ],
         "correctAnswerIndex": 3,
@@ -16511,7 +16511,7 @@
         "choices": [
           "A. Don't share your password.",
           "B. Don't share your puzzle.",
-          "C. Don't share your planet.",
+          "C. Don't share your pen.",
           "D. Don't share your printer."
         ],
         "correctAnswerIndex": 0,
@@ -16551,8 +16551,8 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/sheismakingavideocalltohergrandma.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. She is making a video call to her game.",
-          "B. She is making a video call to her guard.",
+          "A. She is making a video call to her grandparents.",
+          "B. She is making a video call to her grandmother.",
           "C. She is making a video call to her grandma.",
           "D. She is making a video call to her grandfather."
         ],
@@ -16579,7 +16579,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/pressthisbuttontostart.mp3",
         "choices": [
-          "A. Press this button to sail.",
+          "A. Press this button to stop.",
           "B. Press this button to stay.",
           "C. Press this button to start.",
           "D. Press this button to spell."
@@ -16846,7 +16846,7 @@
         "questionAudioUrl": "",
         "choices": [
           "A. The phone is charging on the desk.",
-          "B. The phone is charging on the download.",
+          "B. The phone is charging on the dresser.",
           "C. The phone is charging on the drawer.",
           "D. The phone is charging on the drone."
         ],
@@ -17006,7 +17006,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/hedoeshishomework.mp3",
         "choices": [
-          "A. He does his headache.",
+          "A. He does his hair.",
           "B. He does his homework.",
           "C. He does his horse.",
           "D. He does his hamster."
@@ -17174,7 +17174,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/whowashesyourbike.mp3",
         "choices": [
-          "A. Who washes your bride?",
+          "A. Who washes your boat?",
           "B. Who washes your back?",
           "C. Who washes your bike?",
           "D. Who washes your banana?"
@@ -17384,7 +17384,7 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/heisstillinbedandthealarmisringing.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. He is still in bed and the alarm is rolling.",
+          "A. He is still in bed and the alarm is rattling.",
           "B. He is still in bed and the alarm is ringing.",
           "C. He is still in bed and the alarm is running.",
           "D. He is still in bed and the alarm is reading."
@@ -17429,7 +17429,7 @@
           "A. I'm taking off my socks.",
           "B. I'm taking off my shoes.",
           "C. I'm taking off my shorts.",
-          "D. I'm taking off my skates."
+          "D. I'm taking off my slippers."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. I'm taking off my shoes.\n👉 🎧 Bài nghe: I'm taking off my shoes.\nMình đang cởi giày."
@@ -17524,10 +17524,10 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/theboyislateandisrunningtoschool.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. The boy is lucky and is running to school.",
+          "A. The boy is lost and is running to school.",
           "B. The boy is late and is running to school.",
-          "C. The boy is light and is running to school.",
-          "D. The boy is like and is running to school."
+          "C. The boy is lively and is running to school.",
+          "D. The boy is lucky and is running to school."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. The boy is late and is running to school.\n👉 The boy is late and is running to school.\nCậu bé muộn và chạy đến trường."
@@ -17923,8 +17923,8 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/hestudiesinthemorningbythewindow.mp3",
         "choices": [
-          "A. He studies in the march by the window.",
-          "B. He studies in the midnight by the window.",
+          "A. He studies in the evening by the window.",
+          "B. He studies in the night by the window.",
           "C. He studies in the morning by the window.",
           "D. He studies in the musician by the window."
         ],
@@ -18064,7 +18064,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thereareseveraldaysleft.mp3",
         "choices": [
           "A. There are several days left.",
-          "B. There are spiral days left.",
+          "B. There are two days left.",
           "C. There are sorry days left.",
           "D. There are satellite days left."
         ],
@@ -18316,7 +18316,7 @@
         "questionAudioUrl": "",
         "choices": [
           "A. She is looking at her watch at the bus stop.",
-          "B. She is looking at her worker at the bus stop.",
+          "B. She is looking at her wallet at the bus stop.",
           "C. She is looking at her wedding at the bus stop.",
           "D. She is looking at her water at the bus stop."
         ],
@@ -18542,7 +18542,7 @@
           "A. Winter lasts for two marbles.",
           "B. Winter lasts for two months.",
           "C. Winter lasts for two mittens.",
-          "D. Winter lasts for two maths."
+          "D. Winter lasts for many weeks."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. Winter lasts for two months.\n👉 🎧 Bài nghe: Winter lasts for two months.\nMùa đông kéo dài hai tháng."
@@ -19066,7 +19066,7 @@
         "choices": [
           "A. His classroom is on the second floor.",
           "B. His classroom is on the seventh floor.",
-          "C. His classroom is on the stranger floor.",
+          "C. His classroom is on the sixth floor.",
           "D. His classroom is on the sad floor."
         ],
         "correctAnswerIndex": 0,
@@ -19333,7 +19333,7 @@
           "A. Many pupils like maths.",
           "B. Many pupils like milk.",
           "C. Many pupils like meat.",
-          "D. Many pupils like mittens."
+          "D. Many pupils like music."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. Many pupils like maths.\n👉 🎧 Bài nghe: Many pupils like maths.\nNhiều học sinh thích Toán."
@@ -19519,8 +19519,8 @@
         "questionImageUrl": "https://hoangminhtiendev.github.io/ioe5/photos/shehasaredballoonandabluekite.png",
         "questionAudioUrl": "",
         "choices": [
-          "A. She has a rough balloon and a blue kite.",
-          "B. She has a rash balloon and a blue kite.",
+          "A. She has a pink balloon and a blue kite.",
+          "B. She has a blue balloon and a blue kite.",
           "C. She has a red balloon and a blue kite.",
           "D. She has a round balloon and a blue kite."
         ],
@@ -19547,7 +19547,7 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thesegrapeslookfresh.mp3",
         "choices": [
-          "A. These grandparents look fresh.",
+          "A. These guavas look fresh.",
           "B. These glasses look fresh.",
           "C. These grapes look fresh.",
           "D. These gloves look fresh."
@@ -19631,9 +19631,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thispencilisverysoft.mp3",
         "choices": [
-          "A. This pencil is very smooth.",
+          "A. This pencil is very sharp.",
           "B. This pencil is very spotted.",
-          "C. This pencil is very sticky.",
+          "C. This pencil is very short.",
           "D. This pencil is very soft."
         ],
         "correctAnswerIndex": 3,
@@ -19647,8 +19647,8 @@
         "choices": [
           "A. The child is touching a square toy bear.",
           "B. The child is touching a soft toy bear.",
-          "C. The child is touching a sticky toy bear.",
-          "D. The child is touching a slow toy bear."
+          "C. The child is touching a big toy bear.",
+          "D. The child is touching a new toy bear."
         ],
         "correctAnswerIndex": 1,
         "hint": "✅ B. The child is touching a soft toy bear.\n👉 The child is touching a soft toy bear.\nBé sờ gấu bông mềm."
@@ -19717,7 +19717,7 @@
         "choices": [
           "A. The rabbit is fast, and the snail is slow.",
           "B. The rabbit is flat, and the snail is slow.",
-          "C. The rabbit is fair, and the snail is slow.",
+          "C. The rabbit is thirsty, and the snail is slow.",
           "D. The rabbit is full, and the snail is slow."
         ],
         "correctAnswerIndex": 0,
@@ -19913,7 +19913,7 @@
         "choices": [
           "A. It looks like a green ball.",
           "B. It looks like a golden ball.",
-          "C. It looks like a grumpy ball.",
+          "C. It looks like a giant ball.",
           "D. It looks like a grey ball."
         ],
         "correctAnswerIndex": 1,
@@ -19940,8 +19940,8 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thelimeisverysour.mp3",
         "choices": [
           "A. The lime is very soft.",
-          "B. The lime is very silver.",
-          "C. The lime is very slow.",
+          "B. The lime is very smooth.",
+          "C. The lime is very small.",
           "D. The lime is very sour."
         ],
         "correctAnswerIndex": 3,
@@ -19981,9 +19981,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/hervoiceisclear.mp3",
         "choices": [
-          "A. Her voice is cross.",
+          "A. Her voice is calm.",
           "B. Her voice is close.",
-          "C. Her voice is collect.",
+          "C. Her voice is cheerful.",
           "D. Her voice is clear."
         ],
         "correctAnswerIndex": 3,
@@ -20163,9 +20163,9 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/thegreybirdcansing.mp3",
         "choices": [
-          "A. The golden bird can sing.",
+          "A. The blue bird can sing.",
           "B. The green bird can sing.",
-          "C. The grumpy bird can sing.",
+          "C. The yellow bird can sing.",
           "D. The grey bird can sing."
         ],
         "correctAnswerIndex": 3,
@@ -20248,7 +20248,7 @@
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/mynewshoesareclean.mp3",
         "choices": [
           "A. My new shoes are clean.",
-          "B. My near shoes are clean.",
+          "B. My best shoes are clean.",
           "C. My noisy shoes are clean.",
           "D. My ninth shoes are clean."
         ],
@@ -20303,8 +20303,8 @@
         "questionImageUrl": "",
         "questionAudioUrl": "https://hoangminhtiendev.github.io/ioe5/audios/shehasaredballoonandayellowkite.mp3",
         "choices": [
-          "A. She has a rough balloon and a yellow kite.",
-          "B. She has a rash balloon and a yellow kite.",
+          "A. She has a blue balloon and a yellow kite.",
+          "B. She has a pink balloon and a yellow kite.",
           "C. She has a red balloon and a yellow kite.",
           "D. She has a relative balloon and a yellow kite."
         ],
@@ -20425,7 +20425,7 @@
           "A. Take out your pen.",
           "B. Take out your paintbrush.",
           "C. Take out your phone.",
-          "D. Take out your pitch."
+          "D. Take out your picture."
         ],
         "correctAnswerIndex": 0,
         "hint": "✅ A. Take out your pen.\n👉 🎧 Bài nghe: Take out your pen.\nLấy bút mực ra."
@@ -21025,7 +21025,7 @@
         "questionAudioUrl": "",
         "choices": [
           "A. He is circling the correct picture.",
-          "B. He is circling the close picture.",
+          "B. He is circling the wrong picture.",
           "C. He is circling the clean picture.",
           "D. He is circling the cross picture."
         ],
